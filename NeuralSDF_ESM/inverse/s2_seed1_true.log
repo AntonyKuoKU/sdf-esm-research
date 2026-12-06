@@ -1,0 +1,22 @@
+[     0s] S2 seed 1: room true [0.0, 0.0, 5.0, 4.0], n_obj 3, DE at [300.0, 500.0], pop 12x9, maxiter 50
+[    13s] upper -32.3; room-only (this room) -3.7; J_DE(true objs, this room, no feats) -48.3 dB
+[    81s]   DE gen 5: J -36.7 dB  room [0.0, 0.0, 5.0, 4.0] | disc [3.605, 2.931, 0.346] | disc [4.352, 1.369, 0.259] | disc [2.642, 2.389, 0.29]
+[   144s]   DE gen 10: J -36.7 dB  room [0.0, 0.0, 5.0, 4.0] | disc [3.605, 2.931, 0.346] | disc [4.352, 1.369, 0.259] | disc [2.642, 2.389, 0.29]
+[   206s]   DE gen 15: J -36.7 dB  room [0.0, 0.0, 5.0, 4.0] | disc [3.605, 2.931, 0.346] | disc [4.352, 1.369, 0.259] | disc [2.642, 2.389, 0.29]
+[   272s]   DE gen 20: J -36.7 dB  room [0.0, 0.0, 5.0, 4.0] | disc [3.605, 2.931, 0.346] | disc [4.352, 1.369, 0.259] | disc [2.642, 2.389, 0.29]
+[   341s]   DE gen 25: J -36.7 dB  room [0.0, 0.0, 5.0, 4.0] | disc [3.605, 2.931, 0.346] | disc [4.352, 1.369, 0.259] | disc [2.642, 2.389, 0.29]
+[   413s]   DE gen 30: J -37.4 dB  room [0.0, 0.0, 5.0, 4.0] | disc [3.447, 2.932, 0.344] | disc [4.375, 1.345, 0.282] | disc [2.649, 2.4, 0.289]
+[   487s]   DE gen 35: J -37.4 dB  room [0.0, 0.0, 5.0, 4.0] | disc [3.447, 2.932, 0.344] | disc [4.375, 1.345, 0.282] | disc [2.649, 2.4, 0.289]
+[   557s]   DE gen 40: J -37.4 dB  room [0.0, 0.0, 5.0, 4.0] | disc [3.447, 2.932, 0.344] | disc [4.375, 1.345, 0.282] | disc [2.649, 2.4, 0.289]
+[   642s]   DE gen 45: J -37.4 dB  room [0.0, 0.0, 5.0, 4.0] | disc [3.447, 2.932, 0.344] | disc [4.375, 1.345, 0.282] | disc [2.649, 2.4, 0.289]
+[   728s]   DE gen 50: J -37.4 dB  room [0.0, 0.0, 5.0, 4.0] | disc [3.447, 2.932, 0.344] | disc [4.375, 1.345, 0.282] | disc [2.649, 2.4, 0.289]
+[   728s] DE done in 715s, 5508 evals, J_DE -37.4 dB
+[   737s] == DE @300+500 (discs): completion -1.6 dB  J_top -39.6 | disc: 156 mm / +44 mm (disc); disc: 1386 mm / +69 mm (disc); rbox: 1163 mm / -18 mm (disc) | room [0.0, 0.0, 5.0, 4.0] | disc [3.447, 2.932, 0.344] | disc [4.375, 1.345, 0.282] | disc [2.649, 2.4, 0.289]
+[   841s] == ladder 0 @[500, 700]: completion -1.9 dB  J_top -42.9 | disc: 138 mm / +24 mm (disc); disc: 1475 mm / +28 mm (disc); rbox: 1153 mm / +6 mm (disc) | room [0.0, 0.0, 5.0, 4.0] | disc [3.463, 2.883, 0.324] | disc [4.363, 1.345, 0.306] | disc [2.71, 2.323, 0.248]
+[   974s]    rbox test obj 0: gain 0.1 dB -> disc
+[  1018s]    rbox test obj 1: gain -1.0 dB -> disc
+[  1062s]    rbox test obj 2: gain 0.4 dB -> disc
+[  1072s] == ladder 1 @[500, 700]: completion -1.9 dB  J_top -43.9 | disc: 108 mm / -15 mm (disc); disc: 1487 mm / +26 mm (disc); rbox: 1164 mm / +4 mm (disc) | room [0.0, 0.0, 5.0, 4.0] | disc [3.503, 2.947, 0.285] | disc [4.374, 1.349, 0.304] | disc [2.71, 2.296, 0.246]
+[  1260s] == ladder 2 @[700, 1000]: completion -1.7 dB  J_top -43.3 | disc: 92 mm / -7 mm (disc); disc: 1496 mm / +22 mm (disc); rbox: 1159 mm / -1 mm (disc) | room [0.0, 0.0, 5.0, 4.0] | disc [3.518, 2.941, 0.293] | disc [4.373, 1.34, 0.299] | disc [2.72, 2.296, 0.242]
+[  1489s] == ladder 3 @[500, 700, 1000]: completion -1.3 dB  J_top -44.1 | disc: 97 mm / -5 mm (disc); disc: 1490 mm / +22 mm (disc); rbox: 1161 mm / +5 mm (disc) | room [0.0, 0.0, 5.0, 4.0] | disc [3.516, 2.947, 0.295] | disc [4.369, 1.352, 0.305] | disc [2.703, 2.277, 0.242]
+[  1489s] S2 DONE (3648 evals)

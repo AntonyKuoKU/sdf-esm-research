@@ -1,0 +1,12 @@
+[     3s] truth real_rect_bump a 0.3 W 0.5, model res, stages [[100.0, 200.0, 300.0, 500.0, 700.0, 1000.0]], M 10, FEM ready
+[     3s] oracle init: max|w| 29.0 cm, basis fit of the bump at the centres rms 0.00 mm
+[     3s] residual: 108 coefficients (30 per long wall, 24 per short wall), spacing 0.15 m, sigma 0.15 m, gate r0 0.3 m, prior std 0.1 m
+[     7s] stage 0 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it   0 obj     -52.85 | walls err mm [ 10.  10. -10. -10.] | beta 0.020-0.010j 0.040+0.040j 0.110+0.060j 0.010+0.000j | max|w| 28.0 cm (4s)
+[    57s] stage 0 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  20 obj    -182.39 | walls err mm [ -2.7   9.6 -10.2 -17.5] | beta 0.036-0.029j 0.016-0.006j 0.108+0.057j 0.004-0.010j | max|w| 29.6 cm (54s)
+[   109s] stage 0 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  40 obj    -225.02 | walls err mm [ -5.4  14.7  -8.  -23.2] | beta 0.030-0.025j 0.018-0.003j 0.100+0.052j 0.007-0.005j | max|w| 31.7 cm (106s)
+[   162s] stage 0 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  60 obj    -235.20 | walls err mm [ -9.1  19.5  -9.7 -24.1] | beta 0.030-0.024j 0.019-0.011j 0.102+0.054j 0.006-0.004j | max|w| 30.9 cm (159s)
+[   220s] stage 0 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  80 obj    -238.80 | walls err mm [-11.7  21.9 -10.2 -24.2] | beta 0.030-0.024j 0.019-0.011j 0.101+0.054j 0.007-0.003j | max|w| 30.6 cm (217s)
+[   294s] stage 0 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  99 obj    -240.37 | walls err mm [-13.1  23.1 -10.3 -24.7] | beta 0.030-0.024j 0.019-0.012j 0.101+0.054j 0.007-0.003j | max|w| 30.4 cm (291s)
+[   294s] stage 0 END: wall rms 18.9 mm, |beta err| [0.031 0.043 0.004 0.018], bump height est 21.9 / true 30.0 cm, profile rms bump 55.4 / flat 18.4 mm
+[   446s] DONE: wall err mm [-13.1  23.1 -10.3 -24.7] (start [0. 0. 0. 0.]), |beta err| [0.031 0.043 0.004 0.018]; recon dB per f: est [-27.9 -23.5 -16.9 -11.1 -10.4  -9.7] nobump [-17.5 -15.6 -14.5  -6.3  -8.8 -13.3] start [-17.8 -15.7 -15.1  -6.2  -8.8 -13.5] true [-35.3 -35.3 -36.1 -46.8 -34.8 -44.6]
+[   446s] IDENT BUMP DONE

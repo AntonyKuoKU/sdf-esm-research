@@ -1,0 +1,15 @@
+full -66.629798749466
+full: n_es 347 n_col 433  split: room es 322 col 392  obj es 40 col 41
+full ES inside disc 25 obj sdf [-0.069 -0.069 -0.069]  split obj ES obj sdf [0.069 0.069 0.069]
+replace Z only   -0.8048757157239127
+replace col only -66.629798749466
+room Z only (no obj sources) + full col -5.34936945462756
+full Z but room-only Zr replaced -66.629798749466
+full disc col normals [[-0.997  0.077]
+ [-0.974  0.228]] [[3.899 2.877]
+ [3.892 2.832]]
+split disc normals   [[-0.997  0.077]
+ [-0.974  0.228]] [[3.899 2.877]
+ [3.892 2.832]]
+room ES sdf: full [0.069 0.069] split [0.069 0.069]  room col normals full [[0. 1.]] split [[0. 1.]]
+any nan: False False False False

@@ -1,0 +1,34 @@
+[     0s] base net igr_w128_pe0; variants ['twostage', 'twostage_noband', 'igr_pe4_rep1']; width 128 pe 4 band 0.1
+[     0s] train twostage
+[    45s]   twostage@1000: loops 4  zero 0.359/3.79 mm  normal 0.69 deg  [mm: walls: 0.21/0.9  bump: 0.25/0.4  dent: 1.22/3.8  disc_r30: 0.34/0.6  disc_r22: 0.16/0.3  rbox: 0.45/1.2  rbox_corners: 0.50/1.2]
+[   145s]   twostage@3000: loops 4  zero 0.151/2.25 mm  normal 0.61 deg  [mm: walls: 0.13/2.2  bump: 0.08/0.2  dent: 0.35/1.3  disc_r30: 0.08/0.2  disc_r22: 0.08/0.2  rbox: 0.22/0.5  rbox_corners: 0.25/0.5]
+[   447s]   twostage@8000: loops 4  zero 0.015/0.29 mm  normal 0.26 deg  [mm: walls: 0.01/0.3  bump: 0.02/0.1  dent: 0.04/0.2  disc_r30: 0.00/0.0  disc_r22: 0.00/0.0  rbox: 0.01/0.0  rbox_corners: 0.01/0.0]
+[   447s]   twostage trained in 447s
+[   465s]   twostage   100 Hz: delta 10.0 2.8 7.8 5.6 cm  B 371  BVP  -47.6  est  -30.3 dB
+[   478s]   twostage   300 Hz: delta 10.0 2.8 7.8 5.6 cm  B 371  BVP  -35.8  est  -28.5 dB
+[   491s]   twostage   500 Hz: delta 6.9 2.8 6.9 5.6 cm  B 479  BVP  -44.4  est  -31.5 dB
+[   504s]   twostage   700 Hz: delta 4.9 2.8 4.9 4.9 cm  B 629  BVP  -48.6  est  -31.8 dB
+[   520s]   twostage  1000 Hz: delta 3.4 2.8 3.4 3.4 cm  B 862  BVP  -41.7  est  -34.5 dB
+[   520s] train twostage_noband
+[   578s]   twostage_noband@1000: loops 4  zero 0.306/2.09 mm  normal 0.69 deg  [mm: walls: 0.26/2.1  bump: 0.21/0.7  dent: 0.23/0.7  disc_r30: 0.27/0.6  disc_r22: 0.14/0.4  rbox: 0.63/1.2  rbox_corners: 0.66/1.2]
+[   692s]   twostage_noband@3000: loops 4  zero 0.495/8.60 mm  normal 0.86 deg  [mm: walls: 0.19/1.9  bump: 0.44/1.5  dent: 2.15/8.6  disc_r30: 0.08/0.2  disc_r22: 0.20/0.5  rbox: 0.28/1.2  rbox_corners: 0.35/1.2]
+[  1009s]   twostage_noband@8000: loops 4  zero 0.373/7.16 mm  normal 0.50 deg  [mm: walls: 0.10/0.5  bump: 0.10/0.3  dent: 1.73/7.2  disc_r30: 0.01/0.0  disc_r22: 0.13/0.3  rbox: 0.01/0.0  rbox_corners: 0.01/0.0]
+[  1009s]   twostage_noband trained in 489s
+[  1028s]   twostage_noband   100 Hz: delta 10.0 2.8 7.8 5.6 cm  B 380  BVP  -38.4  est  -30.3 dB
+[  1042s]   twostage_noband   300 Hz: delta 10.0 2.8 7.8 5.6 cm  B 380  BVP  -28.1  est  -28.3 dB
+[  1055s]   twostage_noband   500 Hz: delta 6.9 2.8 6.9 5.6 cm  B 487  BVP  -11.4  est  -13.3 dB
+[  1069s]   twostage_noband   700 Hz: delta 4.9 2.8 4.9 4.9 cm  B 636  BVP  -25.5  est  -22.9 dB
+[  1086s]   twostage_noband  1000 Hz: delta 3.4 2.8 3.4 3.4 cm  B 868  BVP  -24.4  est  -22.5 dB
+[  1086s] train igr_pe4_rep1
+[  1121s]   igr_pe4_rep1@1000: loops 8  zero 201.254/754.09 mm  normal 108.92 deg  [mm: walls: 205.78/754.1  bump: 100.86/169.0  dent: 86.57/226.1  disc_r30: 15.53/22.3  rbox: 26.78/29.3  rbox_corners: 68.33/181.2]
+[  1196s]   igr_pe4_rep1@3000: loops 8  zero 198.812/753.25 mm  normal 106.89 deg  [mm: walls: 204.73/753.2  bump: 110.36/184.6  dent: 76.86/227.5  disc_r30: 13.93/28.5  rbox: 24.60/27.3  rbox_corners: 64.03/169.6]
+[  1368s]   igr_pe4_rep1@8000: loops 6  zero 252.631/725.64 mm  normal 96.18 deg  [mm: walls: 271.69/725.6  bump: 101.14/169.8  dent: 50.52/240.9  disc_r30: 15.11/18.3  rbox: 24.23/28.9  rbox_corners: 63.78/172.5]
+[  1368s]   igr_pe4_rep1 trained in 281s
+[  1435s]   igr_pe4_rep1   100 Hz: delta 0.4 2.0 4.4 0.2 5.4 1.4 cm  B 1470  BVP   -0.2  est   11.3 dB
+[  1485s]   igr_pe4_rep1   300 Hz: delta 0.4 2.0 4.4 0.2 5.4 1.4 cm  B 1470  BVP    2.3  est    6.8 dB
+[  1524s]   igr_pe4_rep1   500 Hz: delta 0.4 2.0 4.4 0.2 5.4 1.4 cm  B 1470  BVP    1.8  est    2.7 dB
+[  1558s]   igr_pe4_rep1   700 Hz: delta 0.4 2.0 4.4 0.2 4.9 1.4 cm  B 1466  BVP    3.0  est    4.9 dB
+/Users/antonykuo/Desktop/NeuralSDF_ESM/esm_core/geometry_sdf_proj.py:156: RuntimeWarning: invalid value encountered in divide
+  ti /= np.linalg.norm(ti, axis=1, keepdims=True); to /= np.linalg.norm(to, axis=1, keepdims=True)
+[  1588s]   igr_pe4_rep1  1000 Hz: delta 0.4 2.0 3.4 0.2 3.4 1.4 cm  B 1497  BVP    3.4  est    3.9 dB
+[  1588s] STEP6 DONE

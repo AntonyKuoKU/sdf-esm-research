@@ -1,0 +1,72 @@
+[     6s] truth real_rect, band [100.0, 125.0, 150.0, 175.0, 200.0] (energy only) then complex stages [[300.0, 500.0], [700.0, 1000.0]]; freqs [100.0, 125.0, 150.0, 175.0, 200.0, 300.0, 500.0, 700.0, 1000.0]; FEM ready
+[    11s] seed 0 stage 0 energy 100-200 it   0 J   -6.64 dB | walls err mm [-87.4  47.8  86.7 -45.2] | beta 0.030+0.000j 0.030+0.000j 0.030+0.000j 0.030+0.000j (5s)
+[    54s] seed 0 stage 0 energy 100-200 it  20 J  -12.77 dB | walls err mm [-251.3 -127.8  254.7  115.4] | beta 0.030+0.000j 0.030+0.000j 0.030+0.000j 0.030+0.000j (48s)
+[   102s] seed 0 stage 0 energy 100-200 it  40 J  -17.73 dB | walls err mm [-338.  -216.9  340.8  185.2] | beta 0.030+0.000j 0.030+0.000j 0.030+0.000j 0.030+0.000j (96s)
+[   151s] seed 0 stage 0 energy 100-200 it  60 J  -20.01 dB | walls err mm [-344.9 -234.9  369.3  198.8] | beta 0.030+0.000j 0.030+0.000j 0.030+0.000j 0.030+0.000j (145s)
+[   200s] seed 0 stage 0 energy 100-200 it  80 J  -20.37 dB | walls err mm [-345.5 -241.6  380.7  206.3] | beta 0.030+0.000j 0.030+0.000j 0.030+0.000j 0.030+0.000j (194s)
+[   250s] seed 0 stage 0 energy 100-200 it  99 J  -20.82 dB | walls err mm [-346.2 -243.9  384.   210.1] | beta 0.030+0.000j 0.030+0.000j 0.030+0.000j 0.030+0.000j (244s)
+[   250s] seed 0 stage 0 END: wall rms 304.5 mm, |beta err| [0.02  0.03  0.086 0.014]
+[   250s] seed 0 stage 1 complex [300.0, 500.0] it   0 J   -9.07 dB | walls err mm [-356.2 -253.9  394.   220.1] | beta 0.020-0.010j 0.020-0.010j 0.020-0.010j 0.020-0.010j (244s)
+[   264s] seed 0 stage 1 complex [300.0, 500.0] it  20 J  -10.38 dB | walls err mm [-519.8 -318.3  535.5  404.8] | beta 0.000+0.019j 0.000+0.027j 0.000-0.047j 0.000+0.034j (258s)
+[   282s] seed 0 stage 1 complex [300.0, 500.0] it  40 J   -7.84 dB | walls err mm [-638.2 -372.9  640.6  502.9] | beta 0.000-0.018j 0.000+0.018j 0.000-0.061j 0.000+0.090j (276s)
+[   301s] seed 0 stage 1 complex [300.0, 500.0] it  60 J   -8.40 dB | walls err mm [-645.3 -366.9  646.7  464.1] | beta 0.000-0.077j 0.000+0.017j 0.000-0.037j 0.000+0.093j (295s)
+[   320s] seed 0 stage 1 complex [300.0, 500.0] it  80 J   -8.51 dB | walls err mm [-645.9 -373.4  647.2  462. ] | beta 0.000-0.101j 0.000+0.017j 0.000-0.057j 0.000+0.093j (314s)
+[   338s] seed 0 stage 1 complex [300.0, 500.0] it  99 J   -8.55 dB | walls err mm [-646.  -373.2  647.2  460.9] | beta 0.000-0.111j 0.000+0.017j 0.000-0.072j 0.000+0.093j (332s)
+[   338s] seed 0 stage 1 END: wall rms 545.0 mm, |beta err| [0.111 0.033 0.158 0.085]
+[   342s] seed 0 stage 2 complex [300.0, 500.0, 700.0, 1000.0] it   0 J   -6.73 dB | walls err mm [-646.  -363.2  647.2  450.9] | beta 0.000-0.121j 0.000+0.017j 0.000-0.082j 0.000+0.093j (336s)
+[   417s] seed 0 stage 2 complex [300.0, 500.0, 700.0, 1000.0] it  20 J   -6.94 dB | walls err mm [-646.  -337.6  647.2  462.6] | beta 0.000-0.239j 0.000+0.017j 0.000-0.158j 0.000+0.093j (411s)
+[   495s] seed 0 stage 2 complex [300.0, 500.0, 700.0, 1000.0] it  40 J   -6.95 dB | walls err mm [-646.  -342.4  647.2  460.5] | beta 0.000-0.204j 0.000+0.017j 0.000-0.169j 0.000+0.093j (489s)
+[   572s] seed 0 stage 2 complex [300.0, 500.0, 700.0, 1000.0] it  60 J   -6.95 dB | walls err mm [-646.  -341.3  647.2  462. ] | beta 0.000-0.214j 0.000+0.017j 0.000-0.164j 0.000+0.093j (566s)
+[   650s] seed 0 stage 2 complex [300.0, 500.0, 700.0, 1000.0] it  80 J   -6.95 dB | walls err mm [-646.  -340.5  647.2  462.6] | beta 0.000-0.215j 0.000+0.017j 0.000-0.162j 0.000+0.093j (644s)
+[   724s] seed 0 stage 2 complex [300.0, 500.0, 700.0, 1000.0] it  99 J   -6.96 dB | walls err mm [-646.  -340.7  647.2  462.7] | beta 0.000-0.215j 0.000+0.017j 0.000-0.162j 0.000+0.093j (718s)
+[   724s] seed 0 stage 2 END: wall rms 540.0 mm, |beta err| [0.216 0.033 0.234 0.085]
+[   895s] seed 0 DONE: wall err mm [-646.  -340.7  647.2  462.7] (start [-77.  58.  77. -55.]), |beta err| [0.216 0.033 0.234 0.085]; recon dB per f: est [-0.2 -2.  -0.  -0.9 -0.9 -2. ] start [-17.7 -11.4  -5.6  -1.2  -1.   -0.1] tape [-24.7 -19.7 -13.5 -16.3 -15.  -16.1] true [-33.4 -39.  -31.4 -38.6 -38.1 -41. ]
+[   897s] seed 1 stage 0 energy 100-200 it   0 J   -4.76 dB | walls err mm [-88.8 -95.5 -81.4  97.8] | beta 0.030+0.000j 0.030+0.000j 0.030+0.000j 0.030+0.000j (2s)
+[   947s] seed 1 stage 0 energy 100-200 it  20 J  -10.96 dB | walls err mm [-254.  -266.    88.6  272.3] | beta 0.030+0.000j 0.030+0.000j 0.030+0.000j 0.030+0.000j (52s)
+[  1002s] seed 1 stage 0 energy 100-200 it  40 J  -14.65 dB | walls err mm [-350.6 -337.1  195.2  384.7] | beta 0.030+0.000j 0.030+0.000j 0.030+0.000j 0.030+0.000j (107s)
+[  1059s] seed 1 stage 0 energy 100-200 it  60 J  -11.62 dB | walls err mm [-389.2 -379.   235.7  430.9] | beta 0.030+0.000j 0.030+0.000j 0.030+0.000j 0.030+0.000j (165s)
+[  1118s] seed 1 stage 0 energy 100-200 it  80 J  -13.50 dB | walls err mm [-417.6 -400.6  243.3  453.8] | beta 0.030+0.000j 0.030+0.000j 0.030+0.000j 0.030+0.000j (223s)
+[  1174s] seed 1 stage 0 energy 100-200 it  99 J  -17.82 dB | walls err mm [-436.7 -416.9  252.3  468.2] | beta 0.030+0.000j 0.030+0.000j 0.030+0.000j 0.030+0.000j (279s)
+[  1174s] seed 1 stage 0 END: wall rms 402.3 mm, |beta err| [0.02  0.03  0.086 0.014]
+[  1175s] seed 1 stage 1 complex [300.0, 500.0] it   0 J  -12.22 dB | walls err mm [-446.7 -426.9  262.3  478.2] | beta 0.020-0.010j 0.020-0.010j 0.020-0.010j 0.020-0.010j (280s)
+/Users/antonykuo/Desktop/NeuralSDF_ESM/esm_core/geometry_sdf_proj.py:156: RuntimeWarning: invalid value encountered in divide
+  ti /= np.linalg.norm(ti, axis=1, keepdims=True); to /= np.linalg.norm(to, axis=1, keepdims=True)
+/Users/antonykuo/Desktop/NeuralSDF_ESM/esm_core/geometry_sdf.py:151: RuntimeWarning: invalid value encountered in divide
+  ti /= np.linalg.norm(ti); to /= np.linalg.norm(to)
+[  1189s] seed 1 stage 1 complex [300.0, 500.0] it  20 J   -3.82 dB | walls err mm [-608.8 -574.5  410.1  642.7] | beta 0.000-0.080j 0.000-0.064j 0.000-0.099j 0.000-0.071j (294s)
+[  1194s] seed 1 stage 1 complex [300.0, 500.0] it  40 J   -4.07 dB | walls err mm [-645.8 -597.   506.7  681.3] | beta 0.000-0.078j 0.000-0.168j 0.000-0.108j 0.000-0.087j (300s)
+[  1200s] seed 1 stage 1 complex [300.0, 500.0] it  60 J   -4.08 dB | walls err mm [-647.8 -598.2  510.5  683.3] | beta 0.000-0.078j 0.000-0.133j 0.000-0.108j 0.000-0.087j (305s)
+[  1206s] seed 1 stage 1 complex [300.0, 500.0] it  80 J   -4.10 dB | walls err mm [-648.  -598.4  513.3  683.5] | beta 0.000-0.078j 0.000-0.112j 0.000-0.108j 0.000-0.088j (311s)
+[  1211s] seed 1 stage 1 complex [300.0, 500.0] it  99 J   -4.12 dB | walls err mm [-648.  -598.4  517.3  683.5] | beta 0.000-0.078j 0.000-0.100j 0.000-0.108j 0.000-0.088j (317s)
+[  1211s] seed 1 stage 1 END: wall rms 615.0 mm, |beta err| [0.078 0.133 0.187 0.1  ]
+[  1212s] seed 1 stage 2 complex [300.0, 500.0, 700.0, 1000.0] it   0 J   -1.15 dB | walls err mm [-648.  -608.4  527.3  683.5] | beta 0.000-0.078j 0.000-0.090j 0.000-0.108j 0.000-0.088j (318s)
+[  1231s] seed 1 stage 2 complex [300.0, 500.0, 700.0, 1000.0] it  20 J   -1.25 dB | walls err mm [-648.  -672.7  555.2  683.5] | beta 0.000-0.078j 0.000+0.058j 0.000-0.108j 0.000-0.088j (336s)
+[  1250s] seed 1 stage 2 complex [300.0, 500.0, 700.0, 1000.0] it  40 J   -1.25 dB | walls err mm [-648.  -679.7  550.   683.5] | beta 0.000-0.078j 0.000+0.045j 0.000-0.108j 0.000-0.088j (355s)
+[  1269s] seed 1 stage 2 complex [300.0, 500.0, 700.0, 1000.0] it  60 J   -1.25 dB | walls err mm [-648.  -680.   548.   683.5] | beta 0.000-0.078j 0.000+0.035j 0.000-0.108j 0.000-0.088j (374s)
+[  1289s] seed 1 stage 2 complex [300.0, 500.0, 700.0, 1000.0] it  80 J   -1.25 dB | walls err mm [-648.  -680.1  548.5  683.5] | beta 0.000-0.078j 0.000+0.034j 0.000-0.108j 0.000-0.088j (394s)
+[  1307s] seed 1 stage 2 complex [300.0, 500.0, 700.0, 1000.0] it  99 J   -1.25 dB | walls err mm [-648.  -680.1  548.5  683.5] | beta 0.000-0.078j 0.000+0.034j 0.000-0.108j 0.000-0.088j (413s)
+[  1307s] seed 1 stage 2 END: wall rms 642.3 mm, |beta err| [0.078 0.03  0.187 0.1  ]
+[  1497s] seed 1 DONE: wall err mm [-648.  -680.1  548.5  683.5] (start [-79. -86. -91.  88.]), |beta err| [0.078 0.03  0.187 0.1  ]; recon dB per f: est [ 0.4 -1.2 -1.7 -1.4 -1.  -3.1] start [-19.2 -12.7  -3.8  -1.3   0.3  -0.1] tape [-22.9 -21.8 -13.5 -16.3 -15.3 -16.3] true [-39.3 -41.1 -42.2 -52.5 -33.7 -37.4]
+[  1500s] seed 2 stage 0 energy 100-200 it   0 J   -7.31 dB | walls err mm [ 51.8  56.  -50.9 -77.2] | beta 0.030+0.000j 0.030+0.000j 0.030+0.000j 0.030+0.000j (3s)
+[  1550s] seed 2 stage 0 energy 100-200 it  20 J  -13.42 dB | walls err mm [-72.7 -95.  112.8  61.9] | beta 0.030+0.000j 0.030+0.000j 0.030+0.000j 0.030+0.000j (53s)
+[  1604s] seed 2 stage 0 energy 100-200 it  40 J  -13.76 dB | walls err mm [-117.4 -159.4  205.9  134.8] | beta 0.030+0.000j 0.030+0.000j 0.030+0.000j 0.030+0.000j (107s)
+[  1659s] seed 2 stage 0 energy 100-200 it  60 J  -13.57 dB | walls err mm [-136.6 -168.4  238.8  173.3] | beta 0.030+0.000j 0.030+0.000j 0.030+0.000j 0.030+0.000j (162s)
+[  1713s] seed 2 stage 0 energy 100-200 it  80 J  -14.71 dB | walls err mm [-139.2 -163.   240.6  168.7] | beta 0.030+0.000j 0.030+0.000j 0.030+0.000j 0.030+0.000j (216s)
+[  1760s] seed 2 stage 0 energy 100-200 it  99 J  -15.40 dB | walls err mm [-139.1 -160.   238.8  165.1] | beta 0.030+0.000j 0.030+0.000j 0.030+0.000j 0.030+0.000j (263s)
+[  1760s] seed 2 stage 0 END: wall rms 179.7 mm, |beta err| [0.02  0.03  0.086 0.014]
+[  1761s] seed 2 stage 1 complex [300.0, 500.0] it   0 J   -9.48 dB | walls err mm [-149.1 -170.   228.8  175.1] | beta 0.020+0.010j 0.020+0.010j 0.020-0.010j 0.020-0.010j (264s)
+[  1772s] seed 2 stage 1 complex [300.0, 500.0] it  20 J  -11.17 dB | walls err mm [-302.4 -364.5  329.8  333.4] | beta 0.000+0.174j 0.000+0.134j 0.000-0.057j 0.000+0.056j (275s)
+[  1785s] seed 2 stage 1 complex [300.0, 500.0] it  40 J  -11.63 dB | walls err mm [-437.2 -442.3  450.6  319.4] | beta 0.000+0.266j 0.000+0.151j 0.000+0.060j 0.000+0.032j (288s)
+[  1798s] seed 2 stage 1 complex [300.0, 500.0] it  60 J  -11.42 dB | walls err mm [-491.9 -459.8  484.6  330.2] | beta 0.000+0.311j 0.000+0.187j 0.000+0.112j 0.000+0.035j (301s)
+[  1811s] seed 2 stage 1 complex [300.0, 500.0] it  80 J  -11.15 dB | walls err mm [-511.7 -464.7  488.7  338.6] | beta 0.000+0.334j 0.000+0.211j 0.000+0.132j 0.000+0.037j (314s)
+[  1823s] seed 2 stage 1 complex [300.0, 500.0] it  99 J  -11.20 dB | walls err mm [-517.8 -462.1  487.   340. ] | beta 0.000+0.347j 0.000+0.226j 0.000+0.143j 0.000+0.038j (326s)
+[  1823s] seed 2 stage 1 END: wall rms 456.7 mm, |beta err| [0.347 0.198 0.137 0.034]
+[  1825s] seed 2 stage 2 complex [300.0, 500.0, 700.0, 1000.0] it   0 J   -9.15 dB | walls err mm [-527.8 -452.1  497.   330. ] | beta 0.000+0.357j 0.000+0.236j 0.000+0.153j 0.000+0.048j (328s)
+[  1876s] seed 2 stage 2 complex [300.0, 500.0, 700.0, 1000.0] it  20 J   -1.65 dB | walls err mm [-668.  -580.7  631.4  325.3] | beta 0.000+0.237j 0.000+0.273j 0.000+0.325j 0.000+0.099j (379s)
+[  1895s] seed 2 stage 2 complex [300.0, 500.0, 700.0, 1000.0] it  40 J   -2.20 dB | walls err mm [-690.9 -635.5  658.8  273.5] | beta 0.000+0.174j 0.000+0.274j 0.000+0.217j 0.000+0.095j (398s)
+[  1914s] seed 2 stage 2 complex [300.0, 500.0, 700.0, 1000.0] it  60 J   -2.29 dB | walls err mm [-692.2 -638.4  660.2  277.6] | beta 0.000+0.171j 0.000+0.274j 0.000+0.155j 0.000+0.095j (417s)
+[  1932s] seed 2 stage 2 complex [300.0, 500.0, 700.0, 1000.0] it  80 J   -2.32 dB | walls err mm [-692.3 -638.7  660.4  272. ] | beta 0.000+0.170j 0.000+0.274j 0.000+0.129j 0.000+0.095j (435s)
+[  1950s] seed 2 stage 2 complex [300.0, 500.0, 700.0, 1000.0] it  99 J   -2.34 dB | walls err mm [-692.3 -638.7  660.4  272. ] | beta 0.000+0.170j 0.000+0.274j 0.000+0.114j 0.000+0.095j (453s)
+[  1950s] seed 2 stage 2 END: wall rms 591.0 mm, |beta err| [0.171 0.245 0.119 0.087]
+[  2089s] seed 2 DONE: wall err mm [-692.3 -638.7  660.4  272. ] (start [ 62.  66. -61. -87.]), |beta err| [0.171 0.245 0.119 0.087]; recon dB per f: est [-4.7 -1.  -0.8 -1.2 -0.9 -1.6] start [-20.9 -13.7  -3.6  -1.9  -1.3  -0.6] tape [-20.6 -21.9 -17.7 -16.5 -14.7 -16.2] true [-47.  -30.3 -46.4 -38.3 -32.8 -37.7]
+[  2089s] BAND DONE

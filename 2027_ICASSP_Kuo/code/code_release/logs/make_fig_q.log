@@ -1,0 +1,6 @@
+loss=0.01 Q=  50   A (PINN, BVP) =   -2.56 dB   B (ESM, BVP) =  -36.14 dB   B BCres=0.0195
+loss=0.02 Q=  25   A (PINN, BVP) =   -6.68 dB   B (ESM, BVP) =  -36.68 dB   B BCres=0.0204
+loss=0.05 Q=  10   A (PINN, BVP) =  -23.17 dB   B (ESM, BVP) =  -36.47 dB   B BCres=0.0215
+loss=0.10 Q=   5   A (PINN, BVP) =  -34.18 dB   B (ESM, BVP) =  -35.58 dB   B BCres=0.0233
+A float64 + 2x iterations at loss=0.01: -4.26 dB;  SIREN supervised fit: -29.50 dB
+figure -> figs/a_vs_b_vs_Q.png

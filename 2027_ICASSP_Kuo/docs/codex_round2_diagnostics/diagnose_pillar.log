@@ -1,0 +1,8 @@
+FEM 0.02 {'ndof': 273798, 'seconds': 21.1612811088562}
+FEM 0.01 {'ndof': 1091004, 'seconds': 113.816232919693}
+reference differences {'0.02': {'ndof': 273798, 'seconds': 21.1612811088562}, '0.01': {'ndof': 1091004, 'seconds': 113.816232919693}, 'coarse_fine_full_refl': -48.999812048050906, 'coarse_fine_inset_refl': -48.980081929554025}
+ESM {'source_divisor': 3, 'contour_grid_h': 0.005, 'B': 196, 'Nc': 262, 'condition': 59.36774361068273, 'nmse_refl_h02': -7.4933943955239, 'nmse_refl_h01': -7.5043346317389545, 'BC_res': 0.02913421343894897}
+ESM {'source_divisor': 4, 'contour_grid_h': 0.005, 'B': 262, 'Nc': 327, 'condition': 147.65464568139706, 'nmse_refl_h02': -16.91944221499499, 'nmse_refl_h01': -16.949195385953004, 'BC_res': 0.009474638638923167}
+ESM {'source_divisor': 5, 'contour_grid_h': 0.005, 'B': 327, 'Nc': 392, 'condition': 8069.450559942616, 'nmse_refl_h02': -31.25073302547616, 'nmse_refl_h01': -31.162383138515114, 'BC_res': 0.0033191832583203905}
+ESM {'source_divisor': 6, 'contour_grid_h': 0.005, 'B': 393, 'Nc': 458, 'condition': 157264.13203499743, 'nmse_refl_h02': -36.881701857071405, 'nmse_refl_h01': -36.15238779393701, 'BC_res': 0.0014432236570839265}
+ESM {'source_divisor': 4, 'contour_grid_h': 0.0025, 'B': 262, 'Nc': 327, 'condition': 820.2723413068812, 'nmse_refl_h02': -11.023990080303449, 'nmse_refl_h01': -11.041852751459444, 'BC_res': 0.04245940786458885}

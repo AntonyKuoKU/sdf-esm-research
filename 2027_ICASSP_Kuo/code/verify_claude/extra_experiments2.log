@@ -1,0 +1,44 @@
+== EXP8: wall admittance unknown; select eta by observation residual (loss 0.001, M=10, 5 seeds) ==
+  lroom   eta_true=0.05 seed 0: eta_hat(fit)=0.05 ->  -31.9 dB | eta_hat(LOO)=0.05 ->  -31.9 dB | true eta ->  -31.9 dB | rigid assumed ->   -6.4 dB
+  lroom   eta_true=0.05 seed 1: eta_hat(fit)=0.05 ->  -37.0 dB | eta_hat(LOO)=0.05 ->  -37.0 dB | true eta ->  -37.0 dB | rigid assumed ->   -9.3 dB
+  lroom   eta_true=0.05 seed 2: eta_hat(fit)=0.05 ->  -33.3 dB | eta_hat(LOO)=0.05 ->  -33.3 dB | true eta ->  -33.3 dB | rigid assumed ->   -7.2 dB
+  lroom   eta_true=0.05 seed 3: eta_hat(fit)=0.05 ->  -30.5 dB | eta_hat(LOO)=0.05 ->  -30.5 dB | true eta ->  -30.5 dB | rigid assumed ->   -5.1 dB
+  lroom   eta_true=0.05 seed 4: eta_hat(fit)=0.05 ->  -36.7 dB | eta_hat(LOO)=0.05 ->  -36.7 dB | true eta ->  -36.7 dB | rigid assumed ->   -5.9 dB
+  >> lroom eta_true=0.05: median NMSE  fit-selected -33.3 | LOO-selected -33.3 | true eta -33.3 | rigid assumed -6.4 dB;  eta_hat(fit) [np.float64(0.05), np.float64(0.05), np.float64(0.05), np.float64(0.05), np.float64(0.05)]  eta_hat(LOO) [np.float64(0.05), np.float64(0.05), np.float64(0.05), np.float64(0.05), np.float64(0.05)]
+  lroom   eta_true=0.20 seed 0: eta_hat(fit)=0.20 ->  -32.7 dB | eta_hat(LOO)=0.20 ->  -32.7 dB | true eta ->  -32.7 dB | rigid assumed ->   -0.0 dB
+  lroom   eta_true=0.20 seed 1: eta_hat(fit)=0.20 ->  -39.2 dB | eta_hat(LOO)=0.20 ->  -39.2 dB | true eta ->  -39.2 dB | rigid assumed ->    0.4 dB
+  lroom   eta_true=0.20 seed 2: eta_hat(fit)=0.20 ->  -36.9 dB | eta_hat(LOO)=0.20 ->  -36.9 dB | true eta ->  -36.9 dB | rigid assumed ->   -1.3 dB
+  lroom   eta_true=0.20 seed 3: eta_hat(fit)=0.20 ->  -33.1 dB | eta_hat(LOO)=0.20 ->  -33.1 dB | true eta ->  -33.1 dB | rigid assumed ->   -0.2 dB
+  lroom   eta_true=0.20 seed 4: eta_hat(fit)=0.20 ->  -38.8 dB | eta_hat(LOO)=0.20 ->  -38.8 dB | true eta ->  -38.8 dB | rigid assumed ->   -0.4 dB
+  >> lroom eta_true=0.20: median NMSE  fit-selected -36.9 | LOO-selected -36.9 | true eta -36.9 | rigid assumed -0.2 dB;  eta_hat(fit) [np.float64(0.2), np.float64(0.2), np.float64(0.2), np.float64(0.2), np.float64(0.2)]  eta_hat(LOO) [np.float64(0.2), np.float64(0.2), np.float64(0.2), np.float64(0.2), np.float64(0.2)]
+  pillar  eta_true=0.05 seed 0: eta_hat(fit)=0.05 ->  -30.8 dB | eta_hat(LOO)=0.05 ->  -30.8 dB | true eta ->  -30.8 dB | rigid assumed ->   -5.9 dB
+  pillar  eta_true=0.05 seed 1: eta_hat(fit)=0.05 ->  -31.5 dB | eta_hat(LOO)=0.05 ->  -31.5 dB | true eta ->  -31.5 dB | rigid assumed ->   -7.6 dB
+  pillar  eta_true=0.05 seed 2: eta_hat(fit)=0.05 ->  -31.8 dB | eta_hat(LOO)=0.05 ->  -31.8 dB | true eta ->  -31.8 dB | rigid assumed ->   -7.0 dB
+  pillar  eta_true=0.05 seed 3: eta_hat(fit)=0.05 ->  -31.9 dB | eta_hat(LOO)=0.05 ->  -31.9 dB | true eta ->  -31.9 dB | rigid assumed ->   -7.0 dB
+  pillar  eta_true=0.05 seed 4: eta_hat(fit)=0.05 ->  -31.4 dB | eta_hat(LOO)=0.05 ->  -31.4 dB | true eta ->  -31.4 dB | rigid assumed ->   -6.2 dB
+  >> pillar eta_true=0.05: median NMSE  fit-selected -31.5 | LOO-selected -31.5 | true eta -31.5 | rigid assumed -7.0 dB;  eta_hat(fit) [np.float64(0.05), np.float64(0.05), np.float64(0.05), np.float64(0.05), np.float64(0.05)]  eta_hat(LOO) [np.float64(0.05), np.float64(0.05), np.float64(0.05), np.float64(0.05), np.float64(0.05)]
+  pillar  eta_true=0.20 seed 0: eta_hat(fit)=0.20 ->  -33.9 dB | eta_hat(LOO)=0.20 ->  -33.9 dB | true eta ->  -33.9 dB | rigid assumed ->   -0.1 dB
+  pillar  eta_true=0.20 seed 1: eta_hat(fit)=0.20 ->  -35.8 dB | eta_hat(LOO)=0.20 ->  -35.8 dB | true eta ->  -35.8 dB | rigid assumed ->   -1.0 dB
+  pillar  eta_true=0.20 seed 2: eta_hat(fit)=0.20 ->  -37.0 dB | eta_hat(LOO)=0.20 ->  -37.0 dB | true eta ->  -37.0 dB | rigid assumed ->   -1.5 dB
+  pillar  eta_true=0.20 seed 3: eta_hat(fit)=0.20 ->  -34.9 dB | eta_hat(LOO)=0.20 ->  -34.9 dB | true eta ->  -34.9 dB | rigid assumed ->   -1.1 dB
+  pillar  eta_true=0.20 seed 4: eta_hat(fit)=0.20 ->  -36.9 dB | eta_hat(LOO)=0.20 ->  -36.9 dB | true eta ->  -36.9 dB | rigid assumed ->   -0.7 dB
+  >> pillar eta_true=0.20: median NMSE  fit-selected -35.8 | LOO-selected -35.8 | true eta -35.8 | rigid assumed -1.0 dB;  eta_hat(fit) [np.float64(0.2), np.float64(0.2), np.float64(0.2), np.float64(0.2), np.float64(0.2)]  eta_hat(LOO) [np.float64(0.2), np.float64(0.2), np.float64(0.2), np.float64(0.2), np.float64(0.2)]
+== EXP9: sensitivity to geometry errors (loss 0.01, rigid, M=10, 5 seeds); truth = FEM on the true room, solver uses a perturbed SDF ==
+  lroom scale x0.98 (wall err 12 cm max): median   -1.83 [  -2.1,   0.9] dB  beta_err med 0.401
+  lroom scale x0.99 (wall err 6 cm max) : median   -3.91 [  -4.4,  -1.5] dB  beta_err med 0.318
+  lroom scale x1.00 (wall err 0 cm max) : median  -36.40 [ -38.5, -32.6] dB  beta_err med 0.010
+  lroom scale x1.01 (wall err 6 cm max) : median   -3.85 [  -4.2,  -2.7] dB  beta_err med 0.230
+  lroom scale x1.02 (wall err 12 cm max): median   -2.23 [  -2.7,  -1.6] dB  beta_err med 0.360
+  lroom shift (1,1) cm (=0.04 lambda)   : median  -12.68 [ -13.2, -10.4] dB  beta_err med 0.125
+  lroom shift (2,2) cm (=0.08 lambda)   : median   -6.61 [  -7.7,  -4.5] dB  beta_err med 0.292
+  lroom shift (5,5) cm (=0.21 lambda)   : median   -0.87 [  -1.2,  -0.7] dB  beta_err med 0.629
+  lroom shift (10,10) cm (=0.41 lambda) : median    0.07 [  -0.3,   0.9] dB  beta_err med 0.659
+  pillar radius err -4 cm               : median  -11.39 [ -11.4, -11.0] dB  beta_err med 0.072
+  pillar radius err -2 cm               : median  -16.62 [ -16.9, -16.2] dB  beta_err med 0.063
+  pillar radius err +0 cm               : median  -35.13 [ -37.1, -33.7] dB  beta_err med 0.008
+  pillar radius err +2 cm               : median  -16.72 [ -17.2, -16.1] dB  beta_err med 0.032
+  pillar radius err +4 cm               : median  -11.27 [ -11.7, -10.8] dB  beta_err med 0.070
+  pillar centre shift 2 cm              : median  -18.59 [ -18.9, -18.2] dB  beta_err med 0.047
+  pillar centre shift 5 cm              : median  -11.56 [ -11.8, -11.4] dB  beta_err med 0.100
+ALL DONE
+EXIT=0

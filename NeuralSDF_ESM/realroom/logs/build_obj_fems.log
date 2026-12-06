@@ -1,0 +1,13 @@
+[fem_cache] real_rect h=0.02 k=1.832+0.01832j: ndof=255068 solved in 11.7s -> real_rect_h0.02_k1.831832_0.018318_src1.1_1.4_rb1o1w10s0_box1.npz
+[    12s] box f 100.0 ready
+[fem_cache] real_rect h=0.02 k=3.664+0.03664j: ndof=255068 solved in 12.5s -> real_rect_h0.02_k3.663665_0.036637_src1.1_1.4_rb1o1w10s0_box1.npz
+[    25s] box f 200.0 ready
+[fem_cache] real_rect h=0.02 k=5.495+0.05495j: ndof=255068 solved in 12.1s -> real_rect_h0.02_k5.495497_0.054955_src1.1_1.4_rb1o1w10s0_box1.npz
+[    37s] box f 300.0 ready
+[fem_cache] real_rect h=0.02 k=9.159+0.09159j: ndof=255068 solved in 11.8s -> real_rect_h0.02_k9.159162_0.091592_src1.1_1.4_rb1o1w10s0_box1.npz
+[    49s] box f 500.0 ready
+[fem_cache] real_rect h=0.02 k=12.82+0.1282j: ndof=255068 solved in 11.8s -> real_rect_h0.02_k12.822827_0.128228_src1.1_1.4_rb1o1w10s0_box1.npz
+[    61s] box f 700.0 ready
+[fem_cache] real_rect h=0.02 k=18.32+0.1832j: ndof=255068 solved in 12.2s -> real_rect_h0.02_k18.318325_0.183183_src1.1_1.4_rb1o1w10s0_box1.npz
+[    74s] box f 1000.0 ready
+OBJ FEMS DONE

@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+cache/
+NeuralSDF_ESM/verify_proj/fem_cache/
+# Paper manuscript and rebuttal are kept out of this repo
+2027_ICASSP_Kuo/paper/
+2027_ICASSP_Kuo/revised/
+2027_ICASSP_Kuo/*.pdf
+*rebuttal*

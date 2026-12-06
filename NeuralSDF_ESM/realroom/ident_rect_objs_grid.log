@@ -1,0 +1,32 @@
+[     3s] truth real_rect with objects, freqs [200, 300, 500, 700, 1000], FEM ready
+[    36s] seed 0 grid init (34s): J none -14.4 -> disc -16.7 -> box -17.0 dB | disc start [2.58 3.02] (true [3.6 2.9], err 1028 mm) | box start [2.98 1.82] (true [3.3 0.9], err 972 mm)
+[    38s] seed 0 it   0 (ph1) J  -16.99 dB | walls mm [-21.5  17.7 -26.8  29.2] | disc c  1039 mm r  -50 | box c   985 mm hw [-50.  50.] (0s)
+[    47s] seed 0 it  25 (ph1) J  -17.49 dB | walls mm [-21.5  17.7 -26.8  29.2] | disc c  1116 mm r  -50 | box c  1009 mm hw [-50.  50.] (10s)
+[    59s] seed 0 it  50 (ph2) J  -14.03 dB | walls mm [-21.5  17.7 -26.8  29.2] | disc c  1105 mm r  -52 | box c   972 mm hw [-48.  48.] (22s)
+[   108s] seed 0 it  75 (ph2) J  -14.86 dB | walls mm [-21.5  17.7 -26.8  29.2] | disc c  1093 mm r  -67 | box c   925 mm hw [-56.  32.] (71s)
+[   158s] seed 0 it 100 (ph3) J  -14.95 dB | walls mm [-22.4  16.9 -25.9  28.3] | disc c  1124 mm r  -66 | box c   928 mm hw [-50. -13.] (121s)
+[   208s] seed 0 it 125 (ph3) J  -14.97 dB | walls mm [-27.   -8.1  -3.   24.1] | disc c  1117 mm r  -59 | box c   923 mm hw [-42. -23.] (171s)
+[   255s] seed 0 it 149 (ph3) J  -15.06 dB | walls mm [-27.4 -11.3   4.9  18.7] | disc c  1106 mm r  -59 | box c   925 mm hw [-36. -32.] (218s)
+[   410s] seed 0 DONE: walls mm [-27.4 -11.3   4.9  18.7] | disc centre 1106 mm r -59 | box centre 925 mm hw [-36. -32.] | |beta err| [0.121 0.157 0.069 0.021]
+        recon dB: est [-8.8 -6.5 -1.1 -4.1 -2. ]  start [-8.6 -4.9 -4.1  2.4 -3.1]  flat_trueobj [-30.8 -30.2 -25.8 -22.3 -20.6]  tape [-9.3 -6.7 -5.4 -6.  -7.5]  true [-35.2 -37.7 -41.8 -35.1 -34.9]
+[   443s] seed 1 grid init (32s): J none -17.9 -> disc -20.8 -> box -20.0 dB | disc start [3.02 1.03] (true [3.6 2.9], err 1959 mm) | box start [1.82 3.03] (true [3.3 0.9], err 2591 mm)
+[   443s] seed 1 it   0 (ph1) J  -20.01 dB | walls mm [21.5 27.9 18.8 30. ] | disc c  1966 mm r  -50 | box c  2594 mm hw [-50.  50.] (0s)
+[   453s] seed 1 it  25 (ph1) J  -20.62 dB | walls mm [21.5 27.9 18.8 30. ] | disc c  2049 mm r  -50 | box c  2463 mm hw [-50.  50.] (10s)
+[   465s] seed 1 it  50 (ph2) J  -14.89 dB | walls mm [21.5 27.9 18.8 30. ] | disc c  2172 mm r  -52 | box c  2494 mm hw [-52.  48.] (22s)
+[   514s] seed 1 it  75 (ph2) J  -16.31 dB | walls mm [21.5 27.9 18.8 30. ] | disc c  2120 mm r -113 | box c  2430 mm hw [-109.   69.] (71s)
+[   562s] seed 1 it 100 (ph3) J  -16.58 dB | walls mm [20.6 27.  19.7 30.8] | disc c  2101 mm r  -89 | box c  2469 mm hw [-112.  113.] (119s)
+[   612s] seed 1 it 125 (ph3) J  -17.73 dB | walls mm [-1.3  1.9 40.2 23.5] | disc c  2103 mm r  -75 | box c  2469 mm hw [-112.  113.] (170s)
+[   660s] seed 1 it 149 (ph3) J  -18.20 dB | walls mm [-7.2  0.3 47.6 29.4] | disc c  2111 mm r  -72 | box c  2467 mm hw [-113.  111.] (218s)
+[   816s] seed 1 DONE: walls mm [-7.2  0.3 47.6 29.4] | disc centre 2111 mm r -72 | box centre 2467 mm hw [-113.  111.] | |beta err| [0.006 0.031 0.075 0.022]
+        recon dB: est [-9.8 -5.7 -5.5 -3.8 -5.1]  start [-6.9 -5.8 -3.1  1.9 -3.3]  flat_trueobj [-30.6 -26.4 -25.5 -22.1 -20.2]  tape [-7.8 -5.5 -5.2 -6.5 -8.2]  true [-37.9 -41.9 -42.6 -33.2 -35.4]
+[   848s] seed 2 grid init (32s): J none -18.1 -> disc -19.3 -> box -19.1 dB | disc start [3.42 1.02] (true [3.6 2.9], err 1890 mm) | box start [1.82 3.02] (true [3.3 0.9], err 2582 mm)
+[   848s] seed 2 it   0 (ph1) J  -19.09 dB | walls mm [23.6 18.2 27.9 24.2] | disc c  1881 mm r  -50 | box c  2580 mm hw [-50.  50.] (0s)
+[   859s] seed 2 it  25 (ph1) J  -19.78 dB | walls mm [23.6 18.2 27.9 24.2] | disc c  2057 mm r  -50 | box c  2629 mm hw [-50.  50.] (10s)
+[   870s] seed 2 it  50 (ph2) J  -14.09 dB | walls mm [23.6 18.2 27.9 24.2] | disc c  2262 mm r  -52 | box c  2575 mm hw [-48.  48.] (22s)
+[   920s] seed 2 it  75 (ph2) J  -15.24 dB | walls mm [23.6 18.2 27.9 24.2] | disc c  2289 mm r  -18 | box c  2510 mm hw [-10.  13.] (72s)
+[   972s] seed 2 it 100 (ph3) J  -15.77 dB | walls mm [22.7 17.3 27.1 25.1] | disc c  2228 mm r  +18 | box c  2504 mm hw [10.  8.] (124s)
+[  1025s] seed 2 it 125 (ph3) J  -15.77 dB | walls mm [ -8.8 -19.8  30.   40.7] | disc c  2226 mm r  +48 | box c  2501 mm hw [11.  6.] (177s)
+[  1077s] seed 2 it 149 (ph3) J  -15.68 dB | walls mm [ -1.  -22.8  48.8  45.7] | disc c  2234 mm r  +60 | box c  2500 mm hw [12.  5.] (229s)
+[  1231s] seed 2 DONE: walls mm [ -1.  -22.8  48.8  45.7] | disc centre 2234 mm r +60 | box centre 2500 mm hw [12.  5.] | |beta err| [0.037 0.053 0.181 0.09 ]
+        recon dB: est [-8.5 -4.5 -2.4 -3.6 -2.6]  start [-7.9 -7.7 -4.8  3.  -1.9]  flat_trueobj [-30.2 -26.8 -25.9 -22.2 -19.2]  tape [-5.2 -6.8 -6.8 -6.1 -8.1]  true [-42.2 -38.1 -45.7 -39.2 -44. ]
+[  1231s] IDENT OBJS GRID DONE

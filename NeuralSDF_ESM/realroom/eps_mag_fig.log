@@ -1,0 +1,4 @@
+(a) 複素音場の NMSE（位相あり；第 4 章の指標） fit 12.6 17.1 n 156 eps/lam at -13 dB 1/31 at nogeo 1/7 exact med -39.8 nogeo med -1.4
+(b) |p| の NMSE（脱位相） fit 9.0 16.7 n 156 eps/lam at -13 dB 1/21 at nogeo 1/6 exact med -43.9 nogeo med -3.5
+saved {'a': (np.float64(12.575118952628051), np.float64(17.086969364190594), 156), 'b': (np.float64(8.989178469307515), np.float64(16.74541650438061), 156)}
+FIGDONE

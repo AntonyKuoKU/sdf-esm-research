@@ -1,0 +1,15 @@
+[  143s] S5: 8 sources, M 10; upper -31.5, room+feats only -4.3
+[  143s] resumed: 4 object(s) from stage 'iter 3: added object 3 (gain 1.7 dB) + joint NM', continuing at iter 4
+[  609s] -- iter 4: TD map with 4 object(s) modelled, max 5.63; centroids [(1.45, 3.15, 45.7), (3.37, 3.0, 45.4), (0.58, 2.9, 45.2)]
+[  961s]    cand 0 (1.45, 3.15): grid [1.35, 3.05, 0.2] -> NM [1.355, 3.058, 0.194]  gain 1.5 dB
+[ 1375s]    cand 1 (3.37, 3.00): grid [3.57, 3.0, 0.3] -> NM [3.603, 2.945, 0.297]  gain 1.4 dB
+[ 1581s]    cand 2 (0.58, 2.90): grid [0.48, 2.8, 0.2] -> NM [0.561, 2.78, 0.231]  gain 0.9 dB
+[ 2344s] == iter 4: added object 4 (gain 1.5 dB) + joint NM: hits 1/3, objects 5, completion -0.6 dB, J -45.2 | disc: 1064 mm / +48 mm (rbox); disc: 70 mm / -16 mm (disc); rbox: 364 mm / +33 mm (disc)
+[ 2798s]    elim test object 0 [3.66, 0.87, 0.33]: map re-lights 0.80 of max -> keep
+[ 3218s]    elim test object 1 [3.83, 1.86, 0.33, 0.37]: map re-lights 0.82 of max -> keep
+[ 3659s]    elim test object 2 [1.45, 2.01, 0.42]: map re-lights 0.76 of max -> keep
+[ 4129s]    elim test object 3 [0.62, 1.89, 0.21]: map re-lights 0.79 of max -> keep
+[ 4598s]    elim test object 4 [1.35, 3.05, 0.2]: map re-lights 0.81 of max -> keep
+[ 4659s] == after map-based elimination: hits 1/3, objects 5, completion -0.6 dB, J -45.2 | disc: 1064 mm / +48 mm (rbox); disc: 70 mm / -16 mm (disc); rbox: 364 mm / +33 mm (disc)
+[ 6421s] == final joint NM @[500, 700, 1000]: hits 1/3, objects 5, completion -0.2 dB, J -45.7 | disc: 1055 mm / +41 mm (rbox); disc: 75 mm / -1 mm (disc); rbox: 362 mm / +39 mm (disc)
+[ 6421s] S5 DONE

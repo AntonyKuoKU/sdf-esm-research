@@ -1,0 +1,21 @@
+[     5s]   100 Hz  B 232  bc_res 1.2e-05  clean-rect vs FEM(real room)  -36.7 dB  FD step check x1 1.5e-07
+[     5s]         M10 CRB std  walls(mm) complex [21.63 47.88 26.38 25.86]  |p| [inf inf inf inf] | Re beta complex [0.0214 0.0127 0.0198 0.0108]  |p| [inf inf inf inf]
+[     8s]   200 Hz  B 232  bc_res 1.2e-05  clean-rect vs FEM(real room)  -31.9 dB  FD step check x1 1.5e-07
+[     8s]         M10 CRB std  walls(mm) complex [23.04 10.65 11.83 12.28]  |p| [inf inf inf inf] | Re beta complex [0.0106 0.015  0.0127 0.0163]  |p| [inf inf inf inf]
+[    11s]   300 Hz  B 232  bc_res 2.0e-05  clean-rect vs FEM(real room)  -28.6 dB  FD step check x1 3.0e-07
+[    11s]         M10 CRB std  walls(mm) complex [8.54 5.35 9.8  6.77]  |p| [inf inf inf inf] | Re beta complex [0.0085 0.011  0.008  0.0088]  |p| [inf inf inf inf]
+[    14s]   500 Hz  B 322  bc_res 3.4e-05  clean-rect vs FEM(real room)  -24.8 dB  FD step check x1 1.1e-06
+[    14s]         M10 CRB std  walls(mm) complex [5.7  5.03 6.28 2.37]  |p| [inf inf inf inf] | Re beta complex [0.0129 0.0147 0.0119 0.0117]  |p| [inf inf inf inf]
+[    21s]   700 Hz  B 449  bc_res 3.1e-05  clean-rect vs FEM(real room)  -23.3 dB  FD step check x1 1.3e-06
+[    21s]         M10 CRB std  walls(mm) complex [1.88 3.41 3.67 4.17]  |p| [inf inf inf inf] | Re beta complex [0.0126 0.0168 0.0138 0.0085]  |p| [inf inf inf inf]
+[    33s]  1000 Hz  B 638  bc_res 3.1e-05  clean-rect vs FEM(real room)  -20.3 dB  FD step check x1 1.9e-06
+[    33s]         M10 CRB std  walls(mm) complex [1.46 2.08 6.46 4.52]  |p| [inf inf inf inf] | Re beta complex [0.01   0.02   0.0163 0.0121]  |p| [inf inf inf inf]
+[    51s]  1250 Hz  B 796  bc_res 2.9e-05  clean-rect vs FEM(real room)  -21.1 dB  FD step check x1 2.4e-06
+[    51s]         M10 CRB std  walls(mm) complex [1.68 1.94 4.59 3.38]  |p| [inf inf inf inf] | Re beta complex [0.0127 0.0337 0.0143 0.0087]  |p| [inf inf inf inf]
+[    78s]  1500 Hz  B 952  bc_res 2.9e-05  clean-rect vs FEM(real room)  -19.8 dB  FD step check x1 3.1e-06
+[    78s]         M10 CRB std  walls(mm) complex [1.85 2.2  8.77 1.79]  |p| [inf inf inf inf] | Re beta complex [0.0113 0.0296 0.0187 0.0098]  |p| [inf inf inf inf]
+[    78s] joint ident  [200, 300, 500, 700, 1000]: M10 walls(mm) complex [0.58 0.62 0.8  0.7 ] |p| [0.93 0.84 1.21 0.99] | Re beta complex [0.0028 0.0048 0.0036 0.0032] |p| [0.005  0.0077 0.0057 0.005 ]
+[    78s] joint all    [100, 200, 300, 500, 700, 1000, 1250, 1500]: M10 walls(mm) complex [0.32 0.34 0.53 0.4 ] |p| [0.47 0.46 0.83 0.65] | Re beta complex [0.0023 0.0034 0.0027 0.0018] |p| [0.0034 0.0053 0.004  0.0029]
+[    78s] joint low    [100, 200, 300]: M10 walls(mm) complex [2.7  2.08 3.64 2.84] |p| [6.98 3.19 5.6  4.55] | Re beta complex [0.0039 0.0052 0.0045 0.0027] |p| [0.0091 0.0118 0.0083 0.0052]
+[    78s] joint high   [700, 1000, 1250, 1500]: M10 walls(mm) complex [0.47 0.53 1.09 0.71] |p| [0.7  0.76 1.88 1.35] | Re beta complex [0.0039 0.008  0.005  0.0034] |p| [0.0066 0.0149 0.0085 0.005 ]
+[    78s] CRB DONE

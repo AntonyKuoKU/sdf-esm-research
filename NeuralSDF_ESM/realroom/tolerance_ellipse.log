@@ -1,0 +1,739 @@
+[     0s] ==== ellipse_obj1  models ['exact', 'flat', 'noobj', 'rigid', 'betamean', 'shift1', 'shift3', 'shift10', 'shift30', 'tape', 'tape3', 'nogeo']
+[    19s]     100 Hz  exact     B   656 Nc  1074 | M5  -28.8  M10  -35.5  M20  -34.7  M40  -36.2  (10s)
+[    19s]   100 Hz flat FAILED: ValueError('fp and xp are not of the same length.')
+Traceback (most recent call last):
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 111, in <module>
+    Rm = T if mname in ("exact", "nogeo") else model_room(rk, bool(objs), mname)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 38, in model_room
+    if name == "flat":     return mk(amp=0.0, objs=objs)
+                                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 109, in make_ellipse
+    out, wid = _wobbled_ellipse(c, a + shift, b_ - shift, rng, amp)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 61, in _wobbled_ellipse
+    f = np.interp(np.linspace(0, L, len(th), endpoint=False), np.arange(0, L, DS), f)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 1686, in interp
+    return interp_func(x, xp, fp, left, right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: fp and xp are not of the same length.
+[    24s]     100 Hz  noobj     B   424 Nc   653 | M5   -7.8  M10  -13.9  M20  -13.8  M40  -14.6  (5s)
+[    34s]     100 Hz  rigid     B   656 Nc  1074 | M5  -22.0  M10  -24.4  M20  -27.6  M40  -28.2  (10s)
+[    44s]     100 Hz  betamean  B   656 Nc  1074 | M5  -22.2  M10  -27.2  M20  -28.8  M40  -28.8  (11s)
+[    55s]     100 Hz  shift1    B   656 Nc  1074 | M5  -28.3  M10  -35.5  M20  -33.3  M40  -36.0  (11s)
+[    66s]     100 Hz  shift3    B   656 Nc  1075 | M5  -24.7  M10  -31.7  M20  -29.9  M40  -34.8  (11s)
+[    77s]     100 Hz  shift10   B   658 Nc  1077 | M5  -16.3  M10  -21.7  M20  -22.3  M40  -26.9  (11s)
+[    88s]     100 Hz  shift30   B   662 Nc  1084 | M5   -5.7  M10   -9.8  M20  -12.4  M40  -17.7  (11s)
+[    88s]   100 Hz tape FAILED: ValueError('fp and xp are not of the same length.')
+Traceback (most recent call last):
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 111, in <module>
+    Rm = T if mname in ("exact", "nogeo") else model_room(rk, bool(objs), mname)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 43, in model_room
+    if name == "tape":     return mk(amp=0.0, objs=False, betas=False)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 109, in make_ellipse
+    out, wid = _wobbled_ellipse(c, a + shift, b_ - shift, rng, amp)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 61, in _wobbled_ellipse
+    f = np.interp(np.linspace(0, L, len(th), endpoint=False), np.arange(0, L, DS), f)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 1686, in interp
+    return interp_func(x, xp, fp, left, right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: fp and xp are not of the same length.
+[    93s]     100 Hz  tape3     B   424 Nc   654 | M5   -6.8  M10  -12.8  M20  -12.8  M40  -13.7  (5s)
+[    93s]     100 Hz  nogeo     B    32 Nc     0 | M5   -1.4  M10   -4.2  M20  -13.6  M40  -13.7  (0s)
+[   107s]     200 Hz  exact     B   656 Nc  1074 | M5  -28.1  M10  -29.7  M20  -29.7  M40  -32.1  (10s)
+[   107s]   200 Hz flat FAILED: ValueError('fp and xp are not of the same length.')
+Traceback (most recent call last):
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 111, in <module>
+    Rm = T if mname in ("exact", "nogeo") else model_room(rk, bool(objs), mname)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 38, in model_room
+    if name == "flat":     return mk(amp=0.0, objs=objs)
+                                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 109, in make_ellipse
+    out, wid = _wobbled_ellipse(c, a + shift, b_ - shift, rng, amp)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 61, in _wobbled_ellipse
+    f = np.interp(np.linspace(0, L, len(th), endpoint=False), np.arange(0, L, DS), f)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 1686, in interp
+    return interp_func(x, xp, fp, left, right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: fp and xp are not of the same length.
+[   111s]     200 Hz  noobj     B   424 Nc   653 | M5   -7.8  M10  -10.1  M20  -10.5  M40  -12.8  (5s)
+[   121s]     200 Hz  rigid     B   656 Nc  1074 | M5  -11.8  M10  -19.7  M20  -25.6  M40  -26.7  (10s)
+[   132s]     200 Hz  betamean  B   656 Nc  1074 | M5  -20.7  M10  -25.0  M20  -28.0  M40  -28.4  (10s)
+[   142s]     200 Hz  shift1    B   656 Nc  1074 | M5  -21.7  M10  -26.2  M20  -26.1  M40  -29.9  (11s)
+[   152s]     200 Hz  shift3    B   656 Nc  1075 | M5  -14.5  M10  -19.2  M20  -20.6  M40  -25.4  (10s)
+[   162s]     200 Hz  shift10   B   658 Nc  1077 | M5   -3.1  M10   -9.1  M20  -12.8  M40  -16.6  (10s)
+[   173s]     200 Hz  shift30   B   662 Nc  1084 | M5    1.0  M10   -1.4  M20   -6.3  M40   -8.7  (11s)
+[   173s]   200 Hz tape FAILED: ValueError('fp and xp are not of the same length.')
+Traceback (most recent call last):
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 111, in <module>
+    Rm = T if mname in ("exact", "nogeo") else model_room(rk, bool(objs), mname)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 43, in model_room
+    if name == "tape":     return mk(amp=0.0, objs=False, betas=False)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 109, in make_ellipse
+    out, wid = _wobbled_ellipse(c, a + shift, b_ - shift, rng, amp)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 61, in _wobbled_ellipse
+    f = np.interp(np.linspace(0, L, len(th), endpoint=False), np.arange(0, L, DS), f)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 1686, in interp
+    return interp_func(x, xp, fp, left, right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: fp and xp are not of the same length.
+[   178s]     200 Hz  tape3     B   424 Nc   654 | M5   -0.5  M10   -7.7  M20  -10.4  M40  -12.6  (5s)
+[   178s]     200 Hz  nogeo     B    63 Nc     0 | M5   -2.9  M10   -2.0  M20   -6.3  M40  -10.5  (0s)
+[   193s]     300 Hz  exact     B   656 Nc  1074 | M5  -30.8  M10  -33.5  M20  -30.8  M40  -31.5  (11s)
+[   193s]   300 Hz flat FAILED: ValueError('fp and xp are not of the same length.')
+Traceback (most recent call last):
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 111, in <module>
+    Rm = T if mname in ("exact", "nogeo") else model_room(rk, bool(objs), mname)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 38, in model_room
+    if name == "flat":     return mk(amp=0.0, objs=objs)
+                                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 109, in make_ellipse
+    out, wid = _wobbled_ellipse(c, a + shift, b_ - shift, rng, amp)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 61, in _wobbled_ellipse
+    f = np.interp(np.linspace(0, L, len(th), endpoint=False), np.arange(0, L, DS), f)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 1686, in interp
+    return interp_func(x, xp, fp, left, right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: fp and xp are not of the same length.
+[   198s]     300 Hz  noobj     B   424 Nc   653 | M5   -6.0  M10   -7.2  M20   -8.4  M40   -9.5  (5s)
+[   209s]     300 Hz  rigid     B   656 Nc  1074 | M5  -16.9  M10  -18.8  M20  -22.4  M40  -26.0  (11s)
+[   220s]     300 Hz  betamean  B   656 Nc  1074 | M5  -21.9  M10  -22.4  M20  -24.3  M40  -28.4  (11s)
+[   231s]     300 Hz  shift1    B   656 Nc  1074 | M5  -20.8  M10  -21.1  M20  -24.2  M40  -27.3  (11s)
+[   241s]     300 Hz  shift3    B   656 Nc  1075 | M5  -12.3  M10  -13.6  M20  -17.4  M40  -21.4  (11s)
+[   252s]     300 Hz  shift10   B   658 Nc  1077 | M5   -1.6  M10   -4.7  M20   -8.6  M40  -12.7  (11s)
+[   264s]     300 Hz  shift30   B   662 Nc  1084 | M5    3.1  M10    1.9  M20   -1.0  M40   -4.9  (12s)
+[   264s]   300 Hz tape FAILED: ValueError('fp and xp are not of the same length.')
+Traceback (most recent call last):
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 111, in <module>
+    Rm = T if mname in ("exact", "nogeo") else model_room(rk, bool(objs), mname)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 43, in model_room
+    if name == "tape":     return mk(amp=0.0, objs=False, betas=False)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 109, in make_ellipse
+    out, wid = _wobbled_ellipse(c, a + shift, b_ - shift, rng, amp)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 61, in _wobbled_ellipse
+    f = np.interp(np.linspace(0, L, len(th), endpoint=False), np.arange(0, L, DS), f)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 1686, in interp
+    return interp_func(x, xp, fp, left, right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: fp and xp are not of the same length.
+[   269s]     300 Hz  tape3     B   424 Nc   654 | M5   -4.4  M10   -5.3  M20   -7.6  M40   -8.5  (5s)
+[   269s]     300 Hz  nogeo     B    95 Nc     0 | M5   -1.8  M10   -2.1  M20   -4.7  M40   -9.6  (0s)
+[   285s]     500 Hz  exact     B   850 Nc  1385 | M5  -33.6  M10  -32.5  M20  -31.5  M40  -29.9  (12s)
+[   285s]   500 Hz flat FAILED: ValueError('fp and xp are not of the same length.')
+Traceback (most recent call last):
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 111, in <module>
+    Rm = T if mname in ("exact", "nogeo") else model_room(rk, bool(objs), mname)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 38, in model_room
+    if name == "flat":     return mk(amp=0.0, objs=objs)
+                                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 109, in make_ellipse
+    out, wid = _wobbled_ellipse(c, a + shift, b_ - shift, rng, amp)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 61, in _wobbled_ellipse
+    f = np.interp(np.linspace(0, L, len(th), endpoint=False), np.arange(0, L, DS), f)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 1686, in interp
+    return interp_func(x, xp, fp, left, right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: fp and xp are not of the same length.
+[   292s]     500 Hz  noobj     B   611 Nc   952 | M5   -4.7  M10   -5.0  M20   -6.0  M40   -7.0  (7s)
+[   303s]     500 Hz  rigid     B   850 Nc  1385 | M5  -16.1  M10  -17.4  M20  -20.4  M40  -23.4  (11s)
+[   314s]     500 Hz  betamean  B   850 Nc  1385 | M5  -20.5  M10  -22.2  M20  -24.0  M40  -25.5  (12s)
+[   326s]     500 Hz  shift1    B   850 Nc  1386 | M5  -16.0  M10  -16.6  M20  -17.8  M40  -20.6  (12s)
+[   337s]     500 Hz  shift3    B   850 Nc  1387 | M5   -9.1  M10   -8.8  M20  -10.6  M40  -12.9  (11s)
+[   349s]     500 Hz  shift10   B   852 Nc  1389 | M5   -1.4  M10   -1.3  M20   -3.5  M40   -6.0  (12s)
+[   362s]     500 Hz  shift30   B   859 Nc  1400 | M5    0.7  M10    1.3  M20   -0.4  M40   -2.4  (13s)
+[   362s]   500 Hz tape FAILED: ValueError('fp and xp are not of the same length.')
+Traceback (most recent call last):
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 111, in <module>
+    Rm = T if mname in ("exact", "nogeo") else model_room(rk, bool(objs), mname)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 43, in model_room
+    if name == "tape":     return mk(amp=0.0, objs=False, betas=False)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 109, in make_ellipse
+    out, wid = _wobbled_ellipse(c, a + shift, b_ - shift, rng, amp)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 61, in _wobbled_ellipse
+    f = np.interp(np.linspace(0, L, len(th), endpoint=False), np.arange(0, L, DS), f)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 1686, in interp
+    return interp_func(x, xp, fp, left, right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: fp and xp are not of the same length.
+[   369s]     500 Hz  tape3     B   611 Nc   954 | M5   -3.0  M10   -3.7  M20   -4.8  M40   -5.9  (7s)
+[   370s]     500 Hz  nogeo     B   158 Nc     0 | M5   -0.9  M10   -1.4  M20   -2.2  M40   -4.7  (1s)
+[   394s]     700 Hz  exact     B  1116 Nc  1811 | M5  -33.7  M10  -36.1  M20  -33.2  M40  -29.4  (19s)
+[   394s]   700 Hz flat FAILED: ValueError('fp and xp are not of the same length.')
+Traceback (most recent call last):
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 111, in <module>
+    Rm = T if mname in ("exact", "nogeo") else model_room(rk, bool(objs), mname)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 38, in model_room
+    if name == "flat":     return mk(amp=0.0, objs=objs)
+                                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 109, in make_ellipse
+    out, wid = _wobbled_ellipse(c, a + shift, b_ - shift, rng, amp)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 61, in _wobbled_ellipse
+    f = np.interp(np.linspace(0, L, len(th), endpoint=False), np.arange(0, L, DS), f)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 1686, in interp
+    return interp_func(x, xp, fp, left, right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: fp and xp are not of the same length.
+[   405s]     700 Hz  noobj     B   849 Nc  1334 | M5   -6.8  M10   -7.2  M20   -7.5  M40   -8.4  (11s)
+[   424s]     700 Hz  rigid     B  1116 Nc  1811 | M5  -17.5  M10  -18.4  M20  -19.7  M40  -21.7  (19s)
+[   447s]     700 Hz  betamean  B  1116 Nc  1811 | M5  -22.4  M10  -23.8  M20  -24.7  M40  -25.7  (23s)
+[   468s]     700 Hz  shift1    B  1116 Nc  1811 | M5  -14.4  M10  -15.5  M20  -16.8  M40  -20.1  (22s)
+[   490s]     700 Hz  shift3    B  1117 Nc  1812 | M5   -7.0  M10   -7.8  M20   -9.3  M40  -12.6  (21s)
+[   512s]     700 Hz  shift10   B  1120 Nc  1816 | M5   -0.7  M10   -0.8  M20   -1.2  M40   -4.1  (22s)
+[   537s]     700 Hz  shift30   B  1129 Nc  1831 | M5   -1.2  M10   -1.8  M20   -2.9  M40   -4.1  (26s)
+[   537s]   700 Hz tape FAILED: ValueError('fp and xp are not of the same length.')
+Traceback (most recent call last):
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 111, in <module>
+    Rm = T if mname in ("exact", "nogeo") else model_room(rk, bool(objs), mname)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 43, in model_room
+    if name == "tape":     return mk(amp=0.0, objs=False, betas=False)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 109, in make_ellipse
+    out, wid = _wobbled_ellipse(c, a + shift, b_ - shift, rng, amp)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 61, in _wobbled_ellipse
+    f = np.interp(np.linspace(0, L, len(th), endpoint=False), np.arange(0, L, DS), f)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 1686, in interp
+    return interp_func(x, xp, fp, left, right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: fp and xp are not of the same length.
+[   547s]     700 Hz  tape3     B   850 Nc  1335 | M5   -4.4  M10   -3.6  M20   -5.1  M40   -6.7  (10s)
+[   548s]     700 Hz  nogeo     B   220 Nc     0 | M5   -0.4  M10   -1.7  M20   -2.2  M40   -5.0  (1s)
+[   598s]    1000 Hz  exact     B  1514 Nc  2448 | M5  -32.9  M10  -37.6  M20  -34.5  M40  -30.9  (43s)
+[   598s]   1000 Hz flat FAILED: ValueError('fp and xp are not of the same length.')
+Traceback (most recent call last):
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 111, in <module>
+    Rm = T if mname in ("exact", "nogeo") else model_room(rk, bool(objs), mname)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 38, in model_room
+    if name == "flat":     return mk(amp=0.0, objs=objs)
+                                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 109, in make_ellipse
+    out, wid = _wobbled_ellipse(c, a + shift, b_ - shift, rng, amp)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 61, in _wobbled_ellipse
+    f = np.interp(np.linspace(0, L, len(th), endpoint=False), np.arange(0, L, DS), f)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 1686, in interp
+    return interp_func(x, xp, fp, left, right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: fp and xp are not of the same length.
+[   632s]    1000 Hz  noobj     B  1206 Nc  1905 | M5   -5.8  M10   -6.5  M20   -7.4  M40   -7.5  (34s)
+[   676s]    1000 Hz  rigid     B  1514 Nc  2448 | M5  -20.4  M10  -20.2  M20  -20.8  M40  -21.9  (43s)
+[   728s]    1000 Hz  betamean  B  1514 Nc  2448 | M5  -23.8  M10  -24.6  M20  -24.8  M40  -25.5  (53s)
+[   775s]    1000 Hz  shift1    B  1515 Nc  2449 | M5  -11.9  M10  -12.7  M20  -13.6  M40  -15.6  (47s)
+[   828s]    1000 Hz  shift3    B  1516 Nc  2451 | M5   -4.2  M10   -4.7  M20   -6.4  M40   -7.8  (53s)
+[   884s]    1000 Hz  shift10   B  1519 Nc  2456 | M5    0.6  M10   -0.9  M20   -0.7  M40   -1.8  (56s)
+[   945s]    1000 Hz  shift30   B  1532 Nc  2477 | M5   -0.6  M10   -1.1  M20   -1.7  M40   -2.0  (61s)
+[   945s]   1000 Hz tape FAILED: ValueError('fp and xp are not of the same length.')
+Traceback (most recent call last):
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 111, in <module>
+    Rm = T if mname in ("exact", "nogeo") else model_room(rk, bool(objs), mname)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 43, in model_room
+    if name == "tape":     return mk(amp=0.0, objs=False, betas=False)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 109, in make_ellipse
+    def make_ellipse(seed=0, amp=WOBBLE_AMP, objs=True, betas=True, area=20.0, ratio=1.5, shift=0.0, beta_override=None):
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 61, in _wobbled_ellipse
+    if amp > 0:
+        ^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 1686, in interp
+    return interp_func(x, xp, fp, left, right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: fp and xp are not of the same length.
+[   974s]    1000 Hz  tape3     B  1208 Nc  1908 | M5   -2.2  M10   -3.5  M20   -4.2  M40   -5.3  (30s)
+[   976s]    1000 Hz  nogeo     B   315 Nc     0 | M5   -0.9  M10   -1.2  M20   -2.3  M40   -4.1  (2s)
+[  1073s]    1250 Hz  exact     B  1847 Nc  2980 | M5  -33.2  M10  -38.9  M20  -35.6  M40  -32.4  (90s)
+[  1073s]   1250 Hz flat FAILED: ValueError('fp and xp are not of the same length.')
+Traceback (most recent call last):
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 111, in <module>
+    Rm = T if mname in ("exact", "nogeo") else model_room(rk, bool(objs), mname)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 38, in model_room
+    if name == "flat":     return mk(amp=0.0, objs=objs)
+                                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 109, in make_ellipse
+    def make_ellipse(seed=0, amp=WOBBLE_AMP, objs=True, betas=True, area=20.0, ratio=1.5, shift=0.0, beta_override=None):
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 61, in _wobbled_ellipse
+    if amp > 0:
+        ^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 1686, in interp
+    return interp_func(x, xp, fp, left, right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: fp and xp are not of the same length.
+[  1129s]    1250 Hz  noobj     B  1504 Nc  2382 | M5   -5.4  M10   -6.4  M20   -6.8  M40   -7.1  (57s)
+[  1216s]    1250 Hz  rigid     B  1847 Nc  2980 | M5  -19.2  M10  -19.9  M20  -20.1  M40  -21.2  (87s)
+[  1304s]    1250 Hz  betamean  B  1847 Nc  2980 | M5  -24.2  M10  -24.2  M20  -24.5  M40  -24.9  (88s)
+[  1394s]    1250 Hz  shift1    B  1848 Nc  2981 | M5  -10.7  M10  -12.0  M20  -12.2  M40  -13.9  (90s)
+[  1488s]    1250 Hz  shift3    B  1849 Nc  2983 | M5   -4.4  M10   -5.2  M20   -5.6  M40   -6.9  (94s)
+[  1586s]    1250 Hz  shift10   B  1853 Nc  2990 | M5   -1.2  M10   -1.7  M20   -1.8  M40   -2.6  (98s)
+[  1685s]    1250 Hz  shift30   B  1870 Nc  3016 | M5   -2.9  M10   -3.4  M20   -3.2  M40   -4.2  (98s)
+[  1685s]   1250 Hz tape FAILED: ValueError('fp and xp are not of the same length.')
+Traceback (most recent call last):
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 111, in <module>
+    Rm = T if mname in ("exact", "nogeo") else model_room(rk, bool(objs), mname)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 43, in model_room
+    if name == "tape":     return mk(amp=0.0, objs=False, betas=False)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 109, in make_ellipse
+    def make_ellipse(seed=0, amp=WOBBLE_AMP, objs=True, betas=True, area=20.0, ratio=1.5, shift=0.0, beta_override=None):
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 61, in _wobbled_ellipse
+    if amp > 0:
+        ^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 1686, in interp
+    return interp_func(x, xp, fp, left, right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: fp and xp are not of the same length.
+[  1732s]    1250 Hz  tape3     B  1506 Nc  2385 | M5   -2.7  M10   -3.8  M20   -4.0  M40   -4.4  (47s)
+[  1734s]    1250 Hz  nogeo     B   393 Nc     0 | M5   -0.7  M10   -1.3  M20   -1.9  M40   -3.9  (2s)
+[  1891s]    1500 Hz  exact     B  2219 Nc  3576 | M5  -35.0  M10  -37.9  M20  -35.7  M40  -31.9  (150s)
+[  1891s]   1500 Hz flat FAILED: ValueError('fp and xp are not of the same length.')
+Traceback (most recent call last):
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 111, in <module>
+    Rm = T if mname in ("exact", "nogeo") else model_room(rk, bool(objs), mname)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 38, in model_room
+    if name == "flat":     return mk(amp=0.0, objs=objs)
+                                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 109, in make_ellipse
+    def make_ellipse(seed=0, amp=WOBBLE_AMP, objs=True, betas=True, area=20.0, ratio=1.5, shift=0.0, beta_override=None):
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 61, in _wobbled_ellipse
+    if amp > 0:
+        ^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 1686, in interp
+    return interp_func(x, xp, fp, left, right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: fp and xp are not of the same length.
+[  1983s]    1500 Hz  noobj     B  1802 Nc  2858 | M5   -5.8  M10   -7.1  M20   -7.5  M40   -7.6  (93s)
+[  2137s]    1500 Hz  rigid     B  2219 Nc  3576 | M5  -20.6  M10  -20.8  M20  -21.1  M40  -21.4  (153s)
+[  2304s]    1500 Hz  betamean  B  2219 Nc  3576 | M5  -25.3  M10  -25.4  M20  -25.3  M40  -25.5  (167s)
+[  2462s]    1500 Hz  shift1    B  2220 Nc  3577 | M5  -11.6  M10  -12.0  M20  -13.0  M40  -13.7  (158s)
+[  2628s]    1500 Hz  shift3    B  2221 Nc  3580 | M5   -5.0  M10   -4.4  M20   -5.6  M40   -6.4  (166s)
+[  2796s]    1500 Hz  shift10   B  2226 Nc  3588 | M5   -2.7  M10   -3.1  M20   -3.3  M40   -4.0  (168s)
+[  2967s]    1500 Hz  shift30   B  2246 Nc  3619 | M5   -2.1  M10   -1.7  M20   -2.9  M40   -3.2  (171s)
+[  2967s]   1500 Hz tape FAILED: ValueError('fp and xp are not of the same length.')
+Traceback (most recent call last):
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 111, in <module>
+    Rm = T if mname in ("exact", "nogeo") else model_room(rk, bool(objs), mname)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 43, in model_room
+    if name == "tape":     return mk(amp=0.0, objs=False, betas=False)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 109, in make_ellipse
+    def make_ellipse(seed=0, amp=WOBBLE_AMP, objs=True, betas=True, area=20.0, ratio=1.5, shift=0.0, beta_override=None):
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 61, in _wobbled_ellipse
+    if amp > 0:
+        ^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 1686, in interp
+    return interp_func(x, xp, fp, left, right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: fp and xp are not of the same length.
+[  3060s]    1500 Hz  tape3     B  1804 Nc  2862 | M5   -3.1  M10   -2.9  M20   -4.0  M40   -4.4  (92s)
+[  3064s]    1500 Hz  nogeo     B   472 Nc     0 | M5   -1.0  M10   -1.8  M20   -2.3  M40   -4.5  (4s)
+[  3064s] ==== ellipse_obj0  models ['exact', 'flat', 'rigid', 'betamean', 'shift1', 'shift3', 'shift10', 'shift30', 'tape', 'tape3', 'nogeo']
+[fem_cache] real_ellipse h=0.02 k=1.832+0.01832j: ndof=313846 solved in 44.3s -> real_ellipse_h0.02_k1.831832_0.018318_src2.4901936161855165_1.760129077457011_rb1o0w10s0.npz
+[  3132s]     100 Hz  exact     B   424 Nc   653 | M5  -31.0  M10  -33.8  M20  -35.5  M40  -36.5  (11s)
+[  3132s]   100 Hz flat FAILED: ValueError('fp and xp are not of the same length.')
+Traceback (most recent call last):
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 111, in <module>
+    Rm = T if mname in ("exact", "nogeo") else model_room(rk, bool(objs), mname)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 38, in model_room
+    if name == "flat":     return mk(amp=0.0, objs=objs)
+                                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 109, in make_ellipse
+    def make_ellipse(seed=0, amp=WOBBLE_AMP, objs=True, betas=True, area=20.0, ratio=1.5, shift=0.0, beta_override=None):
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 61, in _wobbled_ellipse
+    if amp > 0:
+        ^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 1686, in interp
+    return interp_func(x, xp, fp, left, right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: fp and xp are not of the same length.
+[  3142s]     100 Hz  rigid     B   424 Nc   653 | M5  -24.3  M10  -24.3  M20  -30.6  M40  -32.8  (11s)
+[  3153s]     100 Hz  betamean  B   424 Nc   653 | M5  -24.2  M10  -27.4  M20  -29.5  M40  -31.2  (10s)
+[  3163s]     100 Hz  shift1    B   424 Nc   653 | M5  -29.1  M10  -33.2  M20  -32.6  M40  -34.8  (10s)
+[  3174s]     100 Hz  shift3    B   424 Nc   654 | M5  -22.1  M10  -26.1  M20  -26.2  M40  -31.4  (10s)
+[  3184s]     100 Hz  shift10   B   426 Nc   656 | M5  -11.5  M10  -15.8  M20  -15.8  M40  -22.8  (10s)
+[  3195s]     100 Hz  shift30   B   430 Nc   663 | M5    1.2  M10   -6.7  M20   -7.4  M40  -13.6  (11s)
+[  3195s]   100 Hz tape FAILED: ValueError('fp and xp are not of the same length.')
+Traceback (most recent call last):
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 111, in <module>
+    Rm = T if mname in ("exact", "nogeo") else model_room(rk, bool(objs), mname)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 43, in model_room
+    if name == "tape":     return mk(amp=0.0, objs=False, betas=False)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 109, in make_ellipse
+    def make_ellipse(seed=0, amp=WOBBLE_AMP, objs=True, betas=True, area=20.0, ratio=1.5, shift=0.0, beta_override=None):
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 61, in _wobbled_ellipse
+    if amp > 0:
+        ^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 1686, in interp
+    return interp_func(x, xp, fp, left, right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: fp and xp are not of the same length.
+[  3204s]     100 Hz  tape3     B   424 Nc   654 | M5  -21.5  M10  -24.0  M20  -25.4  M40  -29.4  (9s)
+[  3205s]     100 Hz  nogeo     B    32 Nc     0 | M5   -4.0  M10   -8.6  M20  -16.3  M40  -27.2  (0s)
+[fem_cache] real_ellipse h=0.02 k=3.664+0.03664j: ndof=313846 solved in 35.6s -> real_ellipse_h0.02_k3.663665_0.036637_src2.4901936161855165_1.760129077457011_rb1o0w10s0.npz
+[  3260s]     200 Hz  exact     B   424 Nc   653 | M5  -27.7  M10  -29.8  M20  -30.6  M40  -34.1  (10s)
+[  3260s]   200 Hz flat FAILED: ValueError('fp and xp are not of the same length.')
+Traceback (most recent call last):
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 111, in <module>
+    Rm = T if mname in ("exact", "nogeo") else model_room(rk, bool(objs), mname)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 38, in model_room
+    if name == "flat":     return mk(amp=0.0, objs=objs)
+                                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 109, in make_ellipse
+    def make_ellipse(seed=0, amp=WOBBLE_AMP, objs=True, betas=True, area=20.0, ratio=1.5, shift=0.0, beta_override=None):
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 61, in _wobbled_ellipse
+    if amp > 0:
+        ^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 1686, in interp
+    return interp_func(x, xp, fp, left, right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: fp and xp are not of the same length.
+[  3269s]     200 Hz  rigid     B   424 Nc   653 | M5  -15.4  M10  -19.9  M20  -22.4  M40  -28.0  (9s)
+[  3280s]     200 Hz  betamean  B   424 Nc   653 | M5  -21.0  M10  -24.8  M20  -25.9  M40  -29.0  (11s)
+[  3289s]     200 Hz  shift1    B   424 Nc   653 | M5  -22.3  M10  -27.4  M20  -27.9  M40  -31.6  (10s)
+[  3299s]     200 Hz  shift3    B   424 Nc   654 | M5  -16.6  M10  -20.3  M20  -22.3  M40  -25.8  (9s)
+[  3308s]     200 Hz  shift10   B   426 Nc   656 | M5   -7.6  M10  -10.6  M20  -12.6  M40  -16.3  (10s)
+[  3318s]     200 Hz  shift30   B   430 Nc   663 | M5    2.7  M10   -1.8  M20   -3.5  M40   -8.4  (10s)
+[  3318s]   200 Hz tape FAILED: ValueError('fp and xp are not of the same length.')
+Traceback (most recent call last):
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 111, in <module>
+    Rm = T if mname in ("exact", "nogeo") else model_room(rk, bool(objs), mname)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 43, in model_room
+    if name == "tape":     return mk(amp=0.0, objs=False, betas=False)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 109, in make_ellipse
+    def make_ellipse(seed=0, amp=WOBBLE_AMP, objs=True, betas=True, area=20.0, ratio=1.5, shift=0.0, beta_override=None):
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 61, in _wobbled_ellipse
+    if amp > 0:
+        ^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 1686, in interp
+    return interp_func(x, xp, fp, left, right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: fp and xp are not of the same length.
+[  3328s]     200 Hz  tape3     B   424 Nc   654 | M5  -13.3  M10  -17.4  M20  -21.7  M40  -23.9  (10s)
+[  3328s]     200 Hz  nogeo     B    63 Nc     0 | M5   -3.2  M10   -4.0  M20  -13.5  M40  -24.0  (0s)
+[fem_cache] real_ellipse h=0.02 k=5.495+0.05495j: ndof=313846 solved in 39.7s -> real_ellipse_h0.02_k5.495497_0.054955_src2.4901936161855165_1.760129077457011_rb1o0w10s0.npz
+[  3389s]     300 Hz  exact     B   424 Nc   653 | M5  -32.0  M10  -28.4  M20  -28.2  M40  -32.0  (9s)
+[  3389s]   300 Hz flat FAILED: ValueError('fp and xp are not of the same length.')
+Traceback (most recent call last):
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 111, in <module>
+    Rm = T if mname in ("exact", "nogeo") else model_room(rk, bool(objs), mname)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 38, in model_room
+    if name == "flat":     return mk(amp=0.0, objs=objs)
+                                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 109, in make_ellipse
+    def make_ellipse(seed=0, amp=WOBBLE_AMP, objs=True, betas=True, area=20.0, ratio=1.5, shift=0.0, beta_override=None):
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 61, in _wobbled_ellipse
+    if amp > 0:
+        ^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 1686, in interp
+    return interp_func(x, xp, fp, left, right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: fp and xp are not of the same length.
+[  3398s]     300 Hz  rigid     B   424 Nc   653 | M5  -15.6  M10  -18.1  M20  -22.3  M40  -25.7  (9s)
+[  3407s]     300 Hz  betamean  B   424 Nc   653 | M5  -20.1  M10  -21.2  M20  -25.5  M40  -27.7  (9s)
+[  3416s]     300 Hz  shift1    B   424 Nc   653 | M5  -19.3  M10  -20.9  M20  -26.2  M40  -28.3  (9s)
+[  3425s]     300 Hz  shift3    B   424 Nc   654 | M5  -11.2  M10  -13.5  M20  -19.0  M40  -23.6  (9s)
+[  3435s]     300 Hz  shift10   B   426 Nc   656 | M5   -4.5  M10   -6.2  M20   -7.8  M40  -13.7  (10s)
+[  3443s]     300 Hz  shift30   B   430 Nc   663 | M5    2.6  M10    0.6  M20   -1.0  M40   -4.4  (9s)
+[  3443s]   300 Hz tape FAILED: ValueError('fp and xp are not of the same length.')
+Traceback (most recent call last):
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 111, in <module>
+    Rm = T if mname in ("exact", "nogeo") else model_room(rk, bool(objs), mname)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 43, in model_room
+    if name == "tape":     return mk(amp=0.0, objs=False, betas=False)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 109, in make_ellipse
+    def make_ellipse(seed=0, amp=WOBBLE_AMP, objs=True, betas=True, area=20.0, ratio=1.5, shift=0.0, beta_override=None):
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 61, in _wobbled_ellipse
+    if amp > 0:
+        ^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 1686, in interp
+    return interp_func(x, xp, fp, left, right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: fp and xp are not of the same length.
+[  3452s]     300 Hz  tape3     B   424 Nc   654 | M5  -10.9  M10  -12.8  M20  -18.1  M40  -21.6  (8s)
+[  3452s]     300 Hz  nogeo     B    95 Nc     0 | M5   -1.9  M10   -3.3  M20  -10.0  M40  -15.2  (1s)
+[fem_cache] real_ellipse h=0.02 k=9.159+0.09159j: ndof=313846 solved in 42.3s -> real_ellipse_h0.02_k9.159162_0.091592_src2.4901936161855165_1.760129077457011_rb1o0w10s0.npz
+[  3519s]     500 Hz  exact     B   611 Nc   952 | M5  -33.7  M10  -34.3  M20  -30.6  M40  -31.4  (12s)
+[  3519s]   500 Hz flat FAILED: ValueError('fp and xp are not of the same length.')
+Traceback (most recent call last):
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 111, in <module>
+    Rm = T if mname in ("exact", "nogeo") else model_room(rk, bool(objs), mname)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 38, in model_room
+    if name == "flat":     return mk(amp=0.0, objs=objs)
+                                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 109, in make_ellipse
+    def make_ellipse(seed=0, amp=WOBBLE_AMP, objs=True, betas=True, area=20.0, ratio=1.5, shift=0.0, beta_override=None):
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 61, in _wobbled_ellipse
+    if amp > 0:
+        ^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 1686, in interp
+    return interp_func(x, xp, fp, left, right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: fp and xp are not of the same length.
+[  3530s]     500 Hz  rigid     B   611 Nc   952 | M5  -16.6  M10  -17.6  M20  -20.4  M40  -23.1  (11s)
+[  3540s]     500 Hz  betamean  B   611 Nc   952 | M5  -21.4  M10  -22.1  M20  -25.0  M40  -26.3  (10s)
+[  3552s]     500 Hz  shift1    B   611 Nc   953 | M5  -19.1  M10  -20.4  M20  -21.9  M40  -24.4  (12s)
+[  3565s]     500 Hz  shift3    B   611 Nc   954 | M5  -10.5  M10  -11.2  M20  -13.8  M40  -16.6  (13s)
+[  3578s]     500 Hz  shift10   B   613 Nc   956 | M5   -1.7  M10   -1.9  M20   -4.4  M40   -5.9  (13s)
+[  3591s]     500 Hz  shift30   B   620 Nc   967 | M5    0.3  M10    0.5  M20   -0.5  M40   -3.0  (13s)
+[  3591s]   500 Hz tape FAILED: ValueError('fp and xp are not of the same length.')
+Traceback (most recent call last):
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 111, in <module>
+    Rm = T if mname in ("exact", "nogeo") else model_room(rk, bool(objs), mname)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 43, in model_room
+    if name == "tape":     return mk(amp=0.0, objs=False, betas=False)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 109, in make_ellipse
+    def make_ellipse(seed=0, amp=WOBBLE_AMP, objs=True, betas=True, area=20.0, ratio=1.5, shift=0.0, beta_override=None):
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 61, in _wobbled_ellipse
+    if amp > 0:
+        ^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 1686, in interp
+    return interp_func(x, xp, fp, left, right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: fp and xp are not of the same length.
+[  3603s]     500 Hz  tape3     B   611 Nc   954 | M5  -10.1  M10  -11.0  M20  -12.9  M40  -15.9  (12s)
+[  3604s]     500 Hz  nogeo     B   158 Nc     0 | M5   -0.9  M10   -1.4  M20   -3.2  M40  -10.9  (1s)
+[fem_cache] real_ellipse h=0.02 k=12.82+0.1282j: ndof=313846 solved in 42.9s -> real_ellipse_h0.02_k12.822827_0.128228_src2.4901936161855165_1.760129077457011_rb1o0w10s0.npz
+[  3678s]     700 Hz  exact     B   849 Nc  1334 | M5  -34.3  M10  -37.7  M20  -31.0  M40  -31.0  (18s)
+[  3678s]   700 Hz flat FAILED: ValueError('fp and xp are not of the same length.')
+Traceback (most recent call last):
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 111, in <module>
+    Rm = T if mname in ("exact", "nogeo") else model_room(rk, bool(objs), mname)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 38, in model_room
+    if name == "flat":     return mk(amp=0.0, objs=objs)
+                                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 109, in make_ellipse
+    def make_ellipse(seed=0, amp=WOBBLE_AMP, objs=True, betas=True, area=20.0, ratio=1.5, shift=0.0, beta_override=None):
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 61, in _wobbled_ellipse
+    if amp > 0:
+        ^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 1686, in interp
+    return interp_func(x, xp, fp, left, right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: fp and xp are not of the same length.
+[  3697s]     700 Hz  rigid     B   849 Nc  1334 | M5  -17.9  M10  -18.7  M20  -20.1  M40  -21.8  (19s)
+[  3712s]     700 Hz  betamean  B   849 Nc  1334 | M5  -22.3  M10  -22.7  M20  -24.1  M40  -25.6  (15s)
+[  3731s]     700 Hz  shift1    B   849 Nc  1334 | M5  -14.7  M10  -15.4  M20  -17.7  M40  -19.6  (19s)
+[  3750s]     700 Hz  shift3    B   850 Nc  1335 | M5   -6.5  M10   -7.2  M20   -9.4  M40  -12.6  (19s)
+[  3769s]     700 Hz  shift10   B   853 Nc  1339 | M5    0.0  M10   -0.9  M20   -1.9  M40   -4.2  (20s)
+[  3789s]     700 Hz  shift30   B   862 Nc  1354 | M5   -1.6  M10   -2.1  M20   -3.7  M40   -4.2  (19s)
+[  3789s]   700 Hz tape FAILED: ValueError('fp and xp are not of the same length.')
+Traceback (most recent call last):
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 111, in <module>
+    Rm = T if mname in ("exact", "nogeo") else model_room(rk, bool(objs), mname)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 43, in model_room
+    if name == "tape":     return mk(amp=0.0, objs=False, betas=False)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 109, in make_ellipse
+    def make_ellipse(seed=0, amp=WOBBLE_AMP, objs=True, betas=True, area=20.0, ratio=1.5, shift=0.0, beta_override=None):
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 61, in _wobbled_ellipse
+    if amp > 0:
+        ^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 1686, in interp
+    return interp_func(x, xp, fp, left, right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: fp and xp are not of the same length.
+[  3803s]     700 Hz  tape3     B   850 Nc  1335 | M5   -6.4  M10   -6.9  M20   -9.2  M40  -11.5  (15s)
+[  3805s]     700 Hz  nogeo     B   220 Nc     0 | M5   -0.7  M10   -0.8  M20   -2.9  M40   -7.3  (1s)
+[fem_cache] real_ellipse h=0.02 k=18.32+0.1832j: ndof=313846 solved in 42.0s -> real_ellipse_h0.02_k18.318325_0.183183_src2.4901936161855165_1.760129077457011_rb1o0w10s0.npz
+[  3892s]    1000 Hz  exact     B  1206 Nc  1905 | M5  -35.5  M10  -37.1  M20  -34.0  M40  -31.5  (35s)
+[  3892s]   1000 Hz flat FAILED: ValueError('fp and xp are not of the same length.')
+Traceback (most recent call last):
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 111, in <module>
+    Rm = T if mname in ("exact", "nogeo") else model_room(rk, bool(objs), mname)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 38, in model_room
+    if name == "flat":     return mk(amp=0.0, objs=objs)
+                                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 109, in make_ellipse
+    def make_ellipse(seed=0, amp=WOBBLE_AMP, objs=True, betas=True, area=20.0, ratio=1.5, shift=0.0, beta_override=None):
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 61, in _wobbled_ellipse
+    if amp > 0:
+        ^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 1686, in interp
+    return interp_func(x, xp, fp, left, right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: fp and xp are not of the same length.
+[  3930s]    1000 Hz  rigid     B  1206 Nc  1905 | M5  -20.5  M10  -20.6  M20  -21.2  M40  -23.2  (38s)
+[  3968s]    1000 Hz  betamean  B  1206 Nc  1905 | M5  -23.8  M10  -24.6  M20  -25.0  M40  -26.8  (39s)
+[  4010s]    1000 Hz  shift1    B  1207 Nc  1906 | M5  -13.6  M10  -13.4  M20  -15.0  M40  -16.8  (41s)
+[  4047s]    1000 Hz  shift3    B  1208 Nc  1908 | M5   -5.0  M10   -5.5  M20   -7.2  M40   -9.1  (38s)
+[  4089s]    1000 Hz  shift10   B  1211 Nc  1913 | M5   -0.4  M10   -0.9  M20   -1.2  M40   -2.5  (41s)
+[  4133s]    1000 Hz  shift30   B  1224 Nc  1934 | M5   -0.9  M10   -0.1  M20   -1.8  M40   -2.6  (44s)
+[  4133s]   1000 Hz tape FAILED: ValueError('fp and xp are not of the same length.')
+Traceback (most recent call last):
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 111, in <module>
+    Rm = T if mname in ("exact", "nogeo") else model_room(rk, bool(objs), mname)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 43, in model_room
+    if name == "tape":     return mk(amp=0.0, objs=False, betas=False)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 109, in make_ellipse
+    def make_ellipse(seed=0, amp=WOBBLE_AMP, objs=True, betas=True, area=20.0, ratio=1.5, shift=0.0, beta_override=None):
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 61, in _wobbled_ellipse
+    if amp > 0:
+        ^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 1686, in interp
+    return interp_func(x, xp, fp, left, right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: fp and xp are not of the same length.
+[  4174s]    1000 Hz  tape3     B  1208 Nc  1908 | M5   -4.8  M10   -5.2  M20   -6.8  M40   -8.6  (40s)
+[  4176s]    1000 Hz  nogeo     B   315 Nc     0 | M5   -1.1  M10   -1.4  M20   -2.5  M40   -5.2  (2s)
+[fem_cache] real_ellipse h=0.02 k=22.9+0.229j: ndof=313846 solved in 64.4s -> real_ellipse_h0.02_k22.897906_0.228979_src2.4901936161855165_1.760129077457011_rb1o0w10s0.npz
+[  4317s]    1250 Hz  exact     B  1504 Nc  2382 | M5  -35.8  M10  -35.4  M20  -34.8  M40  -32.9  (62s)
+[  4317s]   1250 Hz flat FAILED: ValueError('fp and xp are not of the same length.')
+Traceback (most recent call last):
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 111, in <module>
+    Rm = T if mname in ("exact", "nogeo") else model_room(rk, bool(objs), mname)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 38, in model_room
+    if name == "flat":     return mk(amp=0.0, objs=objs)
+                                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 109, in make_ellipse
+    def make_ellipse(seed=0, amp=WOBBLE_AMP, objs=True, betas=True, area=20.0, ratio=1.5, shift=0.0, beta_override=None):
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 61, in _wobbled_ellipse
+    if amp > 0:
+        ^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 1686, in interp
+    return interp_func(x, xp, fp, left, right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: fp and xp are not of the same length.
+[  4372s]    1250 Hz  rigid     B  1504 Nc  2382 | M5  -18.5  M10  -20.8  M20  -20.9  M40  -21.9  (55s)
+[  4425s]    1250 Hz  betamean  B  1504 Nc  2382 | M5  -22.2  M10  -24.4  M20  -25.0  M40  -26.1  (54s)
+[  4481s]    1250 Hz  shift1    B  1505 Nc  2383 | M5  -12.8  M10  -12.5  M20  -13.9  M40  -14.7  (56s)
+[  4534s]    1250 Hz  shift3    B  1506 Nc  2385 | M5   -4.8  M10   -4.9  M20   -6.2  M40   -6.9  (53s)
+[  4593s]    1250 Hz  shift10   B  1510 Nc  2392 | M5   -1.0  M10   -1.6  M20   -1.7  M40   -2.5  (58s)
+[  4650s]    1250 Hz  shift30   B  1527 Nc  2418 | M5   -2.5  M10   -3.4  M20   -3.5  M40   -4.1  (57s)
+[  4650s]   1250 Hz tape FAILED: ValueError('fp and xp are not of the same length.')
+Traceback (most recent call last):
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 111, in <module>
+    Rm = T if mname in ("exact", "nogeo") else model_room(rk, bool(objs), mname)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 43, in model_room
+    if name == "tape":     return mk(amp=0.0, objs=False, betas=False)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 109, in make_ellipse
+    def make_ellipse(seed=0, amp=WOBBLE_AMP, objs=True, betas=True, area=20.0, ratio=1.5, shift=0.0, beta_override=None):
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 61, in _wobbled_ellipse
+    if amp > 0:
+        ^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 1686, in interp
+    return interp_func(x, xp, fp, left, right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: fp and xp are not of the same length.
+[  4695s]    1250 Hz  tape3     B  1506 Nc  2385 | M5   -4.6  M10   -4.8  M20   -6.0  M40   -6.7  (44s)
+[  4697s]    1250 Hz  nogeo     B   393 Nc     0 | M5   -0.6  M10   -1.2  M20   -2.3  M40   -4.7  (2s)
+[fem_cache] real_ellipse h=0.02 k=27.48+0.2748j: ndof=313846 solved in 40.6s -> real_ellipse_h0.02_k27.477487_0.274775_src2.4901936161855165_1.760129077457011_rb1o0w10s0.npz
+[  4840s]    1500 Hz  exact     B  1802 Nc  2858 | M5  -33.9  M10  -38.3  M20  -35.6  M40  -32.5  (92s)
+[  4840s]   1500 Hz flat FAILED: ValueError('fp and xp are not of the same length.')
+Traceback (most recent call last):
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 111, in <module>
+    Rm = T if mname in ("exact", "nogeo") else model_room(rk, bool(objs), mname)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 38, in model_room
+    if name == "flat":     return mk(amp=0.0, objs=objs)
+                                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 109, in make_ellipse
+    def make_ellipse(seed=0, amp=WOBBLE_AMP, objs=True, betas=True, area=20.0, ratio=1.5, shift=0.0, beta_override=None):
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 61, in _wobbled_ellipse
+    if amp > 0:
+        ^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 1686, in interp
+    return interp_func(x, xp, fp, left, right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: fp and xp are not of the same length.
+[  4937s]    1500 Hz  rigid     B  1802 Nc  2858 | M5  -21.4  M10  -21.6  M20  -21.8  M40  -22.0  (97s)
+[  5048s]    1500 Hz  betamean  B  1802 Nc  2858 | M5  -25.6  M10  -25.5  M20  -25.9  M40  -25.7  (111s)
+[  5141s]    1500 Hz  shift1    B  1803 Nc  2859 | M5  -12.6  M10  -12.8  M20  -13.7  M40  -14.6  (93s)
+[  5262s]    1500 Hz  shift3    B  1804 Nc  2862 | M5   -4.2  M10   -5.4  M20   -5.8  M40   -6.8  (121s)
+[  5363s]    1500 Hz  shift10   B  1809 Nc  2870 | M5   -2.6  M10   -3.1  M20   -2.9  M40   -3.8  (101s)
+[  5458s]    1500 Hz  shift30   B  1829 Nc  2901 | M5   -2.1  M10   -2.1  M20   -2.9  M40   -3.2  (95s)
+[  5458s]   1500 Hz tape FAILED: ValueError('fp and xp are not of the same length.')
+Traceback (most recent call last):
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 111, in <module>
+    Rm = T if mname in ("exact", "nogeo") else model_room(rk, bool(objs), mname)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/run_tolerance.py", line 43, in model_room
+    if name == "tape":     return mk(amp=0.0, objs=False, betas=False)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 109, in make_ellipse
+    def make_ellipse(seed=0, amp=WOBBLE_AMP, objs=True, betas=True, area=20.0, ratio=1.5, shift=0.0, beta_override=None):
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/realroom/rooms_real.py", line 61, in _wobbled_ellipse
+    if amp > 0:
+        ^^^^^^^^
+  File "/Users/antonykuo/Desktop/NeuralSDF_ESM/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 1686, in interp
+    return interp_func(x, xp, fp, left, right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: fp and xp are not of the same length.
+[  5521s]    1500 Hz  tape3     B  1804 Nc  2862 | M5   -4.0  M10   -5.1  M20   -5.5  M40   -6.5  (63s)
+[  5523s]    1500 Hz  nogeo     B   472 Nc     0 | M5   -0.7  M10   -1.5  M20   -2.9  M40   -5.3  (2s)
+[  5523s] TOLERANCE DONE

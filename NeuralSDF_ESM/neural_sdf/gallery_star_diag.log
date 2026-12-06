@@ -1,0 +1,11 @@
+star5_r0.5 500 Hz  pin 12508  zones tip<0.5 361, reent<0.5 1609, rest 10538
+  wedge terms 2  delta 6.9 cm  B  451 Nc  710  BVP  -43.4 dB  | tip<0.5  -43.6  reent<0.5  -41.3  rest  -43.8  (2s)
+  wedge terms 2  delta 3.4 cm  B  910 Nc 1440  BVP  -41.9 dB  | tip<0.5  -42.1  reent<0.5  -39.8  rest  -42.3  (4s)
+  wedge terms 2  delta 1.7 cm  B 1810 Nc 2880  BVP  -40.6 dB  | tip<0.5  -40.7  reent<0.5  -38.5  rest  -41.0  (10s)
+  wedge terms 4  delta 6.9 cm  B  451 Nc  710  BVP  -43.4 dB  | tip<0.5  -43.6  reent<0.5  -41.3  rest  -43.8  (2s)
+  wedge terms 4  delta 3.4 cm  B  910 Nc 1440  BVP  -41.9 dB  | tip<0.5  -42.1  reent<0.5  -39.8  rest  -42.3  (4s)
+  wedge terms 4  delta 1.7 cm  B 1810 Nc 2880  BVP  -40.6 dB  | tip<0.5  -40.7  reent<0.5  -38.5  rest  -41.0  (13s)
+  wedge terms 6  delta 6.9 cm  B  451 Nc  710  BVP  -43.4 dB  | tip<0.5  -43.6  reent<0.5  -41.3  rest  -43.8  (1041s)
+  wedge terms 6  delta 3.4 cm  B  910 Nc 1440  BVP  -41.9 dB  | tip<0.5  -42.1  reent<0.5  -39.8  rest  -42.3  (6s)
+  wedge terms 6  delta 1.7 cm  B 1810 Nc 2880  BVP  -40.6 dB  | tip<0.5  -40.7  reent<0.5  -38.5  rest  -41.0  (12s)
+DIAG DONE

@@ -1,0 +1,108 @@
+[     0s] ==== circle  (円)  area 20.00 m2  corners []
+[    15s]    100 Hz  ndof 412480 (0s)  room delta 10.0 cm  auto delta 10.0 cm (r_p10 50, r_min 50 cm)  wedge 0 | room: B 206 BVP  -89.4 est  -32.3  auto: B 206 BVP  -74.3 est  -32.3
+[    26s]    300 Hz  ndof 412480 (0s)  room delta 10.0 cm  auto delta 10.0 cm (r_p10 50, r_min 50 cm)  wedge 0 | room: B 206 BVP  -75.2 est  -24.6  auto: B 206 BVP  -66.0 est  -24.6
+[fem_cache] gal_circle h=0.02 k=9.159+0.09159j: ndof=412480 solved in 25.4s -> gal_circle_h0.02_k9.159162_0.091592_src2.0231325220201604_2.2231325220201605.npz
+[    63s]    500 Hz  ndof 412480 (26s)  room delta 6.9 cm  auto delta 6.9 cm (r_p10 50, r_min 50 cm)  wedge 0 | room: B 284 BVP  -74.0 est  -30.2  auto: B 296 BVP  -74.3 est  -30.2
+[fem_cache] gal_circle h=0.02 k=12.82+0.1282j: ndof=412480 solved in 25.3s -> gal_circle_h0.02_k12.822827_0.128228_src2.0231325220201604_2.2231325220201605.npz
+[   103s]    700 Hz  ndof 412480 (26s)  room delta 4.9 cm  auto delta 4.9 cm (r_p10 50, r_min 50 cm)  wedge 0 | room: B 395 BVP  -70.5 est  -32.0  auto: B 412 BVP  -70.7 est  -32.0
+[fem_cache] gal_circle h=0.02 k=18.32+0.1832j: ndof=412480 solved in 25.2s -> gal_circle_h0.02_k18.318325_0.183183_src2.0231325220201604_2.2231325220201605.npz
+[   146s]   1000 Hz  ndof 412480 (25s)  room delta 3.4 cm  auto delta 3.4 cm (r_p10 50, r_min 50 cm)  wedge 0 | room: B 562 BVP  -66.7 est  -35.0  auto: B 585 BVP  -66.6 est  -35.0
+[   146s] ==== ellipse  (楕円 1.5:1)  area 20.00 m2  corners []
+[fem_cache] gal_ellipse h=0.02 k=1.832+0.01832j: ndof=483369 solved in 30.4s -> gal_ellipse_h0.02_k1.831832_0.018318_src2.4901936161855165_1.760129077457011.npz
+[   197s]    100 Hz  ndof 483369 (31s)  room delta 10.0 cm  auto delta 10.0 cm (r_p10 50, r_min 50 cm)  wedge 0 | room: B 212 BVP  -77.7 est  -33.7  auto: B 212 BVP  -78.9 est  -33.7
+[fem_cache] gal_ellipse h=0.02 k=5.495+0.05495j: ndof=483369 solved in 30.0s -> gal_ellipse_h0.02_k5.495497_0.054955_src2.4901936161855165_1.760129077457011.npz
+[   242s]    300 Hz  ndof 483369 (30s)  room delta 10.0 cm  auto delta 10.0 cm (r_p10 50, r_min 50 cm)  wedge 0 | room: B 212 BVP  -68.9 est  -29.5  auto: B 212 BVP  -75.7 est  -29.5
+[fem_cache] gal_ellipse h=0.02 k=9.159+0.09159j: ndof=483369 solved in 30.8s -> gal_ellipse_h0.02_k9.159162_0.091592_src2.4901936161855165_1.760129077457011.npz
+[   290s]    500 Hz  ndof 483369 (31s)  room delta 6.9 cm  auto delta 6.9 cm (r_p10 50, r_min 50 cm)  wedge 0 | room: B 293 BVP  -73.7 est  -30.7  auto: B 305 BVP  -73.3 est  -30.7
+[fem_cache] gal_ellipse h=0.02 k=12.82+0.1282j: ndof=483369 solved in 30.2s -> gal_ellipse_h0.02_k12.822827_0.128228_src2.4901936161855165_1.760129077457011.npz
+[   339s]    700 Hz  ndof 483369 (31s)  room delta 4.9 cm  auto delta 4.9 cm (r_p10 50, r_min 50 cm)  wedge 0 | room: B 407 BVP  -70.8 est  -34.0  auto: B 424 BVP  -71.8 est  -34.0
+[fem_cache] gal_ellipse h=0.02 k=18.32+0.1832j: ndof=483369 solved in 33.0s -> gal_ellipse_h0.02_k18.318325_0.183183_src2.4901936161855165_1.760129077457011.npz
+[   396s]   1000 Hz  ndof 483369 (33s)  room delta 3.4 cm  auto delta 3.4 cm (r_p10 50, r_min 50 cm)  wedge 0 | room: B 579 BVP  -67.3 est  -35.5  auto: B 603 BVP  -67.6 est  -35.5
+[   396s] ==== rounded_rect  (角丸矩形 R50)  area 19.79 m2  corners []
+[fem_cache] gal_rounded_rect h=0.02 k=1.832+0.01832j: ndof=408325 solved in 22.6s -> gal_rounded_rect_h0.02_k1.831832_0.018318_src1.1_1.4.npz
+[   433s]    100 Hz  ndof 408325 (23s)  room delta 10.0 cm  auto delta 10.0 cm (r_p10 50, r_min 50 cm)  wedge 0 | room: B 222 BVP  -75.0 est  -34.0  auto: B 222 BVP  -67.4 est  -34.0
+[fem_cache] gal_rounded_rect h=0.02 k=5.495+0.05495j: ndof=408325 solved in 129.6s -> gal_rounded_rect_h0.02_k5.495497_0.054955_src1.1_1.4.npz
+[   574s]    300 Hz  ndof 408325 (130s)  room delta 10.0 cm  auto delta 10.0 cm (r_p10 50, r_min 50 cm)  wedge 0 | room: B 222 BVP  -57.8 est  -29.1  auto: B 222 BVP  -57.4 est  -29.1
+[fem_cache] gal_rounded_rect h=0.02 k=9.159+0.09159j: ndof=408325 solved in 472.5s -> gal_rounded_rect_h0.02_k9.159162_0.091592_src1.1_1.4.npz
+[  1059s]    500 Hz  ndof 408325 (473s)  room delta 6.9 cm  auto delta 6.9 cm (r_p10 50, r_min 50 cm)  wedge 0 | room: B 307 BVP  -65.3 est  -29.5  auto: B 320 BVP  -56.3 est  -29.5
+[fem_cache] gal_rounded_rect h=0.02 k=12.82+0.1282j: ndof=408325 solved in 231.1s -> gal_rounded_rect_h0.02_k12.822827_0.128228_src1.1_1.4.npz
+[  1305s]    700 Hz  ndof 408325 (232s)  room delta 4.9 cm  auto delta 4.9 cm (r_p10 50, r_min 50 cm)  wedge 0 | room: B 427 BVP  -63.0 est  -32.8  auto: B 445 BVP  -56.6 est  -32.7
+[fem_cache] gal_rounded_rect h=0.02 k=18.32+0.1832j: ndof=408325 solved in 377.7s -> gal_rounded_rect_h0.02_k18.318325_0.183183_src1.1_1.4.npz
+[  1704s]   1000 Hz  ndof 408325 (378s)  room delta 3.4 cm  auto delta 3.4 cm (r_p10 50, r_min 50 cm)  wedge 0 | room: B 607 BVP  -63.0 est  -35.8  auto: B 632 BVP  -64.0 est  -35.8
+[  1704s] ==== rect  (矩形 5×4（90°）)  area 20.00 m2  corners [90]
+[fem_cache] gal_rect h=0.02 k=1.832+0.01832j: ndof=412927 solved in 28.2s -> gal_rect_h0.02_k1.831832_0.018318_src1.1_1.4.npz
+[  1749s]    100 Hz  ndof 412927 (29s)  room delta 10.0 cm  auto delta 10.0 cm (r_p10 50, r_min 50 cm)  wedge 0 | room: B 232 BVP  -94.7 est  -33.4  auto: B 232 BVP  -90.9 est  -33.7
+[fem_cache] gal_rect h=0.02 k=5.495+0.05495j: ndof=412927 solved in 28.9s -> gal_rect_h0.02_k5.495497_0.054955_src1.1_1.4.npz
+[  1790s]    300 Hz  ndof 412927 (29s)  room delta 10.0 cm  auto delta 10.0 cm (r_p10 50, r_min 50 cm)  wedge 0 | room: B 232 BVP  -82.3 est  -30.7  auto: B 232 BVP  -79.5 est  -30.9
+[  2702s]    500 Hz  ndof 412927 (0s)  room delta 6.9 cm  auto delta 6.9 cm (r_p10 50, r_min 50 cm)  wedge 0 | room: B 322 BVP  -74.4 est  -30.2  auto: B 336 BVP  -81.6 est  -30.8
+[fem_cache] gal_rect h=0.02 k=12.82+0.1282j: ndof=412927 solved in 29.5s -> gal_rect_h0.02_k12.822827_0.128228_src1.1_1.4.npz
+[  2750s]    700 Hz  ndof 412927 (30s)  room delta 4.9 cm  auto delta 4.9 cm (r_p10 50, r_min 50 cm)  wedge 0 | room: B 449 BVP  -75.7 est  -32.6  auto: B 467 BVP  -81.8 est  -32.9
+[fem_cache] gal_rect h=0.02 k=18.32+0.1832j: ndof=412927 solved in 28.0s -> gal_rect_h0.02_k18.318325_0.183183_src1.1_1.4.npz
+[  2799s]   1000 Hz  ndof 412927 (28s)  room delta 3.4 cm  auto delta 3.4 cm (r_p10 50, r_min 50 cm)  wedge 0 | room: B 638 BVP  -75.5 est  -36.0  auto: B 664 BVP  -75.3 est  -36.0
+[  2799s] ==== triangle  (正三角形（60°）)  area 20.00 m2  corners [60]
+[fem_cache] gal_triangle h=0.02 k=1.832+0.01832j: ndof=412179 solved in 545.4s -> gal_triangle_h0.02_k1.831832_0.018318_src2.798088489694245_1.6618873042551412.npz
+[  3365s]    100 Hz  ndof 412179 (546s)  room delta 10.0 cm  auto delta 10.0 cm (r_p10 50, r_min 50 cm)  wedge 0 | room: B 262 BVP  -56.3 est  -31.3  auto: B 262 BVP  -67.0 est  -31.4
+[fem_cache] gal_triangle h=0.02 k=5.495+0.05495j: ndof=412179 solved in 283.9s -> gal_triangle_h0.02_k5.495497_0.054955_src2.798088489694245_1.6618873042551412.npz
+[  3665s]    300 Hz  ndof 412179 (284s)  room delta 10.0 cm  auto delta 10.0 cm (r_p10 50, r_min 50 cm)  wedge 0 | room: B 262 BVP  -63.6 est  -27.0  auto: B 262 BVP  -74.0 est  -27.9
+[fem_cache] gal_triangle h=0.02 k=9.159+0.09159j: ndof=412179 solved in 23.5s -> gal_triangle_h0.02_k9.159162_0.091592_src2.798088489694245_1.6618873042551412.npz
+[  3706s]    500 Hz  ndof 412179 (24s)  room delta 6.9 cm  auto delta 6.9 cm (r_p10 50, r_min 50 cm)  wedge 0 | room: B 364 BVP  -64.5 est  -29.9  auto: B 379 BVP  -79.0 est  -30.4
+[fem_cache] gal_triangle h=0.02 k=12.82+0.1282j: ndof=412179 solved in 23.6s -> gal_triangle_h0.02_k12.822827_0.128228_src2.798088489694245_1.6618873042551412.npz
+[  3750s]    700 Hz  ndof 412179 (24s)  room delta 4.9 cm  auto delta 4.9 cm (r_p10 50, r_min 50 cm)  wedge 0 | room: B 507 BVP  -70.1 est  -32.4  auto: B 528 BVP  -79.3 est  -32.6
+[fem_cache] gal_triangle h=0.02 k=18.32+0.1832j: ndof=412179 solved in 23.0s -> gal_triangle_h0.02_k18.318325_0.183183_src2.798088489694245_1.6618873042551412.npz
+[  3799s]   1000 Hz  ndof 412179 (23s)  room delta 3.4 cm  auto delta 3.4 cm (r_p10 50, r_min 50 cm)  wedge 0 | room: B 721 BVP  -70.2 est  -34.5  auto: B 751 BVP  -74.9 est  -34.7
+[  3799s] ==== hexagon  (正六角形（120°）)  area 20.00 m2  corners [120]
+[fem_cache] gal_hexagon h=0.02 k=1.832+0.01832j: ndof=411811 solved in 30.1s -> gal_hexagon_h0.02_k1.831832_0.018318_src2.1745276335252113_2.102811414134754.npz
+[  3854s]    100 Hz  ndof 411811 (31s)  room delta 10.0 cm  auto delta 10.0 cm (r_p10 50, r_min 50 cm)  wedge 0 | room: B 215 BVP  -70.5 est  -31.8  auto: B 215 BVP  -66.4 est  -31.9
+[fem_cache] gal_hexagon h=0.02 k=5.495+0.05495j: ndof=411811 solved in 33.2s -> gal_hexagon_h0.02_k5.495497_0.054955_src2.1745276335252113_2.102811414134754.npz
+[  3899s]    300 Hz  ndof 411811 (34s)  room delta 10.0 cm  auto delta 10.0 cm (r_p10 50, r_min 50 cm)  wedge 0 | room: B 215 BVP  -65.3 est  -25.1  auto: B 215 BVP  -69.7 est  -25.1
+[fem_cache] gal_hexagon h=0.02 k=9.159+0.09159j: ndof=411811 solved in 29.9s -> gal_hexagon_h0.02_k9.159162_0.091592_src2.1745276335252113_2.102811414134754.npz
+[  3943s]    500 Hz  ndof 411811 (30s)  room delta 6.9 cm  auto delta 6.9 cm (r_p10 50, r_min 50 cm)  wedge 0 | room: B 299 BVP  -60.4 est  -30.9  auto: B 311 BVP  -66.7 est  -31.0
+[fem_cache] gal_hexagon h=0.02 k=12.82+0.1282j: ndof=411811 solved in 29.9s -> gal_hexagon_h0.02_k12.822827_0.128228_src2.1745276335252113_2.102811414134754.npz
+[  3989s]    700 Hz  ndof 411811 (30s)  room delta 4.9 cm  auto delta 4.9 cm (r_p10 50, r_min 50 cm)  wedge 0 | room: B 414 BVP  -63.0 est  -33.4  auto: B 432 BVP  -68.1 est  -33.4
+[fem_cache] gal_hexagon h=0.02 k=18.32+0.1832j: ndof=411811 solved in 247.5s -> gal_hexagon_h0.02_k18.318325_0.183183_src2.1745276335252113_2.102811414134754.npz
+[  4256s]   1000 Hz  ndof 411811 (248s)  room delta 3.4 cm  auto delta 3.4 cm (r_p10 50, r_min 50 cm)  wedge 0 | room: B 588 BVP  -69.0 est  -35.9  auto: B 615 BVP  -72.4 est  -35.9
+[  4256s] ==== lroom  (L 形（270°）)  area 18.00 m2  corners [90, 270]
+[fem_cache] gal_lroom h=0.02 k=1.832+0.01832j: ndof=423350 solved in 275.7s -> gal_lroom_h0.02_k1.831832_0.018318_src1.3_2.1.npz
+[  4560s]    100 Hz  ndof 423350 (276s)  room delta 10.0 cm  auto delta 10.0 cm (r_p10 50, r_min 2 cm)  wedge 0 | room: B 257 BVP  -18.4 est  -26.6  room+wedge: B 257 BVP  -83.7 est  -32.3  auto: B 257 BVP  -23.1 est  -27.3  auto+wedge: B 257 BVP  -79.5 est  -32.9
+[fem_cache] gal_lroom h=0.02 k=5.495+0.05495j: ndof=423350 solved in 275.7s -> gal_lroom_h0.02_k5.495497_0.054955_src1.3_2.1.npz
+[  4855s]    300 Hz  ndof 423350 (276s)  room delta 10.0 cm  auto delta 10.0 cm (r_p10 50, r_min 2 cm)  wedge 0 | room: B 257 BVP   -7.7 est  -10.1  room+wedge: B 257 BVP  -69.7 est  -28.4  auto: B 257 BVP   -7.6 est  -11.8  auto+wedge: B 257 BVP  -70.7 est  -28.4
+[fem_cache] gal_lroom h=0.02 k=9.159+0.09159j: ndof=423350 solved in 275.7s -> gal_lroom_h0.02_k9.159162_0.091592_src1.3_2.1.npz
+[  5154s]    500 Hz  ndof 423350 (276s)  room delta 6.9 cm  auto delta 6.9 cm (r_p10 50, r_min 2 cm)  wedge 0 | room: B 357 BVP  -17.6 est  -23.6  room+wedge: B 357 BVP  -72.1 est  -30.5  auto: B 371 BVP  -18.1 est  -23.8  auto+wedge: B 371 BVP  -74.7 est  -30.7
+[fem_cache] gal_lroom h=0.02 k=12.82+0.1282j: ndof=423350 solved in 22.3s -> gal_lroom_h0.02_k12.822827_0.128228_src1.3_2.1.npz
+[  5443s]    700 Hz  ndof 423350 (23s)  room delta 4.9 cm  auto delta 4.9 cm (r_p10 50, r_min 2 cm)  wedge 0 | room: B 498 BVP  -26.4 est  -28.0  room+wedge: B 498 BVP  -71.8 est  -33.2  auto: B 518 BVP  -27.3 est  -28.2  auto+wedge: B 518 BVP  -79.5 est  -33.5
+[fem_cache] gal_lroom h=0.02 k=18.32+0.1832j: ndof=423350 solved in 22.4s -> gal_lroom_h0.02_k18.318325_0.183183_src1.3_2.1.npz
+[  5756s]   1000 Hz  ndof 423350 (23s)  room delta 3.4 cm  auto delta 3.4 cm (r_p10 50, r_min 2 cm)  wedge 0 | room: B 708 BVP  -28.4 est  -31.3  room+wedge: B 708 BVP  -72.2 est  -36.4  auto: B 737 BVP  -28.4 est  -31.4  auto+wedge: B 737 BVP  -73.2 est  -36.4
+[  5756s] ==== cross  (十字（270° × 4）)  area 20.00 m2  corners [90, 270]
+[fem_cache] gal_cross h=0.02 k=1.832+0.01832j: ndof=542505 solved in 283.4s -> gal_cross_h0.02_k1.831832_0.018318_src2.5_2.7.npz
+[  6334s]    100 Hz  ndof 542505 (284s)  room delta 10.0 cm  auto delta 8.1 cm (r_p10 32, r_min 2 cm)  wedge 0 | room: B 304 BVP   -0.9 est  -12.5  room+wedge: B 304 BVP  -64.8 est  -25.9  auto: B 376 BVP   -1.7 est  -15.4  auto+wedge: B 376 BVP  -66.6 est  -30.0
+[fem_cache] gal_cross h=0.02 k=5.495+0.05495j: ndof=542505 solved in 30.0s -> gal_cross_h0.02_k5.495497_0.054955_src2.5_2.7.npz
+[  6646s]    300 Hz  ndof 542505 (31s)  room delta 10.0 cm  auto delta 8.1 cm (r_p10 32, r_min 2 cm)  wedge 0 | room: B 304 BVP   -1.9 est   -7.1  room+wedge: B 304 BVP  -65.1 est  -29.8  auto: B 376 BVP   -2.9 est  -10.5  auto+wedge: B 376 BVP  -66.0 est  -32.3
+[fem_cache] gal_cross h=0.02 k=9.159+0.09159j: ndof=542505 solved in 54.3s -> gal_cross_h0.02_k9.159162_0.091592_src2.5_2.7.npz
+[  6732s]    500 Hz  ndof 542505 (55s)  room delta 6.9 cm  auto delta 6.9 cm (r_p10 32, r_min 2 cm)  wedge 0 | room: B 428 BVP  -15.6 est  -17.3  room+wedge: B 428 BVP  -72.9 est  -29.2  auto: B 444 BVP  -15.6 est  -17.3  auto+wedge: B 444 BVP  -73.8 est  -29.2
+[fem_cache] gal_cross h=0.02 k=12.82+0.1282j: ndof=542505 solved in 969.9s -> gal_cross_h0.02_k12.822827_0.128228_src2.5_2.7.npz
+[  7962s]    700 Hz  ndof 542505 (970s)  room delta 4.9 cm  auto delta 4.9 cm (r_p10 32, r_min 2 cm)  wedge 0 | room: B 592 BVP  -12.2 est  -14.2  room+wedge: B 592 BVP  -62.3 est  -32.5  auto: B 618 BVP  -14.3 est  -15.3  auto+wedge: B 618 BVP  -68.4 est  -33.7
+[fem_cache] gal_cross h=0.02 k=18.32+0.1832j: ndof=542505 solved in 29.9s -> gal_cross_h0.02_k18.318325_0.183183_src2.5_2.7.npz
+[  8959s]   1000 Hz  ndof 542505 (30s)  room delta 3.4 cm  auto delta 3.4 cm (r_p10 32, r_min 2 cm)  wedge 0 | room: B 848 BVP  -16.4 est  -17.1  room+wedge: B 848 BVP  -65.5 est  -34.8  auto: B 884 BVP  -16.5 est  -17.2  auto+wedge: B 884 BVP  -65.8 est  -34.8
+[  8959s] ==== star5_r0.5  (5 角星 Ri/Ro=0.5)  area 20.00 m2  corners [53, 235]
+[fem_cache] gal_star5_r0.5 h=0.02 k=1.832+0.01832j: ndof=599501 solved in 624.0s -> gal_star5_r0.5_h0.02_k1.831832_0.018318_src3.7892293143192712_3.4892293143192714.npz
+[ 10537s]    100 Hz  ndof 599501 (625s)  room delta 10.0 cm  auto delta 10.0 cm (r_p10 50, r_min 2 cm)  wedge 0 | room: B 315 BVP  -11.3 est  -30.7  room+wedge: B 315 BVP  -55.5 est  -31.5  auto: B 315 BVP  -13.6 est  -31.2  auto+wedge: B 315 BVP  -54.2 est  -31.8
+[fem_cache] gal_star5_r0.5 h=0.02 k=5.495+0.05495j: ndof=599501 solved in 1040.9s -> gal_star5_r0.5_h0.02_k5.495497_0.054955_src3.7892293143192712_3.4892293143192714.npz
+[ 12616s]    300 Hz  ndof 599501 (1042s)  room delta 10.0 cm  auto delta 10.0 cm (r_p10 50, r_min 2 cm)  wedge 0 | room: B 315 BVP  -21.5 est  -25.8  room+wedge: B 315 BVP  -51.9 est  -28.9  auto: B 315 BVP  -24.6 est  -26.6  auto+wedge: B 315 BVP  -52.0 est  -28.9
+[fem_cache] gal_star5_r0.5 h=0.02 k=9.159+0.09159j: ndof=599501 solved in 45.6s -> gal_star5_r0.5_h0.02_k9.159162_0.091592_src3.7892293143192712_3.4892293143192714.npz
+[ 13680s]    500 Hz  ndof 599501 (46s)  room delta 6.9 cm  auto delta 6.9 cm (r_p10 50, r_min 2 cm)  wedge 0 | room: B 436 BVP  -11.1 est  -16.6  room+wedge: B 436 BVP  -43.5 est  -29.5  auto: B 453 BVP  -16.8 est  -18.6  auto+wedge: B 453 BVP  -43.4 est  -31.1
+[fem_cache] gal_star5_r0.5 h=0.02 k=12.82+0.1282j: ndof=599501 solved in 46.0s -> gal_star5_r0.5_h0.02_k12.822827_0.128228_src3.7892293143192712_3.4892293143192714.npz
+[ 13824s]    700 Hz  ndof 599501 (47s)  room delta 4.9 cm  auto delta 4.9 cm (r_p10 50, r_min 2 cm)  wedge 0 | room: B 605 BVP  -24.3 est  -25.1  room+wedge: B 605 BVP  -44.8 est  -32.6  auto: B 634 BVP  -25.0 est  -26.0  auto+wedge: B 634 BVP  -44.3 est  -33.1
+[fem_cache] gal_star5_r0.5 h=0.02 k=18.32+0.1832j: ndof=599501 solved in 45.8s -> gal_star5_r0.5_h0.02_k18.318325_0.183183_src3.7892293143192712_3.4892293143192714.npz
+[ 15808s]   1000 Hz  ndof 599501 (46s)  room delta 3.4 cm  auto delta 3.4 cm (r_p10 50, r_min 2 cm)  wedge 0 | room: B 863 BVP  -25.4 est  -28.0  room+wedge: B 863 BVP  -44.4 est  -34.2  auto: B 900 BVP  -27.0 est  -29.1  auto+wedge: B 900 BVP  -44.0 est  -35.0
+[ 15808s] ==== star5_r0.6  (5 角星 Ri/Ro=0.6)  area 20.00 m2  corners [69, 219]
+[fem_cache] gal_star5_r0.6 h=0.02 k=1.832+0.01832j: ndof=585307 solved in 986.6s -> gal_star5_r0.6_h0.02_k1.831832_0.018318_src3.4677901921033025_3.1677901921033027.npz
+[ 16844s]    100 Hz  ndof 585307 (987s)  room delta 10.0 cm  auto delta 10.0 cm (r_p10 50, r_min 2 cm)  wedge 0 | room: B 270 BVP  -45.9 est  -28.6  room+wedge: B 270 BVP  -59.8 est  -28.3  auto: B 270 BVP  -50.2 est  -30.7  auto+wedge: B 270 BVP  -59.3 est  -30.5
+[fem_cache] gal_star5_r0.6 h=0.02 k=5.495+0.05495j: ndof=585307 solved in 971.4s -> gal_star5_r0.6_h0.02_k5.495497_0.054955_src3.4677901921033025_3.1677901921033027.npz
+[ 18816s]    300 Hz  ndof 585307 (972s)  room delta 10.0 cm  auto delta 10.0 cm (r_p10 50, r_min 2 cm)  wedge 0 | room: B 270 BVP   -5.5 est  -16.4  room+wedge: B 270 BVP  -43.6 est  -26.3  auto: B 270 BVP   -7.6 est  -16.6  auto+wedge: B 270 BVP  -43.1 est  -26.5
+[fem_cache] gal_star5_r0.6 h=0.02 k=9.159+0.09159j: ndof=585307 solved in 1051.4s -> gal_star5_r0.6_h0.02_k9.159162_0.091592_src3.4677901921033025_3.1677901921033027.npz
+[ 20832s]    500 Hz  ndof 585307 (1052s)  room delta 6.9 cm  auto delta 6.9 cm (r_p10 50, r_min 2 cm)  wedge 0 | room: B 375 BVP  -20.9 est  -25.9  room+wedge: B 375 BVP  -54.5 est  -30.2  auto: B 389 BVP  -25.6 est  -27.4  auto+wedge: B 389 BVP  -54.2 est  -31.2
+[fem_cache] gal_star5_r0.6 h=0.02 k=12.82+0.1282j: ndof=585307 solved in 800.6s -> gal_star5_r0.6_h0.02_k12.822827_0.128228_src3.4677901921033025_3.1677901921033027.npz
+[ 22009s]    700 Hz  ndof 585307 (801s)  room delta 4.9 cm  auto delta 4.9 cm (r_p10 50, r_min 2 cm)  wedge 0 | room: B 522 BVP  -35.5 est  -31.2  room+wedge: B 522 BVP  -50.1 est  -32.2  auto: B 542 BVP  -37.1 est  -32.0  auto+wedge: B 542 BVP  -49.8 est  -32.8
+[fem_cache] gal_star5_r0.6 h=0.02 k=18.32+0.1832j: ndof=585307 solved in 993.7s -> gal_star5_r0.6_h0.02_k18.318325_0.183183_src3.4677901921033025_3.1677901921033027.npz
+[ 23969s]   1000 Hz  ndof 585307 (994s)  room delta 3.4 cm  auto delta 3.4 cm (r_p10 50, r_min 2 cm)  wedge 0 | room: B 740 BVP  -30.0 est  -31.2  room+wedge: B 740 BVP  -43.8 est  -33.3  auto: B 773 BVP  -30.8 est  -31.3  auto+wedge: B 773 BVP  -43.4 est  -33.7
+[ 23969s] GALLERY UPPER DONE

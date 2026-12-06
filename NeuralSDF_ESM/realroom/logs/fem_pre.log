@@ -1,0 +1,16 @@
+[fem_cache] real_rect h=0.02 k=2.748+0.02748j: ndof=232677 solved in 9.2s -> real_rect_h0.02_k2.747749_0.027477_src1.1_1.4_rb1o0w10s0.npz
+[fem_cache] real_rect h=0.02 k=3.206+0.03206j: ndof=232677 solved in 9.3s -> real_rect_h0.02_k3.205707_0.032057_src1.1_1.4_rb1o0w10s0.npz
+[fem_cache] real_rect h=0.02 k=10.99+0.1099j: ndof=232677 solved in 9.1s -> real_rect_h0.02_k10.990995_0.109910_src1.1_1.4_rb1o0w10s0.npz
+[fem_cache] real_rect h=0.02 k=11.91+0.1191j: ndof=232677 solved in 9.1s -> real_rect_h0.02_k11.906911_0.119069_src1.1_1.4_rb1o0w10s0.npz
+[fem_cache] real_rect h=0.02 k=13.74+0.1374j: ndof=232677 solved in 9.1s -> real_rect_h0.02_k13.738743_0.137387_src1.1_1.4_rb1o0w10s0.npz
+[fem_cache] real_rect h=0.02 k=14.65+0.1465j: ndof=232677 solved in 9.1s -> real_rect_h0.02_k14.654660_0.146547_src1.1_1.4_rb1o0w10s0.npz
+[fem_cache] real_rect h=0.02 k=15.57+0.1557j: ndof=232677 solved in 9.1s -> real_rect_h0.02_k15.570576_0.155706_src1.1_1.4_rb1o0w10s0.npz
+[fem_cache] real_rect h=0.02 k=17.4+0.174j: ndof=232677 solved in 9.1s -> real_rect_h0.02_k17.402408_0.174024_src1.1_1.4_rb1o0w10s0.npz
+[fem_cache] real_rect h=0.02 k=19.23+0.1923j: ndof=232677 solved in 9.1s -> real_rect_h0.02_k19.234241_0.192342_src1.1_1.4_rb1o0w10s0.npz
+[fem_cache] real_rect h=0.02 k=20.15+0.2015j: ndof=232677 solved in 9.1s -> real_rect_h0.02_k20.150157_0.201502_src1.1_1.4_rb1o0w10s0.npz
+[fem_cache] real_rect h=0.02 k=21.07+0.2107j: ndof=232677 solved in 9.1s -> real_rect_h0.02_k21.066073_0.210661_src1.1_1.4_rb1o0w10s0.npz
+[fem_cache] real_rect h=0.02 k=21.98+0.2198j: ndof=232677 solved in 9.1s -> real_rect_h0.02_k21.981989_0.219820_src1.1_1.4_rb1o0w10s0.npz
+[fem_cache] real_rect h=0.02 k=23.81+0.2381j: ndof=232677 solved in 9.3s -> real_rect_h0.02_k23.813822_0.238138_src1.1_1.4_rb1o0w10s0.npz
+[fem_cache] real_rect h=0.02 k=24.73+0.2473j: ndof=232677 solved in 9.2s -> real_rect_h0.02_k24.729738_0.247297_src1.1_1.4_rb1o0w10s0.npz
+[fem_cache] real_rect h=0.02 k=25.65+0.2565j: ndof=232677 solved in 9.2s -> real_rect_h0.02_k25.645654_0.256457_src1.1_1.4_rb1o0w10s0.npz
+FEM PRE DONE

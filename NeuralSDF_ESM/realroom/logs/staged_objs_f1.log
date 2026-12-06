@@ -1,0 +1,26 @@
+[     5s] truth real_rect with objects, stages [[100.0, 200.0], [300.0, 500.0], [700.0, 1000.0]], obj_mode from1, union freqs [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0], FEM ready
+[     7s] seed 0 st0 [100.0, 200.0] it   0 J  -13.74 dB | walls mm [-45.8 -78.6 -45.9  74.1] | disc c   165 r  -50 | box c   194 hw [-50.  50.] (2s)
+[    17s] seed 0 st0 [100.0, 200.0] it  20 J  -19.59 dB | walls mm [ -64.6 -113.3   60.4   36.8] | disc c   165 r  -50 | box c   194 hw [-50.  50.] (12s)
+[    26s] seed 0 st0 [100.0, 200.0] it  40 J  -19.59 dB | walls mm [ -65.  -127.8   68.2   45.6] | disc c   165 r  -50 | box c   194 hw [-50.  50.] (22s)
+[    36s] seed 0 st0 [100.0, 200.0] it  60 J  -20.04 dB | walls mm [ -63.1 -116.3   57.2   46.2] | disc c   165 r  -50 | box c   194 hw [-50.  50.] (32s)
+[    46s] seed 0 st0 [100.0, 200.0] it  80 J  -20.10 dB | walls mm [ -68.7 -115.    56.2   43. ] | disc c   165 r  -50 | box c   194 hw [-50.  50.] (41s)
+[    55s] seed 0 st0 [100.0, 200.0] it  99 J  -20.10 dB | walls mm [ -71.  -116.5   53.3   42.9] | disc c   165 r  -50 | box c   194 hw [-50.  50.] (51s)
+[    58s] seed 0 st0 END: wall rms 76.3 mm, disc c 165 mm r -50, box c 194 mm hw [-50.  50.], |beta err| [0.207 0.149 0.054 0.08 ], J(all) -10.7 dB
+[    59s] seed 0 st1 [100.0, 200.0, 300.0, 500.0] it   0 J  -12.82 dB | walls mm [ -81.  -126.5   63.3   52.9] | disc c   157 r  -60 | box c   197 hw [-40.  40.] (54s)
+[    79s] seed 0 st1 [100.0, 200.0, 300.0, 500.0] it  20 J  -10.91 dB | walls mm [-174.1 -260.4  112.3  170.8] | disc c   242 r   -9 | box c   234 hw [-26. -91.] (74s)
+/Users/antonykuo/Desktop/NeuralSDF_ESM/esm_core/geometry_sdf_proj.py:156: RuntimeWarning: invalid value encountered in divide
+  ti /= np.linalg.norm(ti, axis=1, keepdims=True); to /= np.linalg.norm(to, axis=1, keepdims=True)
+[   100s] seed 0 st1 [100.0, 200.0, 300.0, 500.0] it  40 J   -8.29 dB | walls mm [-193.  -329.2  204.2  275.8] | disc c   255 r +110 | box c   268 hw [ -45. -143.] (96s)
+[   123s] seed 0 st1 [100.0, 200.0, 300.0, 500.0] it  60 J   -8.34 dB | walls mm [-209.5 -344.1  232.6  332.8] | disc c   194 r +192 | box c   273 hw [ -46. -151.] (118s)
+[   149s] seed 0 st1 [100.0, 200.0, 300.0, 500.0] it  80 J   -8.61 dB | walls mm [-229.8 -345.9  245.6  350. ] | disc c   182 r +211 | box c   276 hw [ -46. -155.] (144s)
+[   177s] seed 0 st1 [100.0, 200.0, 300.0, 500.0] it  99 J   -8.46 dB | walls mm [-246.4 -371.5  274.2  371.3] | disc c   186 r +216 | box c   277 hw [ -46. -158.] (173s)
+[   181s] seed 0 st1 END: wall rms 320.9 mm, disc c 186 mm r +216, box c 277 mm hw [ -46. -158.], |beta err| [0.568 0.483 0.422 0.334], J(all) -7.7 dB
+[   185s] seed 0 st2 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it   0 J   -7.68 dB | walls mm [-256.4 -381.5  284.2  381.3] | disc c   188 r +226 | box c   289 hw [ -36. -168.] (180s)
+[   272s] seed 0 st2 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  20 J   -6.12 dB | walls mm [-415.9 -570.9  431.1  546.1] | disc c   248 r +410 | box c   328 hw [  -3. -170.] (268s)
+/Users/antonykuo/Desktop/NeuralSDF_ESM/esm_core/geometry_sdf.py:151: RuntimeWarning: invalid value encountered in divide
+  ti /= np.linalg.norm(ti); to /= np.linalg.norm(to)
+[   375s] seed 0 st2 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  40 J   -2.72 dB | walls mm [-475.5 -656.6  460.6  635.7] | disc c   312 r +542 | box c   483 hw [  64. -170.] (370s)
+[   480s] seed 0 st2 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  60 J   -2.93 dB | walls mm [-478.2 -661.2  432.6  641.4] | disc c   338 r +577 | box c   527 hw [  68. -170.] (476s)
+[   591s] seed 0 st2 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  80 J   -2.95 dB | walls mm [-478.4 -661.6  421.4  641.9] | disc c   331 r +571 | box c   557 hw [  73. -170.] (587s)
+[   705s] seed 0 st2 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  99 J   -3.07 dB | walls mm [-478.4 -661.6  418.1  641.9] | disc c   317 r +560 | box c   570 hw [  82. -170.] (700s)
+[   711s] seed 0 st2 END: wall rms 559.8 mm, disc c 317 mm r +560, box c 570 mm hw [  82. -170.], |beta err| [0.326 0.679 0.712 0.646], J(all) -3.1 dB

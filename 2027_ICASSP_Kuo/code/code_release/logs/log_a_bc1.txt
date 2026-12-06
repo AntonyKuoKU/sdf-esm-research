@@ -1,0 +1,33 @@
+lambda = 0.343 m,  k0 = 18.32 rad/m
+--- Method A PINN  (f=1000 Hz, M=10, lam_pde=10.0, lam_bc=1.0, iters=20000) ---
+  it      1  L_obs=1.852e+00  L_pde=4.536e+00  L_bc=9.869e-01  beta=(-0.000,-0.000)
+  it   1000  L_obs=5.308e-05  L_pde=6.503e-04  L_bc=1.198e-04  beta=(+0.101,+0.035)
+  it   2000  L_obs=8.271e-05  L_pde=1.871e-04  L_bc=3.579e-05  beta=(+0.172,+0.050)
+  it   3000  L_obs=4.878e-05  L_pde=8.362e-05  L_bc=2.043e-05  beta=(+0.192,+0.056)
+  it   4000  L_obs=1.897e-04  L_pde=9.979e-05  L_bc=4.527e-05  beta=(+0.197,+0.059)
+  it   5000  L_obs=3.404e-04  L_pde=2.119e-04  L_bc=7.322e-05  beta=(+0.194,+0.062)
+  it   6000  L_obs=2.770e-04  L_pde=8.346e-05  L_bc=7.082e-05  beta=(+0.195,+0.066)
+  it   7000  L_obs=5.511e-05  L_pde=5.967e-05  L_bc=4.774e-05  beta=(+0.181,+0.073)
+  it   8000  L_obs=2.802e-05  L_pde=2.293e-05  L_bc=1.983e-05  beta=(+0.167,+0.071)
+  it   9000  L_obs=2.280e-05  L_pde=4.131e-05  L_bc=3.567e-05  beta=(+0.155,+0.069)
+  it  10000  L_obs=7.518e-06  L_pde=1.041e-05  L_bc=1.608e-05  beta=(+0.141,+0.062)
+  it  11000  L_obs=3.871e-06  L_pde=8.619e-06  L_bc=8.666e-06  beta=(+0.134,+0.057)
+  it  12000  L_obs=5.301e-06  L_pde=6.038e-06  L_bc=8.330e-06  beta=(+0.130,+0.055)
+  it  13000  L_obs=3.386e-06  L_pde=3.974e-06  L_bc=5.996e-06  beta=(+0.128,+0.055)
+  it  14000  L_obs=3.193e-06  L_pde=3.236e-06  L_bc=5.838e-06  beta=(+0.128,+0.057)
+  it  15000  L_obs=2.032e-06  L_pde=2.023e-06  L_bc=2.509e-06  beta=(+0.131,+0.059)
+  it  16000  L_obs=9.541e-07  L_pde=1.353e-06  L_bc=1.383e-06  beta=(+0.132,+0.062)
+  it  17000  L_obs=5.657e-07  L_pde=1.132e-06  L_bc=7.454e-07  beta=(+0.135,+0.064)
+  it  18000  L_obs=3.430e-07  L_pde=9.081e-07  L_bc=4.138e-07  beta=(+0.137,+0.066)
+  it  19000  L_obs=1.972e-07  L_pde=6.813e-07  L_bc=2.812e-07  beta=(+0.137,+0.067)
+  it  20000  L_obs=5.468e-08  L_pde=6.846e-07  L_bc=2.082e-07  beta=(+0.137,+0.067)
+  NMSE_refl_dB  : -0.06177
+  NMSE_total_dB : -0.7454
+  beta_err      : 0.8651
+  BC_res_est    : 0.1144
+  train_s       : 866.8
+  M             : 10
+  lam_pde       : 10
+  lam_bc        : 1
+  iters         : 20000
+  figure -> figs/method_a_bc1.png

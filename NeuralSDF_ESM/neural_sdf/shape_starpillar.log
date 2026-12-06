@@ -1,0 +1,5 @@
+[starpillar_r0.35_a0.08_0.05] FEM ndof=323742; variants=['true', 'csg-only', 'pure-igr', 'hybrid-band']
+  true               zero-set 0.000/0.00 mm  normal 0.00/0.0 deg  wedge=0 corners=[]  offset 0.00mm  BVP  -18.93 dB  est  -20.07 dB  [feature: 0.00/0.00mm  corner: 0.00/0.00mm  rest: 0.00/0.00mm]
+  csg-only           zero-set 0.000/0.00 mm  normal 0.00/0.0 deg  wedge=0 corners=[]  offset 0.00mm  BVP   -8.21 dB  est  -11.19 dB  [corner: 0.00/0.00mm  rest: 0.00/0.00mm]
+[train] pure-igr (width 128, no PE)
+  pure-igr@1000      zero-set 38.224/149.93 mm  normal 5.93/41.5 deg  wedge=6 corners=[(2.471, 3.618, 255.0), (2.904, 3.861, 213.0), (2.543, 4.094, 211.6)]  offset 26.89mm  BVP   -0.21 dB  est   -3.97 dB  [feature: 38.97/149.93mm  corner: 32.40/64.39mm  rest: 0.61/0.95mm]

@@ -1,0 +1,15 @@
+eval points: 10754
+== shoebox (vs image-source, reflected field, same eval mask) ==
+  h=0.04: ndof=60501  [4s]
+  shoebox h=0.04: NMSE vs image = -34.58 dB
+  h=0.02: ndof=241001  [16s]
+  shoebox h=0.02: NMSE vs image = -58.34 dB
+  h=0.01: ndof=962001  [103s]
+  shoebox h=0.01: NMSE vs image = -82.34 dB
+== L-room (successive refinement) ==
+  h=0.04: ndof=45501  [2s]
+  h=0.02: ndof=181001  [9s]
+  h=0.01: ndof=722001  [51s]
+  L-room: NMSE(h=0.04 vs 0.02) = -33.98 dB;  NMSE(h=0.02 vs 0.01) = -57.47 dB
+  observed order p ~ 3.90;  estimated error of h=0.02 vs exact ~ -56.9 dB (Richardson);  h=0.01 ~ -80.4 dB
+EXIT=0

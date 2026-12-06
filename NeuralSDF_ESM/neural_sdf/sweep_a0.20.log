@@ -1,0 +1,13 @@
+[fem_cache] lroom_bump_x2.8_a0.2_W0.4 h=0.02 k=18.32+0.1832j: ndof=251225 solved in 9.5s -> lroom_bump_x2.8_a0.2_W0.4_h0.02_k18.318325_0.183183_src1.3_2.1.npz
+[lroom_bump_x2.8_a0.2_W0.4] FEM ndof=251225; variants=['true', 'csg-only', 'pure-igr', 'hybrid-band']
+  true               zero-set 0.000/0.00 mm  normal 0.00/0.0 deg  wedge=2 corners=[(2.0, 3.0, 270.0)]  offset 0.00mm  BVP  -42.64 dB  est  -35.48 dB  [bump: 0.00/0.00mm  corner: 0.00/0.00mm  rest: 0.00/0.00mm]
+  csg-only           zero-set 25.278/199.87 mm  normal 7.04/47.0 deg  wedge=2 corners=[(2.0, 3.0, 270.0)]  offset 22.50mm  BVP  -10.67 dB  est  -14.14 dB  [bump: 130.01/199.87mm  corner: 0.00/0.00mm  rest: 0.00/0.00mm]
+[train] pure-igr
+  pure-igr_pe5@1000  zero-set 32.783/81.11 mm  normal 5.80/43.7 deg  wedge=2 corners=[(2.035, 3.044, 211.1)]  offset 34.24mm  BVP    1.34 dB  est   -2.73 dB  [bump: 57.06/81.11mm  corner: 9.34/17.82mm  rest: 31.75/69.16mm]
+  pure-igr_pe5@3000  zero-set 10.033/30.13 mm  normal 2.02/14.8 deg  wedge=2 corners=[(2.019, 3.013, 238.8)]  offset 10.75mm  BVP   -7.68 dB  est  -11.29 dB  [bump: 5.58/13.38mm  corner: 1.01/1.46mm  rest: 10.36/30.13mm]
+  pure-igr_pe5@8000  zero-set 0.411/5.59 mm  normal 0.82/7.6 deg  wedge=2 corners=[(2.013, 3.012, 249.2)]  offset 1.72mm  BVP  -30.10 dB  est  -32.07 dB  [bump: 1.78/5.59mm  corner: 0.17/0.34mm  rest: 0.17/0.94mm]
+[train] hybrid-band (gated residual + normal-ray band supervision)
+  hybrid-band_pe5@1000 zero-set 0.344/1.37 mm  normal 0.45/3.3 deg  wedge=2 corners=[(2.0, 3.0, 271.8)]  offset 4.13mm  BVP  -32.00 dB  est  -33.79 dB  [bump: 0.64/1.37mm  corner: 0.49/0.89mm  rest: 0.32/1.12mm]
+  hybrid-band_pe5@3000 zero-set 0.583/2.43 mm  normal 0.32/1.8 deg  wedge=2 corners=[(2.0, 3.0, 271.9)]  offset 2.67mm  BVP  -29.20 dB  est  -29.93 dB  [bump: 1.46/2.43mm  corner: 0.64/0.95mm  rest: 0.50/1.07mm]
+  hybrid-band_pe5@8000 zero-set 0.072/0.90 mm  normal 0.14/1.4 deg  wedge=2 corners=[(1.999, 3.0, 271.9)]  offset 2.32mm  BVP  -41.94 dB  est  -35.22 dB  [bump: 0.03/0.04mm  corner: 0.33/0.90mm  rest: 0.05/0.49mm]
+ALL DONE

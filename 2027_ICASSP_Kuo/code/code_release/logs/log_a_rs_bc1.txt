@@ -1,0 +1,23 @@
+lambda = 0.343 m,  k0 = 18.32 rad/m
+--- Method A PINN  (f=1000 Hz, M=10, lam_pde=10.0, lam_bc=1.0, iters=10000) ---
+  it      1  L_obs=1.852e+00  L_pde=4.536e+00  L_bc=9.172e-01  beta=(-0.000,-0.000)
+  it   1000  L_obs=7.839e-05  L_pde=6.634e-04  L_bc=1.340e-04  beta=(+0.104,+0.034)
+  it   2000  L_obs=2.289e-04  L_pde=2.426e-04  L_bc=5.037e-05  beta=(+0.173,+0.050)
+  it   3000  L_obs=8.429e-05  L_pde=9.759e-05  L_bc=2.323e-05  beta=(+0.193,+0.056)
+  it   4000  L_obs=2.380e-04  L_pde=1.407e-04  L_bc=2.877e-05  beta=(+0.195,+0.061)
+  it   5000  L_obs=7.870e-05  L_pde=5.964e-05  L_bc=2.431e-05  beta=(+0.194,+0.062)
+  it   6000  L_obs=6.506e-05  L_pde=3.715e-05  L_bc=1.692e-05  beta=(+0.190,+0.064)
+  it   7000  L_obs=1.361e-05  L_pde=2.302e-05  L_bc=6.926e-06  beta=(+0.187,+0.063)
+  it   8000  L_obs=4.856e-06  L_pde=1.117e-05  L_bc=4.441e-06  beta=(+0.184,+0.063)
+  it   9000  L_obs=2.149e-06  L_pde=8.235e-06  L_bc=2.758e-06  beta=(+0.182,+0.063)
+  it  10000  L_obs=4.756e-07  L_pde=7.140e-06  L_bc=2.175e-06  beta=(+0.181,+0.062)
+  NMSE_refl_dB  : -0.01075
+  NMSE_total_dB : -0.9258
+  beta_err      : 0.8213
+  BC_res_est    : 0.2624
+  train_s       : 329
+  M             : 10
+  lam_pde       : 10
+  lam_bc        : 1
+  iters         : 10000
+  figure -> figs/method_a_rs_bc1.png

@@ -1,0 +1,10 @@
+[     0s] ==== rect_obj0  models ['tape_int']
+[     8s]     100 Hz  tape_int  B   465 Nc   720 int 47 | M5  -17.5  M10  -22.9  M20  -25.0  M40  -31.8  (7s)
+[    16s]     200 Hz  tape_int  B   465 Nc   720 int 79 | M5  -14.8  M10  -20.2  M20  -24.3  M40  -27.6  (7s)
+[    27s]     300 Hz  tape_int  B   465 Nc   720 int 188 | M5  -12.7  M10  -14.1  M20  -19.5  M40  -25.6  (10s)
+[    51s]     500 Hz  tape_int  B   672 Nc  1050 int 367 | M5  -12.9  M10  -16.1  M20  -18.3  M40  -22.3  (24s)
+[    95s]     700 Hz  tape_int  B   934 Nc  1470 int 367 | M5  -14.6  M10  -15.3  M20  -16.8  M40  -19.8  (43s)
+[   188s]    1000 Hz  tape_int  B  1328 Nc  2098 int 367 | M5  -15.7  M10  -16.2  M20  -16.8  M40  -19.6  (92s)
+[   348s]    1250 Hz  tape_int  B  1656 Nc  2624 int 367 | M5  -17.5  M10  -16.9  M20  -18.0  M40  -19.0  (160s)
+[   569s]    1500 Hz  tape_int  B  1984 Nc  3150 int 367 | M5  -16.0  M10  -16.8  M20  -17.6  M40  -18.1  (220s)
+[   569s] TOLERANCE DONE

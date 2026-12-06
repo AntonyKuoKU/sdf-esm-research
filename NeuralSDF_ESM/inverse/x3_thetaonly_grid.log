@@ -1,0 +1,12 @@
+[X3 seed 0] err 0.1, M 10, psi off
+  [init] theta [4.4, 6.6, 2.2, 3.3] (err mm [400.0, 600.0, 200.0, 300.0])  J [-19.3 -20.1 -21.9]  completion mean -2.0  wall rms 289.6 mm
+  grid4: 1296 points in 126s; best@500Hz [4.4, 6.072, 2.024, 2.772] J -23.3 dB; true J -36.1 dB
+  re-ranked by 3f: best [4.4, 6.072, 2.024, 2.772] J3f -22.3 dB (true -39.5 dB) [138s]
+    candidate [4.4, 6.072, 2.024, 2.772] -> [4.554, 6.15, 2.039, 2.779]  J3f -19.7 dB [159s]
+    candidate [4.4, 6.864, 1.936, 2.772] -> [4.541, 7.122, 1.889, 2.787]  J3f -20.4 dB [181s]
+    candidate [4.4, 6.336, 2.024, 2.772] -> [4.509, 6.534, 2.14, 2.809]  J3f -20.2 dB [203s]
+  [after global init] theta [4.541, 7.122, 1.889, 2.787] (err mm [541.0, 1122.0, -111.0, -213.0])  J [-18.6 -20.1 -24.7]  completion mean -1.9  wall rms 434.7 mm
+  step   40 theta-only [500]: J  -20.1 dB  theta [4.642, 7.19, 1.966, 2.891] [214s]
+  step   80 theta-only [500]: J  -24.8 dB  theta [4.788, 7.374, 1.978, 2.844] [222s]
+  step  120 theta-only [500, 700]: J  -22.6 dB  theta [4.773, 7.388, 1.983, 2.817] [242s]
+  step  160 theta-only [500, 700]: J  -22.4 dB  theta [4.778, 7.414, 1.997, 2.812] [261s]

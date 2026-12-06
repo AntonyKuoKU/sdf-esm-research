@@ -1,0 +1,10 @@
+seed 0 off 0.10 m  hop: centre err    3.8 mm, radius err   +2.1 mm, completion  -24.9 dB (upper -26.4, lower -9.9), 300 evals, 21s
+seed 0 off 0.20 m  hop: centre err    3.8 mm, radius err   +2.2 mm, completion  -24.9 dB (upper -26.4, lower -9.9), 300 evals, 21s
+seed 0 off 0.30 m  hop: centre err  324.1 mm, radius err  +78.8 mm, completion   -7.5 dB (upper -26.4, lower -9.9), 300 evals, 23s
+seed 1 off 0.10 m  hop: centre err    3.0 mm, radius err   -4.8 mm, completion  -21.2 dB (upper -26.2, lower -9.9), 300 evals, 22s
+seed 1 off 0.20 m  hop: centre err    2.9 mm, radius err   -4.7 mm, completion  -21.2 dB (upper -26.2, lower -9.9), 300 evals, 21s
+seed 1 off 0.30 m  hop: centre err  456.3 mm, radius err  -42.9 mm, completion   -7.9 dB (upper -26.2, lower -9.9), 300 evals, 21s
+seed 2 off 0.10 m  hop: centre err    3.1 mm, radius err   -0.3 mm, completion  -24.9 dB (upper -26.7, lower -9.1), 300 evals, 21s
+seed 2 off 0.20 m  hop: centre err    3.1 mm, radius err   -0.3 mm, completion  -24.9 dB (upper -26.7, lower -9.1), 300 evals, 21s
+seed 2 off 0.30 m  hop: centre err  375.5 mm, radius err  -74.9 mm, completion   -7.3 dB (upper -26.7, lower -9.1), 300 evals, 21s
+ALL DONE

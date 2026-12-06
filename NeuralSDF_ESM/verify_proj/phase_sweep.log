@@ -1,0 +1,73 @@
+[fem_cache] lroom h=0.02 k=18.32+0.1832j: ndof=181001 solved in 4.4s -> lroom_h0.02_k18.318325_0.183183_src1.3_2.1.npz
+[lroom loss=0.01] contour g=0.005      B=239 Nc=291 wedge=2 off_wall=0.000mm col->corner=2.0mm NMSE_refl= -47.54 dB cond=1.39e+02 BCres=6.03e-03
+[lroom loss=0.01] contour g=0.0025     B=239 Nc=291 wedge=2 off_wall=0.000mm col->corner=2.5mm NMSE_refl= -44.90 dB cond=9.80e+02 BCres=5.94e-03
+[lroom loss=0.01] proj-loop g=0.02     B=239 Nc=291 wedge=2 off_wall=0.000mm col->corner=4.7mm NMSE_refl= -48.94 dB cond=2.24e+02 BCres=4.65e-03
+[lroom loss=0.01] proj-corner g=0.04   B=239 Nc=291 wedge=2 off_wall=0.000mm col->corner=34.1mm NMSE_refl= -47.39 dB cond=4.48e+02 BCres=4.72e-03
+[lroom loss=0.01] proj-corner g=0.02   B=239 Nc=291 wedge=2 off_wall=0.000mm col->corner=29.1mm NMSE_refl= -47.39 dB cond=4.48e+02 BCres=4.72e-03
+[lroom loss=0.01] proj-corner g=0.01   B=239 Nc=291 wedge=2 off_wall=0.000mm col->corner=29.1mm NMSE_refl= -47.39 dB cond=4.48e+02 BCres=4.72e-03
+[lroom loss=0.01] stagger=-0.45: Nc=291 col->corner=  1.6mm NMSE_refl= -47.51 dB cond=6.00e+02 BCres=4.81e-03
+[lroom loss=0.01] stagger=-0.35: Nc=291 col->corner=  5.2mm NMSE_refl= -46.08 dB cond=5.31e+02 BCres=5.34e-03
+[lroom loss=0.01] stagger=-0.25: Nc=291 col->corner= 12.0mm NMSE_refl= -45.93 dB cond=4.80e+02 BCres=5.97e-03
+[lroom loss=0.01] stagger=-0.15: Nc=291 col->corner= 18.9mm NMSE_refl= -46.46 dB cond=4.40e+02 BCres=6.48e-03
+[lroom loss=0.01] stagger=-0.05: Nc=291 col->corner= 25.7mm NMSE_refl= -47.12 dB cond=4.30e+02 BCres=6.77e-03
+[lroom loss=0.01] stagger=+0.05: Nc=291 col->corner= 26.0mm NMSE_refl= -47.58 dB cond=4.66e+02 BCres=4.67e-03
+[lroom loss=0.01] stagger=+0.15: Nc=291 col->corner= 19.1mm NMSE_refl= -47.81 dB cond=5.04e+02 BCres=4.55e-03
+[lroom loss=0.01] stagger=+0.25: Nc=291 col->corner= 12.2mm NMSE_refl= -47.93 dB cond=5.50e+02 BCres=4.47e-03
+[lroom loss=0.01] stagger=+0.35: Nc=291 col->corner=  5.3mm NMSE_refl= -47.49 dB cond=6.07e+02 BCres=4.46e-03
+[lroom loss=0.01] stagger=+0.45: Nc=291 col->corner=  1.6mm NMSE_refl= -45.12 dB cond=6.84e+02 BCres=4.52e-03
+[lroom loss=0.01] phase sweep: NMSE_refl min/median/max = -47.93 / -47.31 / -45.12 dB
+[fem_cache] lroom h=0.02 k=18.32+0.01832j: ndof=181001 solved in 3.8s -> lroom_h0.02_k18.318325_0.018318_src1.3_2.1.npz
+[lroom loss=0.001] contour g=0.005      B=239 Nc=291 wedge=2 off_wall=0.000mm col->corner=2.0mm NMSE_refl= -41.11 dB cond=1.69e+02 BCres=6.37e-03
+[lroom loss=0.001] contour g=0.0025     B=239 Nc=291 wedge=2 off_wall=0.000mm col->corner=2.5mm NMSE_refl= -35.33 dB cond=1.19e+03 BCres=6.24e-03
+[lroom loss=0.001] proj-loop g=0.02     B=239 Nc=291 wedge=2 off_wall=0.000mm col->corner=4.7mm NMSE_refl= -38.30 dB cond=2.73e+02 BCres=4.76e-03
+[lroom loss=0.001] proj-corner g=0.04   B=239 Nc=291 wedge=2 off_wall=0.000mm col->corner=34.1mm NMSE_refl= -40.00 dB cond=5.47e+02 BCres=4.66e-03
+[lroom loss=0.001] proj-corner g=0.02   B=239 Nc=291 wedge=2 off_wall=0.000mm col->corner=29.1mm NMSE_refl= -40.00 dB cond=5.47e+02 BCres=4.66e-03
+[lroom loss=0.001] proj-corner g=0.01   B=239 Nc=291 wedge=2 off_wall=0.000mm col->corner=29.1mm NMSE_refl= -40.00 dB cond=5.47e+02 BCres=4.66e-03
+[lroom loss=0.001] stagger=-0.45: Nc=291 col->corner=  1.6mm NMSE_refl= -34.65 dB cond=7.29e+02 BCres=4.96e-03
+[lroom loss=0.001] stagger=-0.35: Nc=291 col->corner=  5.2mm NMSE_refl= -36.69 dB cond=6.45e+02 BCres=4.61e-03
+[lroom loss=0.001] stagger=-0.25: Nc=291 col->corner= 12.0mm NMSE_refl= -37.95 dB cond=5.84e+02 BCres=4.89e-03
+[lroom loss=0.001] stagger=-0.15: Nc=291 col->corner= 18.9mm NMSE_refl= -39.09 dB cond=5.36e+02 BCres=5.62e-03
+[lroom loss=0.001] stagger=-0.05: Nc=291 col->corner= 25.7mm NMSE_refl= -39.88 dB cond=5.26e+02 BCres=6.54e-03
+[lroom loss=0.001] stagger=+0.05: Nc=291 col->corner= 26.0mm NMSE_refl= -39.91 dB cond=5.70e+02 BCres=4.70e-03
+[lroom loss=0.001] stagger=+0.15: Nc=291 col->corner= 19.1mm NMSE_refl= -39.28 dB cond=6.19e+02 BCres=4.73e-03
+[lroom loss=0.001] stagger=+0.25: Nc=291 col->corner= 12.2mm NMSE_refl= -38.39 dB cond=6.77e+02 BCres=4.70e-03
+[lroom loss=0.001] stagger=+0.35: Nc=291 col->corner=  5.3mm NMSE_refl= -37.44 dB cond=7.51e+02 BCres=4.64e-03
+[lroom loss=0.001] stagger=+0.45: Nc=291 col->corner=  1.6mm NMSE_refl= -35.66 dB cond=8.52e+02 BCres=4.60e-03
+[lroom loss=0.001] phase sweep: NMSE_refl min/median/max = -39.91 / -38.17 / -34.65 dB
+[fem_cache] pillar h=0.02 k=18.32+0.1832j: ndof=273798 solved in 10.3s -> pillar_h0.02_k18.318325_0.183183_src1.3_2.1.npz
+[pillar loss=0.01] contour g=0.005      B=262 Nc=327 wedge=0 off_wall=2.480mm col->corner=7.9mm NMSE_refl= -44.43 dB cond=1.13e+02 BCres=8.44e-03
+[pillar loss=0.01] contour g=0.0025     B=262 Nc=327 wedge=0 off_wall=1.240mm col->corner=3.9mm NMSE_refl= -39.00 dB cond=7.28e+02 BCres=1.34e-02
+[pillar loss=0.01] proj-loop g=0.02     B=262 Nc=327 wedge=0 off_wall=0.000mm col->corner=5.7mm NMSE_refl= -45.41 dB cond=7.51e+01 BCres=8.96e-03
+[pillar loss=0.01] proj-corner g=0.04   B=262 Nc=326 wedge=0 off_wall=0.000mm col->corner=34.5mm NMSE_refl= -44.85 dB cond=2.78e+02 BCres=9.03e-03
+[pillar loss=0.01] proj-corner g=0.02   B=262 Nc=326 wedge=0 off_wall=0.000mm col->corner=29.5mm NMSE_refl= -44.85 dB cond=2.78e+02 BCres=9.03e-03
+[pillar loss=0.01] proj-corner g=0.01   B=262 Nc=326 wedge=0 off_wall=0.000mm col->corner=29.1mm NMSE_refl= -44.85 dB cond=2.78e+02 BCres=9.03e-03
+[pillar loss=0.01] stagger=-0.45: Nc=326 col->corner=  1.6mm NMSE_refl= -42.92 dB cond=3.97e+02 BCres=8.01e-03
+[pillar loss=0.01] stagger=-0.35: Nc=326 col->corner=  5.3mm NMSE_refl= -43.82 dB cond=3.60e+02 BCres=8.05e-03
+[pillar loss=0.01] stagger=-0.25: Nc=326 col->corner= 12.2mm NMSE_refl= -44.52 dB cond=3.32e+02 BCres=8.28e-03
+[pillar loss=0.01] stagger=-0.15: Nc=326 col->corner= 19.1mm NMSE_refl= -44.81 dB cond=3.09e+02 BCres=8.63e-03
+[pillar loss=0.01] stagger=-0.05: Nc=326 col->corner= 26.0mm NMSE_refl= -44.86 dB cond=2.88e+02 BCres=8.96e-03
+[pillar loss=0.01] stagger=+0.05: Nc=326 col->corner= 26.0mm NMSE_refl= -44.82 dB cond=2.88e+02 BCres=9.10e-03
+[pillar loss=0.01] stagger=+0.15: Nc=326 col->corner= 19.1mm NMSE_refl= -44.65 dB cond=3.08e+02 BCres=9.07e-03
+[pillar loss=0.01] stagger=+0.25: Nc=326 col->corner= 12.2mm NMSE_refl= -44.21 dB cond=3.31e+02 BCres=8.82e-03
+[pillar loss=0.01] stagger=+0.35: Nc=326 col->corner=  5.3mm NMSE_refl= -43.38 dB cond=3.59e+02 BCres=8.45e-03
+[pillar loss=0.01] stagger=+0.45: Nc=326 col->corner=  1.6mm NMSE_refl= -41.96 dB cond=3.95e+02 BCres=8.10e-03
+[pillar loss=0.01] phase sweep: NMSE_refl min/median/max = -44.86 / -44.36 / -41.96 dB
+[fem_cache] pillar h=0.02 k=18.32+0.01832j: ndof=273798 solved in 10.1s -> pillar_h0.02_k18.318325_0.018318_src1.3_2.1.npz
+[pillar loss=0.001] contour g=0.005      B=262 Nc=327 wedge=0 off_wall=2.480mm col->corner=7.9mm NMSE_refl= -16.92 dB cond=1.48e+02 BCres=9.47e-03
+[pillar loss=0.001] contour g=0.0025     B=262 Nc=327 wedge=0 off_wall=1.240mm col->corner=3.9mm NMSE_refl= -11.02 dB cond=8.20e+02 BCres=4.25e-02
+[pillar loss=0.001] proj-loop g=0.02     B=262 Nc=327 wedge=0 off_wall=0.000mm col->corner=5.7mm NMSE_refl= -18.05 dB cond=9.82e+01 BCres=8.74e-03
+[pillar loss=0.001] proj-corner g=0.04   B=262 Nc=326 wedge=0 off_wall=0.000mm col->corner=34.5mm NMSE_refl= -17.02 dB cond=3.60e+02 BCres=9.12e-03
+[pillar loss=0.001] proj-corner g=0.02   B=262 Nc=326 wedge=0 off_wall=0.000mm col->corner=29.5mm NMSE_refl= -17.02 dB cond=3.60e+02 BCres=9.12e-03
+[pillar loss=0.001] proj-corner g=0.01   B=262 Nc=326 wedge=0 off_wall=0.000mm col->corner=29.1mm NMSE_refl= -17.02 dB cond=3.60e+02 BCres=9.12e-03
+[pillar loss=0.001] stagger=-0.45: Nc=326 col->corner=  1.6mm NMSE_refl= -14.54 dB cond=4.51e+02 BCres=1.62e-02
+[pillar loss=0.001] stagger=-0.35: Nc=326 col->corner=  5.3mm NMSE_refl= -15.33 dB cond=4.35e+02 BCres=1.56e-02
+[pillar loss=0.001] stagger=-0.25: Nc=326 col->corner= 12.2mm NMSE_refl= -16.00 dB cond=4.12e+02 BCres=1.52e-02
+[pillar loss=0.001] stagger=-0.15: Nc=326 col->corner= 19.1mm NMSE_refl= -16.55 dB cond=3.88e+02 BCres=1.50e-02
+[pillar loss=0.001] stagger=-0.05: Nc=326 col->corner= 26.0mm NMSE_refl= -16.92 dB cond=3.64e+02 BCres=1.53e-02
+[pillar loss=0.001] stagger=+0.05: Nc=326 col->corner= 26.0mm NMSE_refl= -17.05 dB cond=3.71e+02 BCres=9.12e-03
+[pillar loss=0.001] stagger=+0.15: Nc=326 col->corner= 19.1mm NMSE_refl= -16.88 dB cond=3.97e+02 BCres=9.08e-03
+[pillar loss=0.001] stagger=+0.25: Nc=326 col->corner= 12.2mm NMSE_refl= -16.38 dB cond=4.23e+02 BCres=9.09e-03
+[pillar loss=0.001] stagger=+0.35: Nc=326 col->corner=  5.3mm NMSE_refl= -15.56 dB cond=4.51e+02 BCres=9.34e-03
+[pillar loss=0.001] stagger=+0.45: Nc=326 col->corner=  1.6mm NMSE_refl= -14.43 dB cond=4.80e+02 BCres=1.01e-02
+[pillar loss=0.001] phase sweep: NMSE_refl min/median/max = -17.05 / -16.19 / -14.43 dB
+ALL DONE

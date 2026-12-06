@@ -1,0 +1,151 @@
+[     0s] ==== rect (矩形 5×4（90°）)
+[   127s]   igr trained in 127s
+[   445s]   twostage trained in 317s
+[   446s]   igr       loops 1  zero 0.246/4.56 mm  normal 1.90/30.0 deg  offset 1.79/19.2 mm  corner gap convex 10.7 reentrant 0.0 mm  reentrant det 0/0 []
+[   447s]   twostage  loops 1  zero 0.020/0.27 mm  normal 0.14/5.1 deg  offset 0.55/8.7 mm  corner gap convex 1.2 reentrant 0.0 mm  reentrant det 0/0 []
+[   461s]   igr         100 Hz  delta 10.0 cm  B 470  wedge 0  BVP  -65.5 (true -112.6, gap +47.2)  est  -33.7 (true  -33.7)  (13s)
+[   475s]   twostage    100 Hz  delta 10.0 cm  B 466  wedge 0  BVP  -83.7 (true -112.6, gap +29.0)  est  -33.7 (true  -33.7)  (14s)
+[   485s]   igr         300 Hz  delta 10.0 cm  B 470  wedge 0  BVP  -47.4 (true  -95.3, gap +47.9)  est  -31.0 (true  -30.9)  (9s)
+[   494s]   twostage    300 Hz  delta 10.0 cm  B 466  wedge 0  BVP  -65.3 (true  -95.3, gap +30.0)  est  -30.9 (true  -30.9)  (10s)
+[   505s]   igr         500 Hz  delta 6.9 cm  B 674  wedge 0  BVP  -41.9 (true  -91.8, gap +50.0)  est  -30.7 (true  -30.9)  (11s)
+[   517s]   twostage    500 Hz  delta 6.9 cm  B 672  wedge 0  BVP  -62.2 (true  -91.8, gap +29.7)  est  -30.8 (true  -30.9)  (11s)
+[   531s]   igr         700 Hz  delta 4.9 cm  B 936  wedge 0  BVP  -36.0 (true  -86.2, gap +50.2)  est  -32.2 (true  -32.9)  (14s)
+[   546s]   twostage    700 Hz  delta 4.9 cm  B 934  wedge 0  BVP  -60.5 (true  -86.2, gap +25.7)  est  -32.9 (true  -32.9)  (15s)
+[   566s]   igr        1000 Hz  delta 3.4 cm  B 1330  wedge 0  BVP  -36.4 (true  -75.4, gap +39.0)  est  -34.5 (true  -36.0)  (20s)
+[   587s]   twostage   1000 Hz  delta 3.4 cm  B 1329  wedge 0  BVP  -63.5 (true  -75.4, gap +11.9)  est  -36.0 (true  -36.0)  (21s)
+[   587s] ==== triangle (正三角形（60°）)
+[   715s]   igr trained in 128s
+[  1045s]   twostage trained in 330s
+[  1046s]   igr       loops 1  zero 90.886/100.42 mm  normal 1.92/39.5 deg  offset 90.86/95.0 mm  corner gap convex 200.1 reentrant 0.0 mm  reentrant det 0/0 []
+[  1049s]   twostage  loops 1  zero 0.011/0.23 mm  normal 0.11/4.2 deg  offset 4.53/52.5 mm  corner gap convex 4.2 reentrant 0.0 mm  reentrant det 0/0 []
+[  1064s]   igr         100 Hz  delta 10.0 cm  B 510  wedge 0  BVP   -1.3 (true  -89.0, gap +87.6)  est   -7.3 (true  -31.6)  (15s)
+[  1081s]   twostage    100 Hz  delta 10.0 cm  B 534  wedge 0  BVP  -69.5 (true  -89.0, gap +19.5)  est  -31.6 (true  -31.6)  (17s)
+[  1092s]   igr         300 Hz  delta 10.0 cm  B 510  wedge 0  BVP    2.5 (true  -85.8, gap +88.3)  est   -0.7 (true  -28.1)  (10s)
+[  1103s]   twostage    300 Hz  delta 10.0 cm  B 534  wedge 0  BVP  -70.0 (true  -85.8, gap +15.8)  est  -28.1 (true  -28.1)  (12s)
+[  1116s]   igr         500 Hz  delta 6.9 cm  B 732  wedge 0  BVP    3.8 (true  -90.7, gap +94.5)  est    1.1 (true  -30.5)  (12s)
+[  1130s]   twostage    500 Hz  delta 6.9 cm  B 767  wedge 0  BVP  -71.3 (true  -90.7, gap +19.4)  est  -30.5 (true  -30.5)  (14s)
+[  1146s]   igr         700 Hz  delta 4.9 cm  B 1014  wedge 0  BVP    4.4 (true  -86.1, gap +90.6)  est    0.9 (true  -32.6)  (16s)
+[  1164s]   twostage    700 Hz  delta 4.9 cm  B 1062  wedge 0  BVP  -70.6 (true  -86.1, gap +15.6)  est  -32.6 (true  -32.6)  (18s)
+[  1188s]   igr        1000 Hz  delta 3.4 cm  B 1437  wedge 0  BVP    4.5 (true  -75.7, gap +80.2)  est    1.1 (true  -34.7)  (23s)
+[  1213s]   twostage   1000 Hz  delta 3.4 cm  B 1508  wedge 0  BVP  -68.3 (true  -75.7, gap  +7.4)  est  -34.7 (true  -34.7)  (25s)
+[  1213s] ==== star5_r0.5 (5 角星 Ri/Ro=0.5)
+[  1336s]   igr trained in 123s
+[  1646s]   twostage trained in 311s
+[  1648s]   igr       loops 1  zero 101.196/110.05 mm  normal 2.55/40.4 deg  offset 101.07/104.7 mm  corner gap convex 251.0 reentrant 101.0 mm  reentrant det 5/5 [114.9mm/+0.7deg 115.2mm/+0.4deg 114.6mm/+0.8deg 112.9mm/-0.0deg 113.5mm/-0.8deg]
+[  1651s]   twostage  loops 1  zero 0.014/0.33 mm  normal 0.27/8.4 deg  offset 6.39/72.7 mm  corner gap convex 5.1 reentrant 2.0 mm  reentrant det 5/5 [0.0mm/+0.0deg 0.1mm/-0.0deg 0.1mm/+0.0deg 0.0mm/-0.0deg 0.0mm/-0.0deg]
+[  1692s]   igr         100 Hz  delta 10.0 cm  B 610  wedge 10  BVP   -4.3 (true  -94.8, gap +90.6)  est   -0.6 (true  -32.2)  (34s)
+[  1729s]   twostage    100 Hz  delta 10.0 cm  B 643  wedge 10  BVP  -66.5 (true  -94.8, gap +28.3)  est  -32.2 (true  -32.2)  (37s)
+[  1755s]   igr         300 Hz  delta 10.0 cm  B 610  wedge 10  BVP    5.4 (true  -82.0, gap +87.4)  est    1.2 (true  -29.1)  (23s)
+[  1781s]   twostage    300 Hz  delta 10.0 cm  B 643  wedge 10  BVP  -61.9 (true  -82.0, gap +20.1)  est  -29.1 (true  -29.1)  (25s)
+[  1812s]   igr         500 Hz  delta 6.9 cm  B 870  wedge 10  BVP    4.3 (true  -81.5, gap +85.8)  est    2.2 (true  -31.1)  (28s)
+[  1843s]   twostage    500 Hz  delta 6.9 cm  B 922  wedge 10  BVP  -60.4 (true  -81.5, gap +21.1)  est  -31.0 (true  -31.1)  (31s)
+[  1884s]   igr         700 Hz  delta 4.9 cm  B 1200  wedge 10  BVP    3.6 (true  -81.4, gap +84.9)  est    0.4 (true  -33.2)  (37s)
+[  1926s]   twostage    700 Hz  delta 4.9 cm  B 1277  wedge 10  BVP  -56.7 (true  -81.4, gap +24.6)  est  -33.1 (true  -33.2)  (42s)
+[  1986s]   igr        1000 Hz  delta 3.4 cm  B 1700  wedge 10  BVP    4.0 (true  -76.0, gap +80.0)  est    0.5 (true  -35.2)  (57s)
+[  2049s]   twostage   1000 Hz  delta 3.4 cm  B 1811  wedge 10  BVP  -52.8 (true  -76.0, gap +23.2)  est  -35.1 (true  -35.2)  (63s)
+[  2049s] ==== lroom (L 形（270°）)
+[  2170s]   igr trained in 121s
+[  2478s]   twostage trained in 308s
+[  2479s]   igr       loops 1  zero 0.515/10.03 mm  normal 2.63/37.9 deg  offset 1.69/19.0 mm  corner gap convex 18.7 reentrant 10.3 mm  reentrant det 1/1 [1.0mm/+0.8deg]
+[  2481s]   twostage  loops 1  zero 0.003/0.04 mm  normal 0.10/2.6 deg  offset 0.98/12.2 mm  corner gap convex 0.7 reentrant 0.5 mm  reentrant det 1/1 [0.0mm/+0.0deg]
+[  2507s]   igr         100 Hz  delta 10.0 cm  B 518  wedge 2  BVP  -41.4 (true  -94.9, gap +53.5)  est  -32.5 (true  -32.9)  (26s)
+[  2534s]   twostage    100 Hz  delta 10.0 cm  B 516  wedge 2  BVP  -93.9 (true  -94.9, gap  +1.1)  est  -32.9 (true  -32.9)  (27s)
+[  2552s]   igr         300 Hz  delta 10.0 cm  B 518  wedge 2  BVP  -20.9 (true  -72.5, gap +51.6)  est  -29.1 (true  -28.4)  (17s)
+[  2570s]   twostage    300 Hz  delta 10.0 cm  B 516  wedge 2  BVP  -72.2 (true  -72.5, gap  +0.3)  est  -28.4 (true  -28.4)  (18s)
+[  2591s]   igr         500 Hz  delta 6.9 cm  B 746  wedge 2  BVP  -32.9 (true  -77.7, gap +44.9)  est  -30.6 (true  -30.7)  (21s)
+[  2613s]   twostage    500 Hz  delta 6.9 cm  B 745  wedge 2  BVP  -78.0 (true  -77.7, gap  -0.3)  est  -30.7 (true  -30.7)  (22s)
+[  2642s]   igr         700 Hz  delta 4.9 cm  B 1035  wedge 2  BVP  -31.7 (true  -85.2, gap +53.6)  est  -30.6 (true  -33.5)  (28s)
+[  2671s]   twostage    700 Hz  delta 4.9 cm  B 1037  wedge 2  BVP  -79.9 (true  -85.2, gap  +5.4)  est  -33.5 (true  -33.5)  (29s)
+[  2713s]   igr        1000 Hz  delta 3.4 cm  B 1471  wedge 2  BVP  -29.2 (true  -74.0, gap +44.7)  est  -31.5 (true  -36.4)  (42s)
+[  2756s]   twostage   1000 Hz  delta 3.4 cm  B 1473  wedge 2  BVP  -68.4 (true  -74.0, gap  +5.6)  est  -36.4 (true  -36.4)  (43s)
+[  2756s] ==== circle (円)
+[  2878s]   igr trained in 122s
+[  3188s]   twostage trained in 310s
+[  3189s]   igr       loops 1  zero 0.088/0.19 mm  normal 0.03/0.1 deg  offset 0.10/0.2 mm  corner gap convex 0.0 reentrant 0.0 mm  reentrant det 0/0 []
+[  3191s]   twostage  loops 1  zero 0.034/0.28 mm  normal 0.03/0.1 deg  offset 0.00/0.0 mm  corner gap convex 0.0 reentrant 0.0 mm  reentrant det 0/0 []
+[  3203s]   igr         100 Hz  delta 10.0 cm  B 412  wedge 0  BVP  -69.1 (true  -69.4, gap  +0.3)  est  -32.3 (true  -32.3)  (12s)
+[  3216s]   twostage    100 Hz  delta 10.0 cm  B 412  wedge 0  BVP  -89.1 (true  -69.4, gap -19.7)  est  -32.3 (true  -32.3)  (13s)
+[  3224s]   igr         300 Hz  delta 10.0 cm  B 412  wedge 0  BVP  -57.3 (true  -66.8, gap  +9.5)  est  -24.5 (true  -24.6)  (8s)
+[  3233s]   twostage    300 Hz  delta 10.0 cm  B 412  wedge 0  BVP  -60.6 (true  -66.8, gap  +6.2)  est  -24.6 (true  -24.6)  (9s)
+[  3243s]   igr         500 Hz  delta 6.9 cm  B 593  wedge 0  BVP  -54.1 (true  -74.2, gap +20.1)  est  -30.2 (true  -30.2)  (9s)
+[  3254s]   twostage    500 Hz  delta 6.9 cm  B 593  wedge 0  BVP  -64.8 (true  -74.2, gap  +9.4)  est  -30.2 (true  -30.2)  (11s)
+[  3266s]   igr         700 Hz  delta 4.9 cm  B 824  wedge 0  BVP  -50.2 (true  -70.8, gap +20.5)  est  -32.0 (true  -32.0)  (12s)
+[  3279s]   twostage    700 Hz  delta 4.9 cm  B 824  wedge 0  BVP  -57.5 (true  -70.8, gap +13.3)  est  -32.0 (true  -32.0)  (13s)
+[  3297s]   igr        1000 Hz  delta 3.4 cm  B 1171  wedge 0  BVP  -48.5 (true  -66.7, gap +18.2)  est  -34.9 (true  -35.0)  (17s)
+[  3314s]   twostage   1000 Hz  delta 3.4 cm  B 1171  wedge 0  BVP  -54.3 (true  -66.7, gap +12.3)  est  -35.0 (true  -35.0)  (18s)
+[  3314s] ==== hexagon (正六角形（120°）)
+[  3437s]   igr trained in 122s
+[  3753s]   twostage trained in 316s
+[  3754s]   igr       loops 1  zero 0.336/5.05 mm  normal 2.08/26.2 deg  offset 0.46/4.7 mm  corner gap convex 7.8 reentrant 0.0 mm  reentrant det 0/0 []
+[  3756s]   twostage  loops 1  zero 0.003/0.04 mm  normal 0.07/2.0 deg  offset 0.59/6.1 mm  corner gap convex 1.9 reentrant 0.0 mm  reentrant det 0/0 []
+[  3769s]   igr         100 Hz  delta 10.0 cm  B 432  wedge 0  BVP  -56.9 (true  -74.8, gap +17.9)  est  -31.9 (true  -31.9)  (12s)
+[  3782s]   twostage    100 Hz  delta 10.0 cm  B 432  wedge 0  BVP  -73.2 (true  -74.8, gap  +1.5)  est  -31.9 (true  -31.9)  (13s)
+[  3791s]   igr         300 Hz  delta 10.0 cm  B 432  wedge 0  BVP  -52.8 (true  -85.8, gap +33.0)  est  -25.1 (true  -25.1)  (8s)
+[  3801s]   twostage    300 Hz  delta 10.0 cm  B 432  wedge 0  BVP  -81.5 (true  -85.8, gap  +4.3)  est  -25.1 (true  -25.1)  (9s)
+[  3811s]   igr         500 Hz  delta 6.9 cm  B 624  wedge 0  BVP  -44.9 (true  -73.4, gap +28.5)  est  -30.8 (true  -31.0)  (10s)
+[  3822s]   twostage    500 Hz  delta 6.9 cm  B 624  wedge 0  BVP  -67.2 (true  -73.4, gap  +6.2)  est  -31.0 (true  -31.0)  (11s)
+[  3835s]   igr         700 Hz  delta 4.9 cm  B 864  wedge 0  BVP  -38.5 (true  -78.8, gap +40.3)  est  -33.1 (true  -33.4)  (13s)
+[  3849s]   twostage    700 Hz  delta 4.9 cm  B 864  wedge 0  BVP  -67.4 (true  -78.8, gap +11.5)  est  -33.4 (true  -33.4)  (14s)
+[  3867s]   igr        1000 Hz  delta 3.4 cm  B 1230  wedge 0  BVP  -37.8 (true  -74.9, gap +37.1)  est  -35.2 (true  -35.9)  (18s)
+[  3886s]   twostage   1000 Hz  delta 3.4 cm  B 1230  wedge 0  BVP  -62.1 (true  -74.9, gap +12.8)  est  -35.9 (true  -35.9)  (19s)
+[  3886s] ==== cross (十字（270° × 4）)
+[  4009s]   igr trained in 123s
+[  4326s]   twostage trained in 317s
+[  4327s]   igr       loops 1  zero 0.756/10.86 mm  normal 3.71/39.3 deg  offset 1.99/18.6 mm  corner gap convex 16.8 reentrant 13.5 mm  reentrant det 4/4 [1.2mm/+0.2deg 1.1mm/+0.4deg 1.4mm/+1.1deg 0.6mm/+0.4deg]
+[  4330s]   twostage  loops 2  zero 266.387/1399.00 mm  normal 29.66/180.0 deg  offset 224.70/1420.8 mm  corner gap convex 0.8 reentrant 2.1 mm  reentrant det 8/4 [0.0mm/+0.0deg 0.0mm/-0.0deg 0.0mm/-0.0deg 0.0mm/-0.0deg]
+[  4374s]   igr         100 Hz  delta 8.0 cm  B 763  wedge 8  BVP  -10.0 (true  -73.6, gap +63.6)  est  -29.8 (true  -30.0)  (43s)
+[  4422s]   twostage    100 Hz  delta 8.0 cm  B 791  wedge 16  BVP   -6.3 (true  -73.6, gap +67.3)  est  -19.6 (true  -30.0)  (48s)
+[  4451s]   igr         300 Hz  delta 8.0 cm  B 763  wedge 8  BVP  -12.0 (true  -66.2, gap +54.2)  est  -25.8 (true  -32.4)  (28s)
+[  4483s]   twostage    300 Hz  delta 8.0 cm  B 791  wedge 16  BVP   -6.0 (true  -66.2, gap +60.2)  est  -17.7 (true  -32.4)  (33s)
+[  4512s]   igr         500 Hz  delta 6.9 cm  B 889  wedge 8  BVP  -29.3 (true  -75.6, gap +46.4)  est  -28.7 (true  -29.2)  (28s)
+[  4545s]   twostage    500 Hz  delta 6.9 cm  B 918  wedge 16  BVP   -4.1 (true  -75.6, gap +71.5)  est   -9.9 (true  -29.2)  (32s)
+[  4584s]   igr         700 Hz  delta 4.9 cm  B 1237  wedge 8  BVP  -24.0 (true  -68.8, gap +44.8)  est  -26.2 (true  -33.8)  (38s)
+[  4627s]   twostage    700 Hz  delta 4.9 cm  B 1286  wedge 16  BVP   -3.8 (true  -68.8, gap +65.0)  est   -7.3 (true  -33.8)  (44s)
+[  4687s]   igr        1000 Hz  delta 3.4 cm  B 1756  wedge 8  BVP  -22.1 (true  -65.8, gap +43.8)  est  -25.9 (true  -34.8)  (59s)
+[  4754s]   twostage   1000 Hz  delta 3.4 cm  B 1834  wedge 16  BVP   -0.9 (true  -65.8, gap +65.0)  est   -5.3 (true  -34.8)  (66s)
+[  4754s] ==== star5_r0.6 (5 角星 Ri/Ro=0.6)
+[  4875s]   igr trained in 122s
+[  5185s]   twostage trained in 310s
+[  5186s]   igr       loops 1  zero 90.384/96.73 mm  normal 2.25/37.9 deg  offset 90.35/93.5 mm  corner gap convex 174.0 reentrant 90.8 mm  reentrant det 0/5 [miss miss miss miss miss]
+[  5189s]   twostage  loops 1  zero 0.035/1.25 mm  normal 0.67/24.0 deg  offset 3.66/38.8 mm  corner gap convex 6.6 reentrant 2.3 mm  reentrant det 5/5 [0.0mm/+0.0deg 0.1mm/-0.0deg 0.1mm/+0.0deg 0.0mm/+0.0deg 0.0mm/+0.0deg]
+[  5218s]   igr         100 Hz  delta 10.0 cm  B 525  wedge 0  BVP   -2.2 (true -109.7, gap +107.4)  est   -9.1 (true  -30.6)  (15s)
+[  5250s]   twostage    100 Hz  delta 10.0 cm  B 550  wedge 10  BVP  -77.6 (true -109.7, gap +32.1)  est  -30.5 (true  -30.6)  (32s)
+[  5270s]   igr         300 Hz  delta 10.0 cm  B 525  wedge 0  BVP    3.0 (true  -76.9, gap +79.9)  est   -1.6 (true  -26.8)  (10s)
+[  5291s]   twostage    300 Hz  delta 10.0 cm  B 550  wedge 10  BVP  -58.8 (true  -76.9, gap +18.1)  est  -26.8 (true  -26.8)  (22s)
+[  5315s]   igr         500 Hz  delta 6.9 cm  B 755  wedge 0  BVP    7.3 (true  -89.9, gap +97.2)  est    1.7 (true  -31.2)  (12s)
+[  5341s]   twostage    500 Hz  delta 6.9 cm  B 789  wedge 10  BVP  -53.7 (true  -89.9, gap +36.2)  est  -31.3 (true  -31.2)  (26s)
+[  5367s]   igr         700 Hz  delta 4.9 cm  B 1045  wedge 0  BVP    4.3 (true  -87.4, gap +91.7)  est    1.1 (true  -33.0)  (16s)
+[  5401s]   twostage    700 Hz  delta 4.9 cm  B 1095  wedge 10  BVP  -53.5 (true  -87.4, gap +33.8)  est  -33.0 (true  -33.0)  (34s)
+[  5436s]   igr        1000 Hz  delta 3.4 cm  B 1480  wedge 0  BVP    4.5 (true  -77.5, gap +82.0)  est    0.0 (true  -34.1)  (24s)
+[  5487s]   twostage   1000 Hz  delta 3.4 cm  B 1553  wedge 10  BVP  -46.5 (true  -77.5, gap +31.0)  est  -34.2 (true  -34.1)  (51s)
+[  5487s] ==== ellipse (楕円 1.5:1)
+[  5616s]   igr trained in 129s
+[  6012s]   twostage trained in 396s
+[  6013s]   igr       loops 1  zero 0.079/0.18 mm  normal 0.03/0.1 deg  offset 0.11/0.3 mm  corner gap convex 0.0 reentrant 0.0 mm  reentrant det 0/0 []
+[  6016s]   twostage  loops 1  zero 0.012/0.10 mm  normal 0.03/0.1 deg  offset 0.01/0.1 mm  corner gap convex 0.0 reentrant 0.0 mm  reentrant det 0/0 []
+[  6034s]   igr         100 Hz  delta 10.0 cm  B 424  wedge 0  BVP  -72.1 (true  -76.0, gap  +3.9)  est  -33.7 (true  -33.7)  (12s)
+[  6048s]   twostage    100 Hz  delta 10.0 cm  B 424  wedge 0  BVP  -85.0 (true  -76.0, gap  -9.0)  est  -33.7 (true  -33.7)  (14s)
+[  6058s]   igr         300 Hz  delta 10.0 cm  B 424  wedge 0  BVP  -57.2 (true  -69.6, gap +12.4)  est  -29.5 (true  -29.5)  (8s)
+[  6068s]   twostage    300 Hz  delta 10.0 cm  B 424  wedge 0  BVP  -66.1 (true  -69.6, gap  +3.5)  est  -29.5 (true  -29.5)  (9s)
+[  6080s]   igr         500 Hz  delta 6.9 cm  B 611  wedge 0  BVP  -56.1 (true  -74.7, gap +18.6)  est  -30.7 (true  -30.7)  (10s)
+[  6091s]   twostage    500 Hz  delta 6.9 cm  B 611  wedge 0  BVP  -70.9 (true  -74.7, gap  +3.8)  est  -30.7 (true  -30.7)  (11s)
+[  6105s]   igr         700 Hz  delta 4.9 cm  B 849  wedge 0  BVP  -52.5 (true  -72.1, gap +19.6)  est  -34.0 (true  -33.9)  (12s)
+[  6119s]   twostage    700 Hz  delta 4.9 cm  B 849  wedge 0  BVP  -70.0 (true  -72.1, gap  +2.1)  est  -33.9 (true  -33.9)  (14s)
+[  6139s]   igr        1000 Hz  delta 3.4 cm  B 1206  wedge 0  BVP  -50.2 (true  -68.0, gap +17.7)  est  -35.3 (true  -35.5)  (18s)
+[  6157s]   twostage   1000 Hz  delta 3.4 cm  B 1206  wedge 0  BVP  -63.8 (true  -68.0, gap  +4.2)  est  -35.5 (true  -35.5)  (19s)
+[  6157s] ==== rounded_rect (角丸矩形 R50)
+[  6324s]   igr trained in 166s
+[  6728s]   twostage trained in 404s
+[  6729s]   igr       loops 1  zero 0.266/1.48 mm  normal 0.28/2.1 deg  offset 0.28/1.7 mm  corner gap convex 0.0 reentrant 0.0 mm  reentrant det 0/0 []
+[  6730s]   twostage  loops 1  zero 0.157/0.88 mm  normal 0.11/0.3 deg  offset 0.02/0.1 mm  corner gap convex 0.0 reentrant 0.0 mm  reentrant det 0/0 []
+[  6744s]   igr         100 Hz  delta 10.0 cm  B 444  wedge 0  BVP  -69.2 (true  -77.1, gap  +7.9)  est  -34.0 (true  -34.0)  (13s)
+[  6757s]   twostage    100 Hz  delta 10.0 cm  B 444  wedge 0  BVP  -66.7 (true  -77.1, gap +10.3)  est  -34.0 (true  -34.0)  (13s)
+[  6766s]   igr         300 Hz  delta 10.0 cm  B 444  wedge 0  BVP  -47.8 (true  -54.4, gap  +6.5)  est  -29.0 (true  -29.1)  (8s)
+[  6775s]   twostage    300 Hz  delta 10.0 cm  B 444  wedge 0  BVP  -43.1 (true  -54.4, gap +11.3)  est  -29.0 (true  -29.1)  (9s)
+[  6785s]   igr         500 Hz  delta 6.9 cm  B 640  wedge 0  BVP  -41.5 (true  -68.2, gap +26.6)  est  -29.5 (true  -29.5)  (10s)
+[  6796s]   twostage    500 Hz  delta 6.9 cm  B 640  wedge 0  BVP  -44.9 (true  -68.2, gap +23.3)  est  -29.4 (true  -29.5)  (11s)
+[  6809s]   igr         700 Hz  delta 4.9 cm  B 890  wedge 0  BVP  -40.3 (true  -63.9, gap +23.6)  est  -32.4 (true  -32.8)  (13s)
+[  6823s]   twostage    700 Hz  delta 4.9 cm  B 890  wedge 0  BVP  -44.0 (true  -63.9, gap +19.9)  est  -32.9 (true  -32.8)  (14s)
+[  6842s]   igr        1000 Hz  delta 3.4 cm  B 1264  wedge 0  BVP  -39.1 (true  -64.4, gap +25.3)  est  -34.2 (true  -35.8)  (18s)
+[  6861s]   twostage   1000 Hz  delta 3.4 cm  B 1265  wedge 0  BVP  -43.1 (true  -64.4, gap +21.3)  est  -35.4 (true  -35.8)  (19s)
+[  6861s] GALLERY LEARN DONE

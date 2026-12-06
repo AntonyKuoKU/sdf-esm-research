@@ -1,0 +1,49 @@
+[fem_cache] real_rect_bump h=0.02 k=1.832+0.01832j: ndof=239073 solved in 10.4s -> real_rect_bump_h0.02_k1.831832_0.018318_src1.1_1.4_rb1o0w10s0_a5W50x2.6.npz
+[    11s] a 0.05 f 100.0 ready
+[fem_cache] real_rect_bump h=0.02 k=1.832+0.01832j: ndof=247212 solved in 10.1s -> real_rect_bump_h0.02_k1.831832_0.018318_src1.1_1.4_rb1o0w10s0_a10W50x2.6.npz
+[    21s] a 0.1 f 100.0 ready
+[fem_cache] real_rect_bump h=0.02 k=1.832+0.01832j: ndof=254625 solved in 11.0s -> real_rect_bump_h0.02_k1.831832_0.018318_src1.1_1.4_rb1o0w10s0_a20W50x2.6.npz
+[    32s] a 0.2 f 100.0 ready
+[fem_cache] real_rect_bump h=0.02 k=1.832+0.01832j: ndof=249688 solved in 10.2s -> real_rect_bump_h0.02_k1.831832_0.018318_src1.1_1.4_rb1o0w10s0_a30W50x2.6.npz
+[    42s] a 0.3 f 100.0 ready
+[fem_cache] real_rect_bump h=0.02 k=3.664+0.03664j: ndof=239073 solved in 9.4s -> real_rect_bump_h0.02_k3.663665_0.036637_src1.1_1.4_rb1o0w10s0_a5W50x2.6.npz
+[    52s] a 0.05 f 200.0 ready
+[fem_cache] real_rect_bump h=0.02 k=3.664+0.03664j: ndof=247212 solved in 10.1s -> real_rect_bump_h0.02_k3.663665_0.036637_src1.1_1.4_rb1o0w10s0_a10W50x2.6.npz
+[    62s] a 0.1 f 200.0 ready
+[fem_cache] real_rect_bump h=0.02 k=3.664+0.03664j: ndof=254625 solved in 10.6s -> real_rect_bump_h0.02_k3.663665_0.036637_src1.1_1.4_rb1o0w10s0_a20W50x2.6.npz
+[    73s] a 0.2 f 200.0 ready
+[fem_cache] real_rect_bump h=0.02 k=3.664+0.03664j: ndof=249688 solved in 10.0s -> real_rect_bump_h0.02_k3.663665_0.036637_src1.1_1.4_rb1o0w10s0_a30W50x2.6.npz
+[    83s] a 0.3 f 200.0 ready
+[fem_cache] real_rect_bump h=0.02 k=5.495+0.05495j: ndof=239073 solved in 9.2s -> real_rect_bump_h0.02_k5.495497_0.054955_src1.1_1.4_rb1o0w10s0_a5W50x2.6.npz
+[    93s] a 0.05 f 300.0 ready
+[fem_cache] real_rect_bump h=0.02 k=5.495+0.05495j: ndof=247212 solved in 10.0s -> real_rect_bump_h0.02_k5.495497_0.054955_src1.1_1.4_rb1o0w10s0_a10W50x2.6.npz
+[   103s] a 0.1 f 300.0 ready
+[fem_cache] real_rect_bump h=0.02 k=5.495+0.05495j: ndof=254625 solved in 10.3s -> real_rect_bump_h0.02_k5.495497_0.054955_src1.1_1.4_rb1o0w10s0_a20W50x2.6.npz
+[   113s] a 0.2 f 300.0 ready
+[fem_cache] real_rect_bump h=0.02 k=5.495+0.05495j: ndof=249688 solved in 9.9s -> real_rect_bump_h0.02_k5.495497_0.054955_src1.1_1.4_rb1o0w10s0_a30W50x2.6.npz
+[   124s] a 0.3 f 300.0 ready
+[fem_cache] real_rect_bump h=0.02 k=9.159+0.09159j: ndof=239073 solved in 9.2s -> real_rect_bump_h0.02_k9.159162_0.091592_src1.1_1.4_rb1o0w10s0_a5W50x2.6.npz
+[   133s] a 0.05 f 500.0 ready
+[fem_cache] real_rect_bump h=0.02 k=9.159+0.09159j: ndof=247212 solved in 9.9s -> real_rect_bump_h0.02_k9.159162_0.091592_src1.1_1.4_rb1o0w10s0_a10W50x2.6.npz
+[   143s] a 0.1 f 500.0 ready
+[fem_cache] real_rect_bump h=0.02 k=9.159+0.09159j: ndof=254625 solved in 10.5s -> real_rect_bump_h0.02_k9.159162_0.091592_src1.1_1.4_rb1o0w10s0_a20W50x2.6.npz
+[   154s] a 0.2 f 500.0 ready
+[fem_cache] real_rect_bump h=0.02 k=9.159+0.09159j: ndof=249688 solved in 10.1s -> real_rect_bump_h0.02_k9.159162_0.091592_src1.1_1.4_rb1o0w10s0_a30W50x2.6.npz
+[   164s] a 0.3 f 500.0 ready
+[fem_cache] real_rect_bump h=0.02 k=12.82+0.1282j: ndof=239073 solved in 9.2s -> real_rect_bump_h0.02_k12.822827_0.128228_src1.1_1.4_rb1o0w10s0_a5W50x2.6.npz
+[   173s] a 0.05 f 700.0 ready
+[fem_cache] real_rect_bump h=0.02 k=12.82+0.1282j: ndof=247212 solved in 9.9s -> real_rect_bump_h0.02_k12.822827_0.128228_src1.1_1.4_rb1o0w10s0_a10W50x2.6.npz
+[   183s] a 0.1 f 700.0 ready
+[fem_cache] real_rect_bump h=0.02 k=12.82+0.1282j: ndof=254625 solved in 10.4s -> real_rect_bump_h0.02_k12.822827_0.128228_src1.1_1.4_rb1o0w10s0_a20W50x2.6.npz
+[   194s] a 0.2 f 700.0 ready
+[fem_cache] real_rect_bump h=0.02 k=12.82+0.1282j: ndof=249688 solved in 9.8s -> real_rect_bump_h0.02_k12.822827_0.128228_src1.1_1.4_rb1o0w10s0_a30W50x2.6.npz
+[   204s] a 0.3 f 700.0 ready
+[fem_cache] real_rect_bump h=0.02 k=18.32+0.1832j: ndof=239073 solved in 9.2s -> real_rect_bump_h0.02_k18.318325_0.183183_src1.1_1.4_rb1o0w10s0_a5W50x2.6.npz
+[   213s] a 0.05 f 1000.0 ready
+[fem_cache] real_rect_bump h=0.02 k=18.32+0.1832j: ndof=247212 solved in 10.0s -> real_rect_bump_h0.02_k18.318325_0.183183_src1.1_1.4_rb1o0w10s0_a10W50x2.6.npz
+[   224s] a 0.1 f 1000.0 ready
+[fem_cache] real_rect_bump h=0.02 k=18.32+0.1832j: ndof=254625 solved in 10.3s -> real_rect_bump_h0.02_k18.318325_0.183183_src1.1_1.4_rb1o0w10s0_a20W50x2.6.npz
+[   234s] a 0.2 f 1000.0 ready
+[fem_cache] real_rect_bump h=0.02 k=18.32+0.1832j: ndof=249688 solved in 9.8s -> real_rect_bump_h0.02_k18.318325_0.183183_src1.1_1.4_rb1o0w10s0_a30W50x2.6.npz
+[   244s] a 0.3 f 1000.0 ready
+BUMP FEMS DONE

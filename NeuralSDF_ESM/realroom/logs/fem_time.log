@@ -1,0 +1,4 @@
+[fem_cache] real_rect h=0.02 k=16.49+0.1649j: ndof=232677 solved in 9.8s -> real_rect_h0.02_k16.486492_0.164865_src1.1_1.4_rb1o0w10s0.npz
+900.0 s 9.9
+[fem_cache] real_rect h=0.02 k=2.29+0.0229j: ndof=232677 solved in 9.2s -> real_rect_h0.02_k2.289791_0.022898_src1.1_1.4_rb1o0w10s0.npz
+125.0 s 9.4

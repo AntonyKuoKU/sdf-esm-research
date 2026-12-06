@@ -1,0 +1,168 @@
+[     0s] ==== r0
+[fem_cache] real_rect h=0.02 k=1.832+0.01832j: ndof=232677 solved in 9.5s -> real_rect_h0.02_k1.831832_0.018318_src1.1_1.4_rb1o1w10s0_r0.npz
+[    15s]     100 Hz  exact  r/λ  0.00 | M5  -31.0  M10  -34.6  M20  -35.3  M40  -39.3  (5s)
+[fem_cache] real_rect h=0.02 k=3.664+0.03664j: ndof=232677 solved in 9.1s -> real_rect_h0.02_k3.663665_0.036637_src1.1_1.4_rb1o1w10s0_r0.npz
+[    29s]     200 Hz  exact  r/λ  0.00 | M5  -30.7  M10  -31.6  M20  -31.3  M40  -31.7  (4s)
+[fem_cache] real_rect h=0.02 k=5.495+0.05495j: ndof=232677 solved in 9.5s -> real_rect_h0.02_k5.495497_0.054955_src1.1_1.4_rb1o1w10s0_r0.npz
+[    43s]     300 Hz  exact  r/λ  0.00 | M5  -29.0  M10  -31.8  M20  -30.1  M40  -31.7  (4s)
+[fem_cache] real_rect h=0.02 k=9.159+0.09159j: ndof=232677 solved in 9.0s -> real_rect_h0.02_k9.159162_0.091592_src1.1_1.4_rb1o1w10s0_r0.npz
+[    57s]     500 Hz  exact  r/λ  0.00 | M5  -31.8  M10  -33.6  M20  -33.1  M40  -30.6  (5s)
+[fem_cache] real_rect h=0.02 k=12.82+0.1282j: ndof=232677 solved in 8.9s -> real_rect_h0.02_k12.822827_0.128228_src1.1_1.4_rb1o1w10s0_r0.npz
+[    74s]     700 Hz  exact  r/λ  0.00 | M5  -37.4  M10  -34.8  M20  -33.0  M40  -29.6  (8s)
+[fem_cache] real_rect h=0.02 k=18.32+0.1832j: ndof=232677 solved in 11.3s -> real_rect_h0.02_k18.318325_0.183183_src1.1_1.4_rb1o1w10s0_r0.npz
+[   107s]    1000 Hz  exact  r/λ  0.00 | M5  -36.4  M10  -38.7  M20  -35.8  M40  -31.5  (20s)
+[fem_cache] real_rect h=0.02 k=22.9+0.229j: ndof=232677 solved in 10.9s -> real_rect_h0.02_k22.897906_0.228979_src1.1_1.4_rb1o1w10s0_r0.npz
+[   155s]    1250 Hz  exact  r/λ  0.00 | M5  -36.7  M10  -37.6  M20  -33.0  M40  -32.1  (36s)
+[fem_cache] real_rect h=0.02 k=27.48+0.2748j: ndof=232677 solved in 10.8s -> real_rect_h0.02_k27.477487_0.274775_src1.1_1.4_rb1o1w10s0_r0.npz
+[   219s]    1500 Hz  exact  r/λ  0.00 | M5  -40.3  M10  -42.2  M20  -37.4  M40  -32.7  (53s)
+[   219s] ==== r50
+[fem_cache] real_rect h=0.02 k=1.832+0.01832j: ndof=275444 solved in 20.4s -> real_rect_h0.02_k1.831832_0.018318_src1.1_1.4_rb1o1w10s0_r50.npz
+[   249s]     100 Hz  exact  r/λ  0.01 | M5  -31.0  M10  -34.4  M20  -34.1  M40  -36.5  (8s)
+[   255s]     100 Hz  noobj  r/λ  0.01 | M5  -31.0  M10  -34.5  M20  -34.2  M40  -36.6  (6s)
+[fem_cache] real_rect h=0.02 k=3.664+0.03664j: ndof=275444 solved in 15.4s -> real_rect_h0.02_k3.663665_0.036637_src1.1_1.4_rb1o1w10s0_r50.npz
+[   278s]     200 Hz  exact  r/λ  0.03 | M5  -30.7  M10  -31.8  M20  -30.3  M40  -33.6  (7s)
+[   283s]     200 Hz  noobj  r/λ  0.03 | M5  -29.0  M10  -29.7  M20  -30.3  M40  -32.0  (5s)
+[fem_cache] real_rect h=0.02 k=5.495+0.05495j: ndof=275444 solved in 15.8s -> real_rect_h0.02_k5.495497_0.054955_src1.1_1.4_rb1o1w10s0_r50.npz
+[   306s]     300 Hz  exact  r/λ  0.04 | M5  -29.0  M10  -31.7  M20  -29.5  M40  -31.8  (6s)
+[   311s]     300 Hz  noobj  r/λ  0.04 | M5  -25.0  M10  -25.3  M20  -27.0  M40  -28.1  (5s)
+[fem_cache] real_rect h=0.02 k=9.159+0.09159j: ndof=275444 solved in 16.2s -> real_rect_h0.02_k9.159162_0.091592_src1.1_1.4_rb1o1w10s0_r50.npz
+[   336s]     500 Hz  exact  r/λ  0.07 | M5  -32.3  M10  -33.6  M20  -30.3  M40  -30.2  (8s)
+[   342s]     500 Hz  noobj  r/λ  0.07 | M5  -21.5  M10  -21.5  M20  -23.4  M40  -24.1  (6s)
+[fem_cache] real_rect h=0.02 k=12.82+0.1282j: ndof=275444 solved in 17.9s -> real_rect_h0.02_k12.822827_0.128228_src1.1_1.4_rb1o1w10s0_r50.npz
+[   373s]     700 Hz  exact  r/λ  0.10 | M5  -36.9  M10  -34.6  M20  -32.6  M40  -29.7  (12s)
+[   383s]     700 Hz  noobj  r/λ  0.10 | M5  -18.2  M10  -19.0  M20  -19.2  M40  -20.5  (10s)
+[fem_cache] real_rect h=0.02 k=18.32+0.1832j: ndof=275444 solved in 16.7s -> real_rect_h0.02_k18.318325_0.183183_src1.1_1.4_rb1o1w10s0_r50.npz
+[   422s]    1000 Hz  exact  r/λ  0.15 | M5  -36.2  M10  -38.7  M20  -35.3  M40  -30.5  (22s)
+[   442s]    1000 Hz  noobj  r/λ  0.15 | M5  -20.0  M10  -20.7  M20  -20.6  M40  -21.3  (19s)
+[fem_cache] real_rect h=0.02 k=22.9+0.229j: ndof=275444 solved in 17.6s -> real_rect_h0.02_k22.897906_0.228979_src1.1_1.4_rb1o1w10s0_r50.npz
+[   496s]    1250 Hz  exact  r/λ  0.18 | M5  -36.6  M10  -38.0  M20  -33.6  M40  -31.0  (36s)
+[   529s]    1250 Hz  noobj  r/λ  0.18 | M5  -30.8  M10  -30.1  M20  -29.7  M40  -28.4  (33s)
+[fem_cache] real_rect h=0.02 k=27.48+0.2748j: ndof=275444 solved in 18.7s -> real_rect_h0.02_k27.477487_0.274775_src1.1_1.4_rb1o1w10s0_r50.npz
+[   616s]    1500 Hz  exact  r/λ  0.22 | M5  -39.8  M10  -41.6  M20  -36.8  M40  -33.2  (66s)
+[   679s]    1500 Hz  noobj  r/λ  0.22 | M5  -22.8  M10  -22.8  M20  -22.4  M40  -22.8  (63s)
+[   679s] ==== r100
+[fem_cache] real_rect h=0.02 k=1.832+0.01832j: ndof=259384 solved in 15.7s -> real_rect_h0.02_k1.831832_0.018318_src1.1_1.4_rb1o1w10s0_r100.npz
+[   708s]     100 Hz  exact  r/λ  0.03 | M5  -31.0  M10  -34.5  M20  -34.1  M40  -36.5  (10s)
+[   715s]     100 Hz  noobj  r/λ  0.03 | M5  -30.5  M10  -33.3  M20  -33.5  M40  -35.2  (7s)
+[fem_cache] real_rect h=0.02 k=3.664+0.03664j: ndof=259384 solved in 16.7s -> real_rect_h0.02_k3.663665_0.036637_src1.1_1.4_rb1o1w10s0_r100.npz
+[   745s]     200 Hz  exact  r/λ  0.06 | M5  -30.7  M10  -31.6  M20  -30.4  M40  -33.6  (8s)
+[   751s]     200 Hz  noobj  r/λ  0.06 | M5  -20.7  M10  -21.2  M20  -23.4  M40  -24.3  (6s)
+[fem_cache] real_rect h=0.02 k=5.495+0.05495j: ndof=259384 solved in 16.5s -> real_rect_h0.02_k5.495497_0.054955_src1.1_1.4_rb1o1w10s0_r100.npz
+[   778s]     300 Hz  exact  r/λ  0.09 | M5  -29.1  M10  -31.9  M20  -29.5  M40  -31.7  (8s)
+[   783s]     300 Hz  noobj  r/λ  0.09 | M5  -15.9  M10  -16.0  M20  -17.7  M40  -20.0  (6s)
+[fem_cache] real_rect h=0.02 k=9.159+0.09159j: ndof=259384 solved in 17.0s -> real_rect_h0.02_k9.159162_0.091592_src1.1_1.4_rb1o1w10s0_r100.npz
+[   814s]     500 Hz  exact  r/λ  0.15 | M5  -32.8  M10  -34.0  M20  -30.6  M40  -30.2  (10s)
+[   823s]     500 Hz  noobj  r/λ  0.15 | M5  -12.7  M10  -12.7  M20  -15.0  M40  -15.8  (8s)
+[fem_cache] real_rect h=0.02 k=12.82+0.1282j: ndof=259384 solved in 15.7s -> real_rect_h0.02_k12.822827_0.128228_src1.1_1.4_rb1o1w10s0_r100.npz
+[   858s]     700 Hz  exact  r/λ  0.20 | M5  -38.3  M10  -35.0  M20  -32.9  M40  -29.8  (15s)
+[   870s]     700 Hz  noobj  r/λ  0.20 | M5  -11.4  M10  -11.5  M20  -12.4  M40  -13.6  (12s)
+[fem_cache] real_rect h=0.02 k=18.32+0.1832j: ndof=259384 solved in 16.1s -> real_rect_h0.02_k18.318325_0.183183_src1.1_1.4_rb1o1w10s0_r100.npz
+[   923s]    1000 Hz  exact  r/λ  0.29 | M5  -36.8  M10  -38.7  M20  -35.6  M40  -30.5  (31s)
+[   949s]    1000 Hz  noobj  r/λ  0.29 | M5  -15.3  M10  -17.6  M20  -17.6  M40  -18.5  (26s)
+[fem_cache] real_rect h=0.02 k=22.9+0.229j: ndof=259384 solved in 16.2s -> real_rect_h0.02_k22.897906_0.228979_src1.1_1.4_rb1o1w10s0_r100.npz
+[  1018s]    1250 Hz  exact  r/λ  0.36 | M5  -37.0  M10  -37.7  M20  -33.7  M40  -31.0  (50s)
+[  1060s]    1250 Hz  noobj  r/λ  0.36 | M5  -24.7  M10  -26.4  M20  -26.4  M40  -26.0  (42s)
+[fem_cache] real_rect h=0.02 k=27.48+0.2748j: ndof=259384 solved in 18.2s -> real_rect_h0.02_k27.477487_0.274775_src1.1_1.4_rb1o1w10s0_r100.npz
+[  1162s]    1500 Hz  exact  r/λ  0.44 | M5  -40.1  M10  -41.7  M20  -36.4  M40  -33.3  (80s)
+[  1237s]    1500 Hz  noobj  r/λ  0.44 | M5  -18.3  M10  -18.4  M20  -18.4  M40  -18.6  (75s)
+[  1237s] ==== r150
+[fem_cache] real_rect h=0.02 k=1.832+0.01832j: ndof=259900 solved in 19.2s -> real_rect_h0.02_k1.831832_0.018318_src1.1_1.4_rb1o1w10s0_r150.npz
+[  1268s]     100 Hz  exact  r/λ  0.04 | M5  -31.1  M10  -33.6  M20  -34.0  M40  -36.5  (11s)
+[  1277s]     100 Hz  noobj  r/λ  0.04 | M5  -27.5  M10  -30.5  M20  -31.4  M40  -32.6  (8s)
+[fem_cache] real_rect h=0.02 k=3.664+0.03664j: ndof=259900 solved in 18.0s -> real_rect_h0.02_k3.663665_0.036637_src1.1_1.4_rb1o1w10s0_r150.npz
+[  1304s]     200 Hz  exact  r/λ  0.09 | M5  -30.8  M10  -32.0  M20  -30.7  M40  -34.3  (9s)
+[  1311s]     200 Hz  noobj  r/λ  0.09 | M5  -14.4  M10  -15.0  M20  -17.2  M40  -18.7  (7s)
+[fem_cache] real_rect h=0.02 k=5.495+0.05495j: ndof=259900 solved in 18.8s -> real_rect_h0.02_k5.495497_0.054955_src1.1_1.4_rb1o1w10s0_r150.npz
+[  1340s]     300 Hz  exact  r/λ  0.13 | M5  -29.0  M10  -32.1  M20  -29.5  M40  -32.6  (9s)
+[  1346s]     300 Hz  noobj  r/λ  0.13 | M5  -12.0  M10  -13.6  M20  -12.9  M40  -15.9  (6s)
+[fem_cache] real_rect h=0.02 k=9.159+0.09159j: ndof=259900 solved in 19.2s -> real_rect_h0.02_k9.159162_0.091592_src1.1_1.4_rb1o1w10s0_r150.npz
+[  1376s]     500 Hz  exact  r/λ  0.22 | M5  -32.4  M10  -34.3  M20  -30.7  M40  -31.3  (10s)
+[  1385s]     500 Hz  noobj  r/λ  0.22 | M5   -8.0  M10   -9.4  M20  -11.1  M40  -12.0  (8s)
+[fem_cache] real_rect h=0.02 k=12.82+0.1282j: ndof=259900 solved in 21.5s -> real_rect_h0.02_k12.822827_0.128228_src1.1_1.4_rb1o1w10s0_r150.npz
+[  1424s]     700 Hz  exact  r/λ  0.31 | M5  -38.9  M10  -34.7  M20  -33.3  M40  -29.8  (16s)
+[  1440s]     700 Hz  noobj  r/λ  0.31 | M5   -8.1  M10   -7.9  M20   -8.9  M40  -10.4  (16s)
+[fem_cache] real_rect h=0.02 k=18.32+0.1832j: ndof=259900 solved in 18.5s -> real_rect_h0.02_k18.318325_0.183183_src1.1_1.4_rb1o1w10s0_r150.npz
+[  1492s]    1000 Hz  exact  r/λ  0.44 | M5  -36.8  M10  -35.3  M20  -35.8  M40  -30.5  (33s)
+[  1523s]    1000 Hz  noobj  r/λ  0.44 | M5  -12.5  M10  -14.0  M20  -14.3  M40  -15.3  (30s)
+[fem_cache] real_rect h=0.02 k=22.9+0.229j: ndof=259900 solved in 18.9s -> real_rect_h0.02_k22.897906_0.228979_src1.1_1.4_rb1o1w10s0_r150.npz
+[  1603s]    1250 Hz  exact  r/λ  0.55 | M5  -37.1  M10  -37.6  M20  -33.5  M40  -30.9  (61s)
+[  1658s]    1250 Hz  noobj  r/λ  0.55 | M5  -19.8  M10  -20.8  M20  -20.7  M40  -20.8  (54s)
+[fem_cache] real_rect h=0.02 k=27.48+0.2748j: ndof=259900 solved in 20.5s -> real_rect_h0.02_k27.477487_0.274775_src1.1_1.4_rb1o1w10s0_r150.npz
+[  1776s]    1500 Hz  exact  r/λ  0.66 | M5  -39.9  M10  -37.5  M20  -37.0  M40  -32.9  (97s)
+[  1862s]    1500 Hz  noobj  r/λ  0.66 | M5  -16.3  M10  -16.9  M20  -17.0  M40  -17.3  (85s)
+[  1862s] ==== r200
+[fem_cache] real_rect h=0.02 k=1.832+0.01832j: ndof=302556 solved in 28.2s -> real_rect_h0.02_k1.831832_0.018318_src1.1_1.4_rb1o1w10s0_r200.npz
+[  1910s]     100 Hz  exact  r/λ  0.06 | M5  -31.2  M10  -33.6  M20  -33.9  M40  -36.2  (11s)
+[  1917s]     100 Hz  noobj  r/λ  0.06 | M5  -27.3  M10  -27.7  M20  -29.0  M40  -29.9  (8s)
+[fem_cache] real_rect h=0.02 k=3.664+0.03664j: ndof=302556 solved in 26.2s -> real_rect_h0.02_k3.663665_0.036637_src1.1_1.4_rb1o1w10s0_r200.npz
+[  1957s]     200 Hz  exact  r/λ  0.12 | M5  -30.3  M10  -32.4  M20  -31.7  M40  -33.0  (9s)
+[  1963s]     200 Hz  noobj  r/λ  0.12 | M5  -10.8  M10  -11.6  M20  -13.5  M40  -15.1  (6s)
+[fem_cache] real_rect h=0.02 k=5.495+0.05495j: ndof=302556 solved in 24.4s -> real_rect_h0.02_k5.495497_0.054955_src1.1_1.4_rb1o1w10s0_r200.npz
+[  2006s]     300 Hz  exact  r/λ  0.17 | M5  -28.7  M10  -32.0  M20  -28.3  M40  -32.6  (11s)
+[  2013s]     300 Hz  noobj  r/λ  0.17 | M5  -12.0  M10  -12.4  M20  -11.7  M40  -14.8  (7s)
+[fem_cache] real_rect h=0.02 k=9.159+0.09159j: ndof=302556 solved in 23.1s -> real_rect_h0.02_k9.159162_0.091592_src1.1_1.4_rb1o1w10s0_r200.npz
+[  2057s]     500 Hz  exact  r/λ  0.29 | M5  -31.2  M10  -34.6  M20  -31.3  M40  -31.6  (13s)
+[  2067s]     500 Hz  noobj  r/λ  0.29 | M5   -6.8  M10   -7.4  M20   -9.1  M40   -9.9  (10s)
+[fem_cache] real_rect h=0.02 k=12.82+0.1282j: ndof=302556 solved in 28.6s -> real_rect_h0.02_k12.822827_0.128228_src1.1_1.4_rb1o1w10s0_r200.npz
+[  2115s]     700 Hz  exact  r/λ  0.41 | M5  -35.3  M10  -34.7  M20  -32.6  M40  -29.7  (15s)
+[  2129s]     700 Hz  noobj  r/λ  0.41 | M5   -7.9  M10   -7.9  M20   -8.9  M40  -10.4  (14s)
+[fem_cache] real_rect h=0.02 k=18.32+0.1832j: ndof=302556 solved in 24.9s -> real_rect_h0.02_k18.318325_0.183183_src1.1_1.4_rb1o1w10s0_r200.npz
+[  2193s]    1000 Hz  exact  r/λ  0.58 | M5  -36.3  M10  -36.1  M20  -34.1  M40  -30.4  (33s)
+[  2217s]    1000 Hz  noobj  r/λ  0.58 | M5  -10.0  M10  -11.1  M20  -11.4  M40  -12.2  (24s)
+[fem_cache] real_rect h=0.02 k=22.9+0.229j: ndof=302556 solved in 24.8s -> real_rect_h0.02_k22.897906_0.228979_src1.1_1.4_rb1o1w10s0_r200.npz
+[  2296s]    1250 Hz  exact  r/λ  0.73 | M5  -36.4  M10  -37.6  M20  -34.9  M40  -30.9  (49s)
+[  2345s]    1250 Hz  noobj  r/λ  0.73 | M5  -19.5  M10  -20.8  M20  -20.7  M40  -20.6  (49s)
+[fem_cache] real_rect h=0.02 k=27.48+0.2748j: ndof=302556 solved in 25.9s -> real_rect_h0.02_k27.477487_0.274775_src1.1_1.4_rb1o1w10s0_r200.npz
+[  2469s]    1500 Hz  exact  r/λ  0.87 | M5  -39.2  M10  -36.9  M20  -36.2  M40  -33.1  (91s)
+[  2541s]    1500 Hz  noobj  r/λ  0.87 | M5  -16.5  M10  -16.6  M20  -16.6  M40  -16.7  (73s)
+[  2541s] ==== r300
+[fem_cache] real_rect h=0.02 k=1.832+0.01832j: ndof=258292 solved in 18.0s -> real_rect_h0.02_k1.831832_0.018318_src1.1_1.4_rb1o1w10s0_r300.npz
+[  2575s]     100 Hz  exact  r/λ  0.09 | M5  -31.5  M10  -33.4  M20  -34.0  M40  -37.6  (10s)
+[  2582s]     100 Hz  noobj  r/λ  0.09 | M5  -21.9  M10  -23.2  M20  -24.6  M40  -25.6  (8s)
+[fem_cache] real_rect h=0.02 k=3.664+0.03664j: ndof=258292 solved in 17.6s -> real_rect_h0.02_k3.663665_0.036637_src1.1_1.4_rb1o1w10s0_r300.npz
+[  2612s]     200 Hz  exact  r/λ  0.17 | M5  -30.5  M10  -32.6  M20  -31.5  M40  -32.9  (9s)
+[  2618s]     200 Hz  noobj  r/λ  0.17 | M5   -8.4  M10   -9.2  M20  -10.8  M40  -12.8  (7s)
+[fem_cache] real_rect h=0.02 k=5.495+0.05495j: ndof=258292 solved in 17.2s -> real_rect_h0.02_k5.495497_0.054955_src1.1_1.4_rb1o1w10s0_r300.npz
+[  2646s]     300 Hz  exact  r/λ  0.26 | M5  -28.1  M10  -31.8  M20  -29.7  M40  -31.4  (8s)
+[  2652s]     300 Hz  noobj  r/λ  0.26 | M5  -10.0  M10  -10.3  M20  -12.5  M40  -14.7  (6s)
+[fem_cache] real_rect h=0.02 k=9.159+0.09159j: ndof=258292 solved in 16.8s -> real_rect_h0.02_k9.159162_0.091592_src1.1_1.4_rb1o1w10s0_r300.npz
+[  2682s]     500 Hz  exact  r/λ  0.44 | M5  -30.2  M10  -33.7  M20  -30.6  M40  -29.9  (11s)
+[  2691s]     500 Hz  noobj  r/λ  0.44 | M5   -7.4  M10   -7.8  M20   -9.2  M40  -10.9  (9s)
+[fem_cache] real_rect h=0.02 k=12.82+0.1282j: ndof=258292 solved in 18.3s -> real_rect_h0.02_k12.822827_0.128228_src1.1_1.4_rb1o1w10s0_r300.npz
+[  2731s]     700 Hz  exact  r/λ  0.61 | M5  -35.8  M10  -34.5  M20  -31.5  M40  -29.7  (17s)
+[  2745s]     700 Hz  noobj  r/λ  0.61 | M5   -8.1  M10   -8.6  M20   -9.9  M40  -10.7  (14s)
+[fem_cache] real_rect h=0.02 k=18.32+0.1832j: ndof=258292 solved in 19.5s -> real_rect_h0.02_k18.318325_0.183183_src1.1_1.4_rb1o1w10s0_r300.npz
+[  2808s]    1000 Hz  exact  r/λ  0.87 | M5  -37.0  M10  -35.8  M20  -35.1  M40  -30.4  (38s)
+[  2834s]    1000 Hz  noobj  r/λ  0.87 | M5  -10.3  M10  -12.3  M20  -12.2  M40  -13.0  (27s)
+[fem_cache] real_rect h=0.02 k=22.9+0.229j: ndof=258292 solved in 18.4s -> real_rect_h0.02_k22.897906_0.228979_src1.1_1.4_rb1o1w10s0_r300.npz
+[  2919s]    1250 Hz  exact  r/λ  1.09 | M5  -35.9  M10  -37.6  M20  -35.1  M40  -30.2  (62s)
+[  2976s]    1250 Hz  noobj  r/λ  1.09 | M5  -16.5  M10  -16.4  M20  -16.4  M40  -16.4  (57s)
+[fem_cache] real_rect h=0.02 k=27.48+0.2748j: ndof=258292 solved in 20.5s -> real_rect_h0.02_k27.477487_0.274775_src1.1_1.4_rb1o1w10s0_r300.npz
+[  3102s]    1500 Hz  exact  r/λ  1.31 | M5  -37.4  M10  -37.1  M20  -36.2  M40  -32.0  (99s)
+[  3171s]    1500 Hz  noobj  r/λ  1.31 | M5  -15.2  M10  -15.6  M20  -15.2  M40  -15.5  (70s)
+[  3171s] ==== r500
+[fem_cache] real_rect h=0.02 k=1.832+0.01832j: ndof=282016 solved in 17.0s -> real_rect_h0.02_k1.831832_0.018318_src1.1_1.4_rb1o1w10s0_r500.npz
+[  3205s]     100 Hz  exact  r/λ  0.15 | M5  -31.7  M10  -35.5  M20  -34.3  M40  -37.6  (12s)
+[  3212s]     100 Hz  noobj  r/λ  0.15 | M5  -18.5  M10  -18.8  M20  -19.1  M40  -20.5  (7s)
+[fem_cache] real_rect h=0.02 k=3.664+0.03664j: ndof=282016 solved in 17.6s -> real_rect_h0.02_k3.663665_0.036637_src1.1_1.4_rb1o1w10s0_r500.npz
+[  3241s]     200 Hz  exact  r/λ  0.29 | M5  -28.6  M10  -33.0  M20  -32.8  M40  -34.4  (7s)
+[  3247s]     200 Hz  noobj  r/λ  0.29 | M5   -9.2  M10   -8.6  M20  -11.1  M40  -11.9  (6s)
+[fem_cache] real_rect h=0.02 k=5.495+0.05495j: ndof=282016 solved in 18.9s -> real_rect_h0.02_k5.495497_0.054955_src1.1_1.4_rb1o1w10s0_r500.npz
+[  3275s]     300 Hz  exact  r/λ  0.44 | M5  -26.4  M10  -33.0  M20  -30.5  M40  -30.6  (7s)
+[  3280s]     300 Hz  noobj  r/λ  0.44 | M5   -4.5  M10   -6.3  M20   -7.8  M40   -9.3  (6s)
+[fem_cache] real_rect h=0.02 k=9.159+0.09159j: ndof=282016 solved in 17.6s -> real_rect_h0.02_k9.159162_0.091592_src1.1_1.4_rb1o1w10s0_r500.npz
+[  3310s]     500 Hz  exact  r/λ  0.73 | M5  -32.2  M10  -33.8  M20  -29.6  M40  -29.0  (9s)
+[  3318s]     500 Hz  noobj  r/λ  0.73 | M5   -4.3  M10   -5.8  M20   -6.8  M40   -7.9  (8s)
+[fem_cache] real_rect h=0.02 k=12.82+0.1282j: ndof=282016 solved in 17.6s -> real_rect_h0.02_k12.822827_0.128228_src1.1_1.4_rb1o1w10s0_r500.npz
+[  3350s]     700 Hz  exact  r/λ  1.02 | M5  -37.7  M10  -33.7  M20  -30.8  M40  -29.7  (12s)
+[  3359s]     700 Hz  noobj  r/λ  1.02 | M5   -6.9  M10   -7.3  M20   -8.1  M40   -9.1  (9s)
+[fem_cache] real_rect h=0.02 k=18.32+0.1832j: ndof=282016 solved in 13.0s -> real_rect_h0.02_k18.318325_0.183183_src1.1_1.4_rb1o1w10s0_r500.npz
+[  3406s]    1000 Hz  exact  r/λ  1.46 | M5  -36.3  M10  -36.0  M20  -34.6  M40  -30.6  (33s)
+[  3429s]    1000 Hz  noobj  r/λ  1.46 | M5  -10.6  M10  -11.0  M20  -11.3  M40  -11.9  (22s)
+[fem_cache] real_rect h=0.02 k=22.9+0.229j: ndof=282016 solved in 14.0s -> real_rect_h0.02_k22.897906_0.228979_src1.1_1.4_rb1o1w10s0_r500.npz
+[  3504s]    1250 Hz  exact  r/λ  1.82 | M5  -35.6  M10  -39.9  M20  -34.1  M40  -30.4  (59s)
+[  3544s]    1250 Hz  noobj  r/λ  1.82 | M5  -12.3  M10  -13.1  M20  -13.6  M40  -13.9  (40s)
+[fem_cache] real_rect h=0.02 k=27.48+0.2748j: ndof=282016 solved in 13.9s -> real_rect_h0.02_k27.477487_0.274775_src1.1_1.4_rb1o1w10s0_r500.npz
+[  3651s]    1500 Hz  exact  r/λ  2.19 | M5  -38.2  M10  -37.0  M20  -36.2  M40  -31.2  (89s)
+[  3707s]    1500 Hz  noobj  r/λ  2.19 | M5  -12.0  M10  -12.9  M20  -12.9  M40  -13.3  (56s)
+[  3707s] MISSED OBJECT DONE

@@ -1,0 +1,3 @@
+[code_default_es3_col4_fixedcorner] B=179 Nc=233 geom 0.16s | NMSE_total median -31.20 [-34.8,-28.3] | NMSE_refl median -29.63 [-32.4,-27.5] | beta_err median 0.0141 max 0.0347 | BC_res median 0.0199 | t_B median 20.7 ms
+[paper_default_es4_col5_autocorner] B=239 Nc=291 geom 0.21s | NMSE_total median -35.05 [-39.8,-29.2] | NMSE_refl median -32.83 [-38.2,-27.7] | beta_err median 0.0093 max 0.0313 | BC_res median 0.0068 | t_B median 33.4 ms
+EXIT=0

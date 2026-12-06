@@ -1,0 +1,22 @@
+shoebox BC-only floor: -39.70 dB
+  shell  bc=1 M= 2: median  -22.27  seeds  -23.2  -19.3   -8.9  -23.6  -22.3
+  shell  bc=1 M= 4: median  -22.36  seeds  -32.1  -21.6  -18.1  -27.8  -22.4
+  shell  bc=1 M= 8: median  -33.05  seeds  -33.4  -30.6  -33.0  -25.3  -34.1
+  shell  bc=1 M=16: median  -34.90  seeds  -33.2  -33.0  -34.9  -35.0  -36.0
+  shell  bc=1 M=32: median  -34.74  seeds  -34.7  -36.1  -34.7  -34.4  -37.0
+  shell  bc=0 M= 2: median   -0.03  seeds   -0.0    0.0   -0.0   -0.1   -0.0
+  shell  bc=0 M= 4: median   -0.04  seeds   -0.1   -0.0   -0.0   -0.1   -0.0
+  shell  bc=0 M= 8: median   -0.12  seeds   -0.1   -0.1   -0.1   -0.1   -0.1
+  shell  bc=0 M=16: median   -0.27  seeds   -0.3   -0.3   -0.3   -0.2   -0.3
+  shell  bc=0 M=32: median   -0.73  seeds   -0.7   -0.7   -0.7   -0.8   -0.6
+  random bc=1 M= 2: median  -24.13  seeds  -20.6  -28.5  -28.5  -24.1  -21.9
+  random bc=1 M= 4: median  -28.51  seeds  -27.7  -35.9  -34.1  -28.5  -27.3
+  random bc=1 M= 8: median  -35.09  seeds  -35.3  -32.3  -34.5  -35.1  -35.1
+  random bc=1 M=16: median  -33.04  seeds  -32.9  -33.4  -33.0  -32.1  -35.9
+  random bc=1 M=32: median  -31.89  seeds  -32.7  -31.8  -31.4  -31.9  -32.1
+  random bc=0 M= 2: median   -0.09  seeds   -0.1   -0.2   -0.1   -0.1   -0.0
+  random bc=0 M= 4: median   -0.20  seeds   -0.1   -0.4   -0.2   -0.2   -0.2
+  random bc=0 M= 8: median   -0.50  seeds   -0.3   -0.9   -0.5   -0.5   -0.5
+  random bc=0 M=16: median   -1.08  seeds   -1.0   -1.5   -1.1   -0.8   -1.1
+  random bc=0 M=32: median   -2.14  seeds   -2.7   -2.0   -2.1   -2.1   -2.2
+EXIT=0

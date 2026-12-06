@@ -1,0 +1,6 @@
+[starpillar_r0.45_a0.04_0.0] FEM ndof=313283; variants=['hybrid-band']
+[train] hybrid-band (gated residual, band 0.1 m, pe 5)
+  hybrid-band_rep01@1000 zero-set 27.772/373.06 mm  normal 8.20/137.4 deg  wedge=0 corners=[]  offset 16.20mm  BVP  -16.43 dB  est  -21.46 dB  [feature: 43.52/373.06mm  corner: 0.93/1.86mm  rest: 0.61/1.00mm]
+  hybrid-band_rep01@3000 zero-set 28.467/373.11 mm  normal 8.10/124.6 deg  wedge=0 corners=[]  offset 6.34mm  BVP  -15.49 dB  est  -20.84 dB  [feature: 64.52/373.11mm  corner: 0.38/0.78mm  rest: 0.48/0.99mm]
+  hybrid-band_rep01@8000 zero-set 0.043/0.29 mm  normal 0.19/1.4 deg  wedge=0 corners=[]  offset 12.22mm  BVP  -27.62 dB  est  -31.46 dB  [feature: 0.06/0.15mm  corner: 0.12/0.29mm  rest: 0.01/0.05mm]
+ALL DONE

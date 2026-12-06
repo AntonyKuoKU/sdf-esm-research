@@ -1,0 +1,104 @@
+{
+ "room": "starpillar_r0.35_a0.05_0.0",
+ "rows": {
+  "true": {
+   "tag": "true",
+   "B": 259,
+   "Nc": 323,
+   "n_wedge": 0,
+   "zero_rms_mm": 1.2965471652400114e-13,
+   "zero_max_mm": 1.3654588682610285e-12,
+   "offset_rms_mm": 4.888821048797812e-12,
+   "normal_rms_deg": 1.062249379681756e-07,
+   "normal_max_deg": 1.2074182697257333e-06,
+   "corners": [],
+   "zones": {
+    "feature": {
+     "n": 33,
+     "zero_rms_mm": 4.056317088968329e-13,
+     "zero_max_mm": 1.3654588682610285e-12,
+     "normal_rms_deg": 3.3233094107989976e-07
+    },
+    "corner": {
+     "n": 32,
+     "zero_rms_mm": 1.9918065754548608e-16,
+     "zero_max_mm": 4.3368086899420177e-16,
+     "normal_rms_deg": 0.0
+    },
+    "rest": {
+     "n": 258,
+     "zero_rms_mm": 2.535390305572456e-16,
+     "zero_max_mm": 8.673617694625162e-16,
+     "normal_rms_deg": 0.0
+    }
+   },
+   "bvp_refl_dB": -29.00198421475991,
+   "est_total_dB": [
+    -28.69189752563029,
+    -31.001031824953294,
+    -27.735063298167724,
+    -27.76332100602103,
+    -30.166047547011416
+   ],
+   "est_median_dB": -28.69189752563029,
+   "t_geo_s": 0.8404099941253662
+  },
+  "csg-only": {
+   "tag": "csg-only",
+   "B": 239,
+   "Nc": 290,
+   "n_wedge": 0,
+   "zero_rms_mm": 2.4812600956835886e-16,
+   "zero_max_mm": 8.673617379884035e-16,
+   "offset_rms_mm": 5.1102405461770165e-12,
+   "normal_rms_deg": 0.0,
+   "normal_max_deg": 0.0,
+   "corners": [],
+   "zones": {
+    "feature": {
+     "n": 0,
+     "zero_rms_mm": null,
+     "zero_max_mm": null,
+     "normal_rms_deg": null
+    },
+    "corner": {
+     "n": 32,
+     "zero_rms_mm": 1.9918065754548608e-16,
+     "zero_max_mm": 4.3368086899420177e-16,
+     "normal_rms_deg": 0.0
+    },
+    "rest": {
+     "n": 258,
+     "zero_rms_mm": 2.535389510475853e-16,
+     "zero_max_mm": 8.673617379884035e-16,
+     "normal_rms_deg": 0.0
+    }
+   },
+   "bvp_refl_dB": -7.604807392890606,
+   "est_total_dB": [
+    -10.554922930975227,
+    -10.668303306723663,
+    -10.02534586740208,
+    -10.40386683351688,
+    -10.6840914381623
+   ],
+   "est_median_dB": -10.554922930975227,
+   "t_geo_s": 0.05666995048522949
+  }
+ },
+ "args": {
+  "room": "starpillar_soft",
+  "width": 128,
+  "iters": 8000,
+  "seeds": 5,
+  "r0": 0.15,
+  "band": 0.1,
+  "pe": 5,
+  "tag": "",
+  "variants": [
+   "true",
+   "csg-only"
+  ],
+  "fem_only": false
+ }
+}

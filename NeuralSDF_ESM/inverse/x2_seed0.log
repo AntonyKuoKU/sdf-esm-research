@@ -1,0 +1,28 @@
+[X2 seed 0] M=10, width 64, pe 4, r0 0.15, lr 0.001, steps [150, 150, 200]
+  [init] J [-24.9 -26.2 -25.8] dB  completion -7.1/-10.0/-7.8 (mean -8.3)  wall rms 16.63 mm  profile rms/max 35.8/86.8 mm  wedge 2
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:821.)
+  hist.append(dict(step=step, J=J, J_dB=10*np.log10(J/len(ph)), eik=float(l_eik), res=float(l_res)))
+  step   25 (freqs [500]): J  -34.7 dB  eik 2.749e-03  res 15.1 mm  [12s]
+  step   50 (freqs [500]): J  -43.0 dB  eik 9.530e-04  res 8.1 mm  [23s]
+  step   75 (freqs [500]): J  -45.9 dB  eik 5.738e-04  res 6.2 mm  [35s]
+  step  100 (freqs [500]): J  -46.9 dB  eik 4.509e-04  res 5.5 mm  [46s]
+  step  125 (freqs [500]): J  -47.5 dB  eik 4.057e-04  res 5.0 mm  [58s]
+  step  150 (freqs [500]): J  -47.8 dB  eik 3.193e-04  res 4.1 mm  [70s]
+  [after phase 1f] J [-47.8 -30.2 -34.1] dB  completion -14.1/-14.0/-12.5 (mean -13.5)  wall rms 9.85 mm  profile rms/max 23.3/55.8 mm  wedge 2
+  step  175 (freqs [500, 700]): J  -44.5 dB  eik 3.572e-04  res 4.3 mm  [97s]
+  step  200 (freqs [500, 700]): J  -47.8 dB  eik 2.707e-04  res 4.0 mm  [123s]
+  step  225 (freqs [500, 700]): J  -48.5 dB  eik 2.152e-04  res 3.6 mm  [151s]
+  step  250 (freqs [500, 700]): J  -48.9 dB  eik 1.784e-04  res 3.4 mm  [182s]
+  step  275 (freqs [500, 700]): J  -49.0 dB  eik 1.502e-04  res 2.8 mm  [211s]
+  step  300 (freqs [500, 700]): J  -49.2 dB  eik 1.224e-04  res 3.0 mm  [239s]
+  [after phase 2f] J [-49.1 -49.3 -38.9] dB  completion -19.0/-21.7/-19.4 (mean -20.0)  wall rms 3.95 mm  profile rms/max 9.9/23.8 mm  wedge 2
+  step  325 (freqs [500, 700, 1000]): J  -43.6 dB  eik 1.387e-04  res 3.2 mm  [287s]
+  step  350 (freqs [500, 700, 1000]): J  -48.1 dB  eik 9.074e-05  res 2.4 mm  [330s]
+  step  375 (freqs [500, 700, 1000]): J  -48.5 dB  eik 9.915e-05  res 2.2 mm  [372s]
+  step  400 (freqs [500, 700, 1000]): J  -47.0 dB  eik 1.143e-04  res 2.7 mm  [416s]
+  step  425 (freqs [500, 700, 1000]): J  -48.6 dB  eik 1.047e-04  res 2.5 mm  [458s]
+  step  450 (freqs [500, 700, 1000]): J  -49.0 dB  eik 9.721e-05  res 2.5 mm  [505s]
+  step  475 (freqs [500, 700, 1000]): J  -48.9 dB  eik 7.365e-05  res 2.6 mm  [552s]
+  step  500 (freqs [500, 700, 1000]): J  -48.8 dB  eik 8.748e-05  res 2.4 mm  [597s]
+  [after phase 3f] J [-49.5 -48.6 -48. ] dB  completion -21.1/-24.1/-23.0 (mean -22.7)  wall rms 2.86 mm  profile rms/max 7.7/18.3 mm  wedge 2
+ALL DONE

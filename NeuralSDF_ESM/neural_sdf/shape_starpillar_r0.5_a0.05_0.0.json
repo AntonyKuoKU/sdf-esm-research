@@ -1,0 +1,59 @@
+{
+ "room": "starpillar_r0.5_a0.05_0.0",
+ "rows": {
+  "true": {
+   "tag": "true",
+   "B": 270,
+   "Nc": 336,
+   "n_wedge": 0,
+   "zero_rms_mm": 1.18311961935262e-13,
+   "zero_max_mm": 1.4800102294425064e-12,
+   "offset_rms_mm": 4.335191796803643e-08,
+   "normal_rms_deg": 1.1409030250464994e-07,
+   "normal_max_deg": 1.2074182697257333e-06,
+   "corners": [],
+   "zones": {
+    "feature": {
+     "n": 46,
+     "zero_rms_mm": 3.197558912304277e-13,
+     "zero_max_mm": 1.4800102294425064e-12,
+     "normal_rms_deg": 3.083468062384376e-07
+    },
+    "corner": {
+     "n": 32,
+     "zero_rms_mm": 1.9918065754548608e-16,
+     "zero_max_mm": 4.3368086899420177e-16,
+     "normal_rms_deg": 0.0
+    },
+    "rest": {
+     "n": 258,
+     "zero_rms_mm": 2.535390305572456e-16,
+     "zero_max_mm": 8.673617694625162e-16,
+     "normal_rms_deg": 0.0
+    }
+   },
+   "bvp_refl_dB": -36.180542191504756,
+   "est_total_dB": [
+    -31.294575570922895,
+    -35.15531246302865,
+    -33.32362936949385
+   ],
+   "est_median_dB": -33.32362936949385,
+   "t_geo_s": 1.8422670364379883
+  }
+ },
+ "args": {
+  "room": "starpillar_big2",
+  "width": 128,
+  "iters": 8000,
+  "seeds": 3,
+  "r0": 0.15,
+  "band": 0.1,
+  "pe": 5,
+  "tag": "",
+  "variants": [
+   "true"
+  ],
+  "fem_only": false
+ }
+}

@@ -1,0 +1,48 @@
+=== autodelta True, M 10, freqs [200.0, 300.0], start walls +-5 cm, objects 7-10 cm off
+(1) 200 Hz: B 348 Nc 570 counts equal True; max |Z_t - Z| 1.06e-10  |col_t - col| 1.07e-14  |n_t - n| 3.95e-14 m; geometry_t 0.31 s
+(1) 300 Hz: B 348 Nc 570 counts equal True; max |Z_t - Z| 1.06e-10  |col_t - col| 1.07e-14  |n_t - n| 3.95e-14 m; geometry_t 0.18 s
+(2) LS J -17.294 dB (torch path -17.294); time fd 2.39 s, torch 1.66 s
+    param        torch        fd-samples   central-FD   torch/FD
+    walls[0]   -1.5582e-01  -1.5582e-01  -1.5582e-01   1.0000
+    walls[1]   +1.0942e-01  +1.0942e-01  +1.0942e-01   1.0000
+    walls[2]   +1.2318e-01  +1.2406e-01  +1.2322e-01   0.9997
+    walls[3]   -1.8590e-02  -1.8590e-02  -1.8590e-02   1.0000
+    beta[0]   +1.5180e-02  +1.5180e-02  +1.5180e-02   1.0000
+    beta[1]   +2.2196e-02  +2.2196e-02  +2.2196e-02   1.0000
+    beta[4]   -2.6961e-02  -2.6961e-02  -2.6961e-02   1.0000
+    disc[0]   +2.9408e-02  +2.9408e-02  +2.9408e-02   1.0000
+    disc[1]   -2.8277e-02  -2.8277e-02  -2.8276e-02   1.0000
+    disc[2]   -4.7930e-03  -4.7930e-03  -4.7944e-03   0.9997
+    rbox[0]   -2.3721e-02  -2.3553e-02  -2.3741e-02   0.9991
+    rbox[1]   +2.8013e-02  +2.8013e-02  +2.8023e-02   0.9996
+    rbox[2]   -2.3260e-02  -2.2573e-02  -2.3208e-02   1.0022
+    rbox[3]   +9.7990e-03  +9.7984e-03  +9.8194e-03   0.9979
+    worst |torch/FD - 1| = 0.0022
+(3) LIK value 1.68683 (torch path 1.68683); time fd 2.37 s, torch 0.80 s
+    walls[0]   -1.8845e+02  -1.8845e+02  -1.8845e+02   1.0000
+    walls[2]   +1.4148e+02  +1.4084e+02  +1.4145e+02   1.0002
+    beta[0]   -1.6156e+00  -1.6156e+00  -1.6156e+00   1.0000
+    beta[4]   -5.9166e+01  -5.9166e+01  -5.9166e+01   1.0000
+    disc[0]   +3.7722e+01  +3.7722e+01  +3.7722e+01   1.0000
+    disc[2]   -5.9422e+00  -5.9422e+00  -5.9439e+00   0.9997
+    rbox[1]   +2.7092e+01  +2.7112e+01  +2.6913e+01   1.0067
+    rbox[3]   +5.4887e+01  +5.4899e+01  +5.4196e+01   1.0127
+    worst |torch/FD - 1| = 0.0127
+(5) rectangle + Gaussian wall bump psi = a exp(-|x - xc|^2 / 2 w^2), params (a, xc_x, xc_y, w); LS J gradient torch vs FD
+    bump geometry: B 233 Nc 360; min y of col near the bump 0.0849 (wall y0 0.0400)
+    J -14.062 dB
+    walls[1]   +1.7725e-01  +1.7726e-01  +1.7726e-01   1.0000
+    walls[2]   -2.7571e-02  -2.4291e-02  -2.7428e-02   1.0052
+    bump[0]   +3.0414e-02  +3.0414e-02  +3.0414e-02   1.0000
+    bump[1]   -1.2119e-03  -1.2120e-03  -1.2119e-03   1.0000
+    bump[2]   +4.2298e-04  +4.2293e-04  +4.2298e-04   1.0000
+    bump[3]   +2.7879e-03  +2.7879e-03  +2.7879e-03   1.0000
+    worst |torch/FD - 1| = 0.0052
+(6) K = 40 residual coefficients (+4 walls, corner gate r0 0.3 m): J -13.467 dB; time torch 0.64 s vs fd-samples 6.4 s; grad w: max |torch - fd| / max |fd| = 9.34e-05, corr 1.000000
+    w[0]   torch -1.2790e-03  fd-samples -1.2755e-03  central-FD -1.2770e-03   torch/FD 1.0016
+    w[2]   torch -1.4952e-02  fd-samples -1.4952e-02  central-FD -1.4952e-02   torch/FD 1.0000
+    w[13]   torch -2.9551e-03  fd-samples -2.9554e-03  central-FD -2.9550e-03   torch/FD 1.0000
+    w[27]   torch +5.9982e-03  fd-samples +5.9979e-03  central-FD +5.9982e-03   torch/FD 1.0000
+    w[37]   torch -1.5765e-03  fd-samples -1.5771e-03  central-FD -1.5765e-03   torch/FD 1.0000
+    w[39]   torch -2.2737e-02  fd-samples -2.2737e-02  central-FD -2.2736e-02   torch/FD 1.0000
+GRADCHECK TSAMPLER DONE

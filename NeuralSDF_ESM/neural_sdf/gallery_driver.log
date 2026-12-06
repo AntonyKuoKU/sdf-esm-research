@@ -1,0 +1,7 @@
+[fem_cache] curved_bow-0.15_amp0.08 h=0.02 k=18.32+0.1832j: ndof=415369 solved in 24.2s -> curved_bow-0.15_amp0.08_h0.02_k18.318325_0.183183_src1.3_2.1.npz
+[curved_bow-0.15_amp0.08] FEM cached, ndof=415369
+[fem_cache] starpillar_r0.35_a0.08_0.05 h=0.02 k=18.32+0.1832j: ndof=323742 solved in 15.1s -> starpillar_r0.35_a0.08_0.05_h0.02_k18.318325_0.183183_src1.3_2.1.npz
+[starpillar_r0.35_a0.08_0.05] FEM cached, ndof=323742
+[fem_cache] lroom_skel1.1 h=0.02 k=18.32+0.1832j: ndof=210001 solved in 6.7s -> lroom_skel1.1_h0.02_k18.318325_0.183183_src1.3_2.1.npz
+[lroom_skel1.1] FEM cached, ndof=210001
+GALLERY DONE

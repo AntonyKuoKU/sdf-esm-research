@@ -1,0 +1,4 @@
+lroom   lambda/3, no wedge  : NMSE_refl= -21.50 dB  NMSE_total= -24.65  B=179 Nc=233 wedge_fns=0  BCres=0.032  [21s]
+lroom   lambda/3            : NMSE_refl= -35.29 dB  NMSE_total= -38.41  B=179 Nc=233 wedge_fns=2  BCres=0.0217  [15s]
+lroom   lambda/4            : NMSE_refl= -47.54 dB  NMSE_total= -50.67  B=239 Nc=291 wedge_fns=2  BCres=0.00603  [15s]
+lroom   lambda/5            : NMSE_refl= -52.09 dB  NMSE_total= -55.21  B=298 Nc=349 wedge_fns=2  BCres=0.00336  [16s]

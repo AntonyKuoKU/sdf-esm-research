@@ -1,0 +1,18 @@
+Installed 23 packages in 380ms
+FEM GT with impedance walls: beta_imp=0.1, ndof=241001
+lambda = 0.343 m,  k0 = 18.32 rad/m
+--- Method A PINN  (f=1000 Hz, M=10, obs=False, known_beta=True, lam_pde=100.0, lam_bc=10.0, iters=10000+500 lbfgs, 3x128, disp_frac=0.0, wall_frac=0.3) ---
+  out_scale = 0.0274
+  it      1  L_obs=0.000e+00  L_pde=3.490e-03  L_bc=1.193e-03  beta=(+1.000,+0.000)
+  it   1000  L_obs=0.000e+00  L_pde=5.550e-06  L_bc=1.393e-05  beta=(+1.000,+0.000)
+  it   2000  L_obs=0.000e+00  L_pde=2.555e-06  L_bc=2.815e-06  beta=(+1.000,+0.000)
+  it   3000  L_obs=0.000e+00  L_pde=2.165e-06  L_bc=1.393e-06  beta=(+1.000,+0.000)
+  it   4000  L_obs=0.000e+00  L_pde=1.652e-06  L_bc=9.643e-07  beta=(+1.000,+0.000)
+  it   5000  L_obs=0.000e+00  L_pde=1.376e-06  L_bc=7.415e-07  beta=(+1.000,+0.000)
+  it   6000  L_obs=0.000e+00  L_pde=1.346e-06  L_bc=5.116e-07  beta=(+1.000,+0.000)
+  it   7000  L_obs=0.000e+00  L_pde=7.696e-07  L_bc=3.064e-07  beta=(+1.000,+0.000)
+  it   8000  L_obs=0.000e+00  L_pde=5.739e-07  L_bc=2.261e-07  beta=(+1.000,+0.000)
+  it   9000  L_obs=0.000e+00  L_pde=4.375e-07  L_bc=1.499e-07  beta=(+1.000,+0.000)
+  it  10000  L_obs=0.000e+00  L_pde=4.178e-07  L_bc=1.337e-07  beta=(+1.000,+0.000)
+  lbfgs eval   200  L_obs=0.000e+00  L_pde=1.788e-09  L_bc=4.778e-09  beta=(+1.000,+0.000)
+  lbfgs eval   400  L_obs=0.000e+00  L_pde=4.158e-10  L_bc=1.792e-09  beta=(+1.000,+0.000)

@@ -1,0 +1,13 @@
+== Table 2, pillar row (FEM h=0.02) ==
+pillar lambda/3, no wedge  : NMSE_refl= -22.16 NMSE_total= -25.59 B=196 Nc=262 wedge=0 BCres=0.0374 fem_ndof=273798 t_B=21ms [22s]
+pillar lambda/3            : NMSE_refl= -22.16 NMSE_total= -25.59 B=196 Nc=262 wedge=0 BCres=0.0374 fem_ndof=273798 t_B=21ms [19s]
+pillar lambda/4            : NMSE_refl= -44.43 NMSE_total= -47.85 B=262 Nc=327 wedge=0 BCres=0.00844 fem_ndof=273798 t_B=35ms [20s]
+pillar lambda/5            : NMSE_refl= -53.52 NMSE_total= -56.93 B=327 Nc=392 wedge=0 BCres=0.00248 fem_ndof=273798 t_B=52ms [20s]
+pillar estimation M=10 seed0 (es l/4, col l/5): NMSE_total=-33.67 NMSE_refl=-30.96 beta_err=0.011 t_B=34ms
+pillar estimation M=10 seed0 no-BC: NMSE_total=-0.65 beta_err=0.870
+== pillar FEM convergence (reflected field, interior points >=3 cm from walls) ==
+  h=0.04: ndof=69001  mesh 0s, solve 5s
+  h=0.02: ndof=273798  mesh 1s, solve 18s
+  h=0.01: ndof=1091004  mesh 8s, solve 99s
+  pillar: NMSE(h=0.04 vs 0.02) = -44.05 dB;  NMSE(h=0.02 vs 0.01) = -63.00 dB;  observed order p ~ 3.15;  est. error of h=0.02 ~ -62.0 dB
+EXIT=0

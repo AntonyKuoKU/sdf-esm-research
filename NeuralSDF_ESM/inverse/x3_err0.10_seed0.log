@@ -1,0 +1,8 @@
+[fem_cache] lroom h=0.02 k=9.159+0.09159j: ndof=181001 solved in 5.0s -> lroom_h0.02_k9.159162_0.091592_src1.3_2.1.npz
+[fem_cache] lroom h=0.02 k=12.82+0.1282j: ndof=181001 solved in 5.0s -> lroom_h0.02_k12.822827_0.128228_src1.3_2.1.npz
+[X3 seed 0] err 0.1, M 10, psi on
+  [init] theta [4.4, 6.6, 2.2, 3.3] (err mm [400.0, 600.0, 200.0, 300.0])  J [-19.3 -20.3 -19.8]  completion mean -1.4  wall rms 282.8 mm
+  line-search sweep 0: theta [4.3, 6.45, 2.2, 3.6] [40s]
+  line-search sweep 1: theta [4.3, 6.45, 2.15, 3.6] [80s]
+  [after line search] theta [4.3, 6.45, 2.15, 3.6] (err mm [300.0, 450.0, 150.0, 600.0])  J [-24.2 -18.9 -21.1]  completion mean -1.4  wall rms 270.3 mm
+  step   40 theta-only [500]: J  -26.1 dB  theta [4.336, 6.428, 2.059, 3.64] [113s]

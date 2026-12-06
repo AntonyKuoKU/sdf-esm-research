@@ -1,0 +1,27 @@
+[X3 seed 0] err 0.1, M 10, psi on
+  [init] theta [4.4, 6.6, 2.2, 3.3] (err mm [400.0, 600.0, 200.0, 300.0])  J [-16.6 -12.  -13.5 -15.3 -19.3 -20.  -21.8]  completion mean -2.1  wall rms 289.6 mm
+  grid4: 1296 points in 63s; best@500Hz [4.048, 5.808, 2.2, 2.772] J -32.7 dB; true J -32.7 dB
+  re-ranked by the 3 lowest freqs: best [4.048, 6.072, 2.024, 2.904] J -27.4 dB (true -33.2 dB) [67s]
+    candidate [4.048, 6.072, 2.024, 2.904] -> [4.005, 6.001, 2.004, 2.99]  J3f -33.4 dB [74s]
+    candidate [4.048, 5.808, 2.024, 3.036] -> [4.004, 6.004, 1.995, 2.99]  J3f -33.4 dB [80s]
+    candidate [4.048, 6.072, 2.112, 2.904] -> [4.004, 6.009, 1.985, 2.998]  J3f -33.2 dB [86s]
+  [after global init] theta [4.005, 6.001, 2.004, 2.99] (err mm [5.0, 1.0, 4.0, -10.0])  J [-32.5 -33.  -35.  -37.5 -37.4 -38.  -40.3]  completion mean -23.1  wall rms 4.2 mm
+  step   30 theta-only [300]: J  -39.1 dB  theta [4.002, 6.0, 2.01, 3.0] [90s]
+  step   60 theta-only [300]: J  -38.9 dB  theta [4.002, 5.999, 2.01, 3.001] [92s]
+  step   90 theta-only [500]: J  -43.4 dB  theta [3.999, 5.999, 1.998, 3.003] [94s]
+  step  120 theta-only [500]: J  -44.0 dB  theta [4.0, 5.999, 2.001, 3.003] [96s]
+  step  150 theta-only [700]: J  -46.2 dB  theta [4.001, 5.999, 2.002, 3.0] [99s]
+  step  180 theta-only [700]: J  -46.2 dB  theta [4.001, 5.999, 2.002, 3.0] [101s]
+  step  210 theta-only [1000]: J  -45.7 dB  theta [3.999, 6.001, 2.0, 3.0] [105s]
+  step  240 theta-only [1000]: J  -46.1 dB  theta [3.999, 6.001, 2.0, 3.0] [108s]
+  [after theta-only] theta [3.999, 6.001, 2.0, 3.0] (err mm [-1.0, 1.0, 0.0, -0.0])  J [-32.8 -32.8 -35.5 -37.9 -43.6 -44.9 -46.1]  completion mean -31.6  wall rms 0.4 mm
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:821.)
+  log["hist"].append(dict(step=step, J_dB=10*np.log10(J/3), theta=theta.detach().numpy().tolist(), res_mm=float(l_res)*1e3))
+  step  250 joint: J  -34.2 dB  theta [3.999, 6.0, 2.001, 3.002]  res 3.5 mm [127s]
+  step  275 joint: J  -44.6 dB  theta [3.999, 6.001, 2.002, 3.002]  res 2.2 mm [177s]
+  step  300 joint: J  -46.1 dB  theta [3.999, 6.0, 2.002, 3.001]  res 1.2 mm [230s]
+  step  325 joint: J  -47.3 dB  theta [3.999, 5.999, 2.002, 3.001]  res 1.1 mm [284s]
+  step  350 joint: J  -47.3 dB  theta [3.999, 5.999, 2.002, 3.001]  res 0.9 mm [336s]
+  step  375 joint: J  -47.4 dB  theta [3.999, 5.999, 2.002, 3.001]  res 0.9 mm [389s]
+  [after joint] theta [3.999, 5.999, 2.002, 3.001] (err mm [-1.0, -1.0, 2.0, 1.0])  J [-32.7 -32.7 -35.4 -37.7 -46.7 -48.  -47.8]  completion mean -28.9  wall rms 1.1 mm
+ALL DONE

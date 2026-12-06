@@ -1,0 +1,12 @@
+[lroom_skel1.1] FEM ndof=210001; variants=['true', 'csg-only', 'pure-igr', 'hybrid-band']
+  true               zero-set 0.000/0.00 mm  normal 0.00/0.0 deg  wedge=2 corners=[(2.0, 3.0, 270.0)]  offset 0.00mm  BVP  -48.20 dB  est  -32.99 dB  [feature: 0.00/0.00mm  corner: 0.00/0.00mm  rest: 0.00/0.00mm]
+  csg-only           zero-set 289.586/622.44 mm  normal 22.64/90.0 deg  wedge=2 corners=[(2.2, 3.3, 270.0)]  offset 292.60mm  BVP   -0.90 dB  est   -4.13 dB  [corner: 400.23/622.44mm  rest: 265.31/600.00mm]
+[train] pure-igr (width 128, no PE)
+  pure-igr@1000      zero-set 20.437/40.33 mm  normal 4.27/32.9 deg  wedge=0 corners=[]  offset 21.49mm  BVP   -1.77 dB  est   -5.04 dB  [feature: 20.73/40.33mm  corner: 20.12/30.99mm  rest: 0.71/0.86mm]
+  pure-igr@3000      zero-set 20.134/58.51 mm  normal 1.76/12.7 deg  wedge=2 corners=[(2.027, 3.026, 220.7)]  offset 21.08mm  BVP   -2.94 dB  est   -6.81 dB  [feature: 20.31/58.51mm  corner: 8.01/16.04mm  rest: 0.61/0.82mm]
+  pure-igr@8000      zero-set 0.152/0.69 mm  normal 0.56/5.4 deg  wedge=2 corners=[(2.019, 3.018, 236.7)]  offset 1.87mm  BVP  -34.25 dB  est  -32.01 dB  [feature: 0.19/0.57mm  corner: 0.29/0.69mm  rest: 0.05/0.28mm]
+[train] hybrid-band (gated residual, band 0.1 m, pe 5)
+  hybrid-band@1000   zero-set 140.162/613.39 mm  normal 38.14/178.4 deg  wedge=2 corners=[(2.008, 3.016, 257.5)]  offset 155.44mm  BVP  -22.96 dB  est  -24.77 dB  [feature: 167.25/613.39mm  corner: 330.91/613.39mm  rest: 0.51/1.00mm]
+  hybrid-band@3000   zero-set 148.880/631.64 mm  normal 40.61/178.4 deg  wedge=2 corners=[(2.009, 3.006, 262.6)]  offset 159.04mm  BVP  -17.36 dB  est  -21.55 dB  [feature: 165.56/597.73mm  corner: 350.47/631.64mm  rest: 0.75/0.99mm]
+  hybrid-band@8000   zero-set 150.840/629.88 mm  normal 41.27/175.3 deg  wedge=2 corners=[(2.004, 3.002, 264.9)]  offset 159.62mm  BVP  -32.11 dB  est  -31.08 dB  [feature: 193.91/597.85mm  corner: 356.35/629.88mm  rest: 0.01/0.02mm]
+ALL DONE

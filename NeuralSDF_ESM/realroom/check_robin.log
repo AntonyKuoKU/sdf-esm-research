@@ -1,0 +1,21 @@
+[fem_cache] real_rect h=0.02 k=5.495+0.05495j: ndof=232261 solved in 9.9s -> real_rect_h0.02_k5.495497_0.054955_src1.1_1.4_ub05.npz
+(1) plain rect, uniform beta 0.05                         300 Hz  FEM ndof 232261 (10s)  loops 1  B 232  BVP  -83.1 dB
+[fem_cache] real_rect h=0.02 k=5.495+0.05495j: ndof=232261 solved in 9.2s -> real_rect_h0.02_k5.495497_0.054955_src1.1_1.4_rb1o0w0s0.npz
+(2) plain rect, per-wall beta                             300 Hz  FEM ndof 232261 (9s)  loops 1  B 232  BVP  -58.3 dB
+[fem_cache] real_rect h=0.02 k=5.495+0.05495j: ndof=267115 solved in 11.4s -> real_rect_h0.02_k5.495497_0.054955_src1.1_1.4_rb0o1w0s0.npz
+(3a) rect + 2 objects, rigid                              300 Hz  FEM ndof 267115 (12s)  loops 3  B 348  BVP  -45.8 dB
+[fem_cache] real_rect h=0.02 k=5.495+0.05495j: ndof=232677 solved in 10.4s -> real_rect_h0.02_k5.495497_0.054955_src1.1_1.4_rb0o0w10s0.npz
+(3b) rect + wobble, rigid                                 300 Hz  FEM ndof 232677 (11s)  loops 1  B 232  BVP  -65.7 dB
+[fem_cache] real_rect h=0.02 k=5.495+0.05495j: ndof=267531 solved in 11.7s -> real_rect_h0.02_k5.495497_0.054955_src1.1_1.4_rb1o1w10s0.npz
+(3c) realistic rect: wobble + objects + per-wall beta     300 Hz  FEM ndof 267531 (12s)  loops 3  B 347  BVP  -53.8 dB
+[fem_cache] real_rect h=0.02 k=9.159+0.09159j: ndof=232261 solved in 9.9s -> real_rect_h0.02_k9.159162_0.091592_src1.1_1.4_ub05.npz
+(1) plain rect, uniform beta 0.05                         500 Hz  FEM ndof 232261 (10s)  loops 1  B 336  BVP  -84.5 dB
+[fem_cache] real_rect h=0.02 k=9.159+0.09159j: ndof=232261 solved in 9.1s -> real_rect_h0.02_k9.159162_0.091592_src1.1_1.4_rb1o0w0s0.npz
+(2) plain rect, per-wall beta                             500 Hz  FEM ndof 232261 (9s)  loops 1  B 336  BVP  -54.5 dB
+[fem_cache] real_rect h=0.02 k=9.159+0.09159j: ndof=267115 solved in 11.4s -> real_rect_h0.02_k9.159162_0.091592_src1.1_1.4_rb0o1w0s0.npz
+(3a) rect + 2 objects, rigid                              500 Hz  FEM ndof 267115 (12s)  loops 3  B 456  BVP  -61.6 dB
+[fem_cache] real_rect h=0.02 k=9.159+0.09159j: ndof=232677 solved in 11.0s -> real_rect_h0.02_k9.159162_0.091592_src1.1_1.4_rb0o0w10s0.npz
+(3b) rect + wobble, rigid                                 500 Hz  FEM ndof 232677 (11s)  loops 1  B 337  BVP  -68.7 dB
+[fem_cache] real_rect h=0.02 k=9.159+0.09159j: ndof=267531 solved in 14.7s -> real_rect_h0.02_k9.159162_0.091592_src1.1_1.4_rb1o1w10s0.npz
+(3c) realistic rect: wobble + objects + per-wall beta     500 Hz  FEM ndof 267531 (15s)  loops 3  B 456  BVP  -53.7 dB
+CHECK DONE

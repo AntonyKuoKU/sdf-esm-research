@@ -1,0 +1,49 @@
+[X2 seed 0] M=10, width 64, pe 4, r0 0.15, lr 0.001, steps [150, 150, 200]
+  [init] J [-24.2 -24.4 -25.1] dB  completion -5.5/-9.0/-7.2 (mean -7.3)  wall rms 17.94 mm  profile rms/max 35.8/85.4 mm  wedge 2
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:821.)
+  hist.append(dict(step=step, J=J, J_dB=10*np.log10(J/len(ph)), eik=float(l_eik), res=float(l_res)))
+  [step 25] J [-33.6 -23.  -20.1] dB  completion -4.6/-2.3/-2.6 (mean -3.1)  wall rms 40.30 mm  profile rms/max 38.6/88.6 mm  wedge 2
+  step   25 (freqs [500]): J  -31.5 dB  eik 5.780e-03  res 32.2 mm  [23s]
+  [step 50] J [-38.1 -24.8 -22.8] dB  completion -7.3/-5.2/-5.7 (mean -6.1)  wall rms 21.71 mm  profile rms/max 24.7/57.9 mm  wedge 2
+  step   50 (freqs [500]): J  -37.9 dB  eik 1.895e-03  res 18.8 mm  [45s]
+  [step 75] J [-45.4 -27.6 -26. ] dB  completion -9.2/-8.5/-8.1 (mean -8.6)  wall rms 17.17 mm  profile rms/max 22.5/54.3 mm  wedge 2
+  step   75 (freqs [500]): J  -45.2 dB  eik 9.158e-04  res 14.3 mm  [66s]
+  [step 100] J [-45.9 -28.7 -27.1] dB  completion -10.5/-9.8/-9.5 (mean -9.9)  wall rms 14.98 mm  profile rms/max 20.9/50.2 mm  wedge 2
+  step  100 (freqs [500]): J  -45.9 dB  eik 6.766e-04  res 12.2 mm  [85s]
+  [step 125] J [-47.5 -29.8 -28. ] dB  completion -11.4/-10.6/-10.2 (mean -10.8)  wall rms 13.47 mm  profile rms/max 20.1/48.7 mm  wedge 2
+  step  125 (freqs [500]): J  -47.5 dB  eik 5.701e-04  res 11.1 mm  [104s]
+  [step 150] J [-47.9 -30.5 -28.5] dB  completion -12.3/-11.0/-10.8 (mean -11.4)  wall rms 12.41 mm  profile rms/max 19.2/46.9 mm  wedge 2
+  step  150 (freqs [500]): J  -47.8 dB  eik 4.374e-04  res 10.0 mm  [123s]
+  [after phase 1f] J [-47.9 -30.5 -28.5] dB  completion -12.3/-11.0/-10.8 (mean -11.4)  wall rms 12.41 mm  profile rms/max 19.2/46.9 mm  wedge 2
+  [step 175] J [-42.4 -43.4 -36. ] dB  completion -18.4/-17.3/-17.0 (mean -17.6)  wall rms 5.95 mm  profile rms/max 12.3/27.5 mm  wedge 2
+  step  175 (freqs [500, 700]): J  -42.5 dB  eik 4.190e-04  res 6.5 mm  [171s]
+  [step 200] J [-44.1 -46.9 -37.2] dB  completion -19.1/-18.2/-18.0 (mean -18.5)  wall rms 5.17 mm  profile rms/max 10.6/23.4 mm  wedge 2
+  step  200 (freqs [500, 700]): J  -47.0 dB  eik 2.368e-04  res 5.6 mm  [211s]
+  [step 225] J [-46.4 -46.9 -36.8] dB  completion -19.7/-18.4/-18.6 (mean -18.9)  wall rms 4.95 mm  profile rms/max 9.5/21.2 mm  wedge 2
+  step  225 (freqs [500, 700]): J  -46.9 dB  eik 2.733e-04  res 6.0 mm  [253s]
+  [step 250] J [-48.1 -48.3 -37.1] dB  completion -19.5/-19.5/-19.4 (mean -19.5)  wall rms 4.52 mm  profile rms/max 8.8/19.7 mm  wedge 2
+  step  250 (freqs [500, 700]): J  -47.8 dB  eik 2.377e-04  res 5.1 mm  [299s]
+  [step 275] J [-49.2 -48.8 -36.8] dB  completion -19.4/-19.8/-19.7 (mean -19.6)  wall rms 4.32 mm  profile rms/max 8.3/18.5 mm  wedge 2
+  step  275 (freqs [500, 700]): J  -48.9 dB  eik 2.221e-04  res 5.0 mm  [336s]
+  [step 300] J [-49.6 -49.2 -37. ] dB  completion -19.8/-20.5/-20.3 (mean -20.2)  wall rms 3.98 mm  profile rms/max 7.6/18.5 mm  wedge 2
+  step  300 (freqs [500, 700]): J  -49.4 dB  eik 1.563e-04  res 5.0 mm  [371s]
+  [after phase 2f] J [-49.6 -49.2 -37. ] dB  completion -19.8/-20.5/-20.3 (mean -20.2)  wall rms 3.98 mm  profile rms/max 7.6/18.5 mm  wedge 2
+  [step 325] J [-39.2 -35.3 -38.1] dB  completion -20.9/-19.4/-18.9 (mean -19.7)  wall rms 3.66 mm  profile rms/max 5.7/15.1 mm  wedge 2
+  step  325 (freqs [500, 700, 1000]): J  -39.5 dB  eik 3.621e-04  res 5.5 mm  [425s]
+  [step 350] J [-42.7 -45.6 -44.9] dB  completion -20.8/-24.2/-22.4 (mean -22.4)  wall rms 2.90 mm  profile rms/max 7.7/23.2 mm  wedge 2
+  step  350 (freqs [500, 700, 1000]): J  -43.6 dB  eik 1.842e-04  res 4.4 mm  [473s]
+  [step 375] J [-45.3 -46.8 -46.7] dB  completion -21.3/-24.3/-22.6 (mean -22.7)  wall rms 2.69 mm  profile rms/max 7.0/18.9 mm  wedge 2
+  step  375 (freqs [500, 700, 1000]): J  -46.2 dB  eik 1.742e-04  res 4.0 mm  [527s]
+  [step 400] J [-46.5 -47.5 -47.4] dB  completion -21.4/-24.4/-22.7 (mean -22.8)  wall rms 2.63 mm  profile rms/max 6.7/17.6 mm  wedge 2
+  step  400 (freqs [500, 700, 1000]): J  -47.1 dB  eik 1.395e-04  res 4.2 mm  [587s]
+  [step 425] J [-47.3 -47.9 -47.8] dB  completion -21.2/-24.4/-22.7 (mean -22.8)  wall rms 2.63 mm  profile rms/max 6.6/17.4 mm  wedge 2
+  step  425 (freqs [500, 700, 1000]): J  -47.6 dB  eik 1.791e-04  res 4.6 mm  [644s]
+  [step 450] J [-47.9 -48.2 -47.8] dB  completion -21.2/-24.3/-22.6 (mean -22.7)  wall rms 2.64 mm  profile rms/max 6.5/17.1 mm  wedge 2
+  step  450 (freqs [500, 700, 1000]): J  -47.9 dB  eik 1.431e-04  res 4.3 mm  [702s]
+  [step 475] J [-48.2 -48.5 -48.1] dB  completion -21.2/-24.2/-22.6 (mean -22.7)  wall rms 2.65 mm  profile rms/max 6.4/16.8 mm  wedge 2
+  step  475 (freqs [500, 700, 1000]): J  -48.2 dB  eik 1.293e-04  res 4.3 mm  [760s]
+  [step 500] J [-48.6 -48.7 -48.2] dB  completion -21.2/-24.2/-22.7 (mean -22.7)  wall rms 2.63 mm  profile rms/max 6.3/16.6 mm  wedge 2
+  step  500 (freqs [500, 700, 1000]): J  -48.5 dB  eik 1.295e-04  res 4.5 mm  [816s]
+  [after phase 3f] J [-48.6 -48.7 -48.2] dB  completion -21.2/-24.2/-22.7 (mean -22.7)  wall rms 2.63 mm  profile rms/max 6.3/16.6 mm  wedge 2
+ALL DONE
+LOWPRIOR DONE

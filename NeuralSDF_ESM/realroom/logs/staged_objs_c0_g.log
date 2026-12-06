@@ -1,0 +1,71 @@
+[     6s] truth real_rect with objects, stages [[100.0, 200.0], [300.0, 500.0], [700.0, 1000.0]], obj_mode centres0, union freqs [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0], FEM ready
+[    10s] seed 0 st0 [100.0, 200.0] it   0 J  -13.74 dB rej   0 | walls mm [-45.8 -78.6 -45.9  74.1] | disc c   157 r  -50 | box c   208 hw [-50.  50.] (4s)
+[    34s] seed 0 st0 [100.0, 200.0] it  20 J  -18.81 dB rej  10 | walls mm [ -12.  -122.    10.    21.8] | disc c   130 r  -50 | box c   282 hw [-50.  50.] (28s)
+[    59s] seed 0 st0 [100.0, 200.0] it  40 J  -18.81 dB rej  22 | walls mm [ -12.  -122.    10.    21.8] | disc c   130 r  -50 | box c   282 hw [-50.  50.] (53s)
+[    84s] seed 0 st0 [100.0, 200.0] it  60 J  -18.81 dB rej  38 | walls mm [ -12.  -122.    10.    21.8] | disc c   130 r  -50 | box c   282 hw [-50.  50.] (78s)
+[   109s] seed 0 st0 [100.0, 200.0] it  80 J  -18.81 dB rej  47 | walls mm [ -12.  -122.    10.    21.8] | disc c   130 r  -50 | box c   282 hw [-50.  50.] (103s)
+[   132s] seed 0 st0 [100.0, 200.0] it  99 J  -18.81 dB rej  47 | walls mm [ -12.  -122.    10.    21.8] | disc c   130 r  -50 | box c   282 hw [-50.  50.] (126s)
+[   136s] seed 0 st0 END: wall rms 62.4 mm, disc c 130 mm r -50, box c 282 mm hw [-50.  50.], |beta err| [0.092 0.043 0.015 0.045], J(all) -10.5 dB
+[   139s] seed 0 st1 [100.0, 200.0, 300.0, 500.0] it   0 J  -12.18 dB rej   0 | walls mm [ -17.  -127.    15.    26.8] | disc c   123 r  -45 | box c   281 hw [-45.  45.] (133s)
+[   191s] seed 0 st1 [100.0, 200.0, 300.0, 500.0] it  20 J  -12.64 dB rej  14 | walls mm [ -22.  -128.3   19.6   30.8] | disc c   116 r  -40 | box c   280 hw [-40.  40.] (184s)
+[   243s] seed 0 st1 [100.0, 200.0, 300.0, 500.0] it  40 J  -12.64 dB rej  25 | walls mm [ -22.  -128.3   19.6   30.8] | disc c   116 r  -40 | box c   280 hw [-40.  40.] (237s)
+[   297s] seed 0 st1 [100.0, 200.0, 300.0, 500.0] it  60 J  -12.64 dB rej  38 | walls mm [ -22.  -128.3   19.6   30.8] | disc c   116 r  -40 | box c   280 hw [-40.  40.] (291s)
+[   351s] seed 0 st1 [100.0, 200.0, 300.0, 500.0] it  80 J  -12.64 dB rej  45 | walls mm [ -22.  -128.3   19.6   30.8] | disc c   116 r  -40 | box c   280 hw [-40.  40.] (345s)
+[   402s] seed 0 st1 [100.0, 200.0, 300.0, 500.0] it  99 J  -12.64 dB rej  45 | walls mm [ -22.  -128.3   19.6   30.8] | disc c   116 r  -40 | box c   280 hw [-40.  40.] (396s)
+[   407s] seed 0 st1 END: wall rms 67.6 mm, disc c 116 mm r -40, box c 280 mm hw [-40.  40.], |beta err| [0.093 0.047 0.022 0.039], J(all) -10.8 dB
+[   413s] seed 0 st2 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it   0 J  -10.82 dB rej   1 | walls mm [ -22.  -128.3   19.6   30.8] | disc c   116 r  -40 | box c   280 hw [-40.  40.] (407s)
+[   528s] seed 0 st2 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  20 J  -10.82 dB rej  21 | walls mm [ -22.  -128.3   19.6   30.8] | disc c   116 r  -40 | box c   280 hw [-40.  40.] (522s)
+[   642s] seed 0 st2 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  40 J  -10.82 dB rej  41 | walls mm [ -22.  -128.3   19.6   30.8] | disc c   116 r  -40 | box c   280 hw [-40.  40.] (636s)
+[   758s] seed 0 st2 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  60 J  -10.82 dB rej  46 | walls mm [ -22.  -128.3   19.6   30.8] | disc c   116 r  -40 | box c   280 hw [-40.  40.] (752s)
+[   878s] seed 0 st2 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  80 J  -10.82 dB rej  46 | walls mm [ -22.  -128.3   19.6   30.8] | disc c   116 r  -40 | box c   280 hw [-40.  40.] (872s)
+[   992s] seed 0 st2 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  99 J  -10.82 dB rej  46 | walls mm [ -22.  -128.3   19.6   30.8] | disc c   116 r  -40 | box c   280 hw [-40.  40.] (986s)
+[   996s] seed 0 st2 END: wall rms 67.6 mm, disc c 116 mm r -40, box c 280 mm hw [-40.  40.], |beta err| [0.093 0.047 0.022 0.039], J(all) -10.8 dB
+[  1291s] seed 0 DONE: wall err mm [ -22.  -128.3   19.6   30.8] (start [-56. -69. -56.  84.]) | disc c 116 mm (start 165) r -40 | box c 280 mm (start 194) hw [-40.  40.] | |beta err| [0.093 0.047 0.022 0.039]
+        recon dB: est [-22.3  -9.2  -4.   -1.9  -2.   -2.3] start [-17.9  -7.3  -2.3  -0.9  -0.   -0.1] flat+true objs [-31.7 -30.6 -29.  -25.9 -22.4 -20.2] tape [-15.4  -9.5  -6.7  -5.5  -5.9  -7.4] true [-36.  -34.8 -32.5 -44.5 -34.9 -33.2]
+[  1292s] seed 1 st0 [100.0, 200.0] it   0 J  -17.55 dB rej   0 | walls mm [68.1 68.7 76.4 66. ] | disc c   202 r  -50 | box c   193 hw [-50.  50.] (1s)
+[  1316s] seed 1 st0 [100.0, 200.0] it  20 J  -24.08 dB rej   9 | walls mm [14.8 11.7 17.3  3.2] | disc c   195 r  -50 | box c   208 hw [-50.  50.] (25s)
+[  1340s] seed 1 st0 [100.0, 200.0] it  40 J  -24.08 dB rej  19 | walls mm [14.8 11.7 17.3  3.2] | disc c   195 r  -50 | box c   208 hw [-50.  50.] (48s)
+[  1363s] seed 1 st0 [100.0, 200.0] it  60 J  -24.08 dB rej  34 | walls mm [14.8 11.7 17.3  3.2] | disc c   195 r  -50 | box c   208 hw [-50.  50.] (72s)
+[  1388s] seed 1 st0 [100.0, 200.0] it  80 J  -24.08 dB rej  43 | walls mm [14.8 11.7 17.3  3.2] | disc c   195 r  -50 | box c   208 hw [-50.  50.] (97s)
+[  1411s] seed 1 st0 [100.0, 200.0] it  99 J  -24.08 dB rej  43 | walls mm [14.8 11.7 17.3  3.2] | disc c   195 r  -50 | box c   208 hw [-50.  50.] (120s)
+[  1415s] seed 1 st0 END: wall rms 12.9 mm, disc c 195 mm r -50, box c 208 mm hw [-50.  50.], |beta err| [0.016 0.054 0.048 0.061], J(all) -15.7 dB
+[  1417s] seed 1 st1 [100.0, 200.0, 300.0, 500.0] it   0 J  -17.89 dB rej   1 | walls mm [14.8 11.7 17.3  3.2] | disc c   195 r  -50 | box c   208 hw [-50.  50.] (126s)
+[  1468s] seed 1 st1 [100.0, 200.0, 300.0, 500.0] it  20 J  -17.89 dB rej  21 | walls mm [14.8 11.7 17.3  3.2] | disc c   195 r  -50 | box c   208 hw [-50.  50.] (177s)
+[  1518s] seed 1 st1 [100.0, 200.0, 300.0, 500.0] it  40 J  -17.89 dB rej  41 | walls mm [14.8 11.7 17.3  3.2] | disc c   195 r  -50 | box c   208 hw [-50.  50.] (226s)
+[  1568s] seed 1 st1 [100.0, 200.0, 300.0, 500.0] it  60 J  -17.89 dB rej  46 | walls mm [14.8 11.7 17.3  3.2] | disc c   195 r  -50 | box c   208 hw [-50.  50.] (276s)
+[  1617s] seed 1 st1 [100.0, 200.0, 300.0, 500.0] it  80 J  -17.89 dB rej  46 | walls mm [14.8 11.7 17.3  3.2] | disc c   195 r  -50 | box c   208 hw [-50.  50.] (326s)
+[  1664s] seed 1 st1 [100.0, 200.0, 300.0, 500.0] it  99 J  -17.89 dB rej  46 | walls mm [14.8 11.7 17.3  3.2] | disc c   195 r  -50 | box c   208 hw [-50.  50.] (373s)
+[  1668s] seed 1 st1 END: wall rms 12.9 mm, disc c 195 mm r -50, box c 208 mm hw [-50.  50.], |beta err| [0.016 0.054 0.048 0.061], J(all) -15.7 dB
+[  1674s] seed 1 st2 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it   0 J  -15.65 dB rej   1 | walls mm [14.8 11.7 17.3  3.2] | disc c   195 r  -50 | box c   208 hw [-50.  50.] (383s)
+[  1794s] seed 1 st2 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  20 J  -15.65 dB rej  21 | walls mm [14.8 11.7 17.3  3.2] | disc c   195 r  -50 | box c   208 hw [-50.  50.] (503s)
+[  1916s] seed 1 st2 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  40 J  -15.65 dB rej  41 | walls mm [14.8 11.7 17.3  3.2] | disc c   195 r  -50 | box c   208 hw [-50.  50.] (625s)
+[  2037s] seed 1 st2 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  60 J  -15.65 dB rej  45 | walls mm [14.8 11.7 17.3  3.2] | disc c   195 r  -50 | box c   208 hw [-50.  50.] (746s)
+[  2161s] seed 1 st2 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  80 J  -15.65 dB rej  45 | walls mm [14.8 11.7 17.3  3.2] | disc c   195 r  -50 | box c   208 hw [-50.  50.] (870s)
+[  2254s] seed 1 st2 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  99 J  -15.65 dB rej  45 | walls mm [14.8 11.7 17.3  3.2] | disc c   195 r  -50 | box c   208 hw [-50.  50.] (963s)
+[  2257s] seed 1 st2 END: wall rms 12.9 mm, disc c 195 mm r -50, box c 208 mm hw [-50.  50.], |beta err| [0.016 0.054 0.048 0.061], J(all) -15.7 dB
+[  2489s] seed 1 DONE: wall err mm [14.8 11.7 17.3  3.2] (start [78. 79. 86. 76.]) | disc c 195 mm (start 190) r -50 | box c 208 mm (start 200) hw [-50.  50.] | |beta err| [0.016 0.054 0.048 0.061]
+        recon dB: est [-22.2 -13.1  -6.5  -2.9  -2.7  -4.6] start [-13.3  -8.7  -2.7  -1.8   0.   -0.3] flat+true objs [-36.  -28.5 -27.8 -25.2 -22.  -20.1] tape [-18.4  -7.9  -5.5  -5.1  -6.5  -8. ] true [-39.2 -35.3 -46.  -44.9 -56.1 -39.1]
+[  2490s] seed 2 st0 [100.0, 200.0] it   0 J  -18.61 dB rej   0 | walls mm [ 65.8 -74.8  51.6 -49.6] | disc c   152 r  -50 | box c   170 hw [-50.  50.] (1s)
+[  2509s] seed 2 st0 [100.0, 200.0] it  20 J  -23.30 dB rej  10 | walls mm [ 12.  -26.   -2.3 -45.9] | disc c   105 r  -50 | box c    82 hw [-50.  50.] (19s)
+[  2527s] seed 2 st0 [100.0, 200.0] it  40 J  -23.30 dB rej  21 | walls mm [ 12.  -26.   -2.2 -45.9] | disc c   105 r  -50 | box c    82 hw [-50.  50.] (37s)
+[  2545s] seed 2 st0 [100.0, 200.0] it  60 J  -23.30 dB rej  35 | walls mm [ 12.  -26.   -2.2 -45.9] | disc c   105 r  -50 | box c    82 hw [-50.  50.] (56s)
+[  2563s] seed 2 st0 [100.0, 200.0] it  80 J  -23.30 dB rej  49 | walls mm [ 12.  -26.   -2.2 -45.9] | disc c   105 r  -50 | box c    82 hw [-50.  50.] (74s)
+[  2580s] seed 2 st0 [100.0, 200.0] it  99 J  -23.30 dB rej  49 | walls mm [ 12.  -26.   -2.2 -45.9] | disc c   105 r  -50 | box c    82 hw [-50.  50.] (91s)
+[  2583s] seed 2 st0 END: wall rms 27.1 mm, disc c 105 mm r -50, box c 82 mm hw [-50.  50.], |beta err| [0.057 0.036 0.012 0.07 ], J(all) -15.6 dB
+[  2585s] seed 2 st1 [100.0, 200.0, 300.0, 500.0] it   0 J  -17.75 dB rej   0 | walls mm [ 17.  -31.    2.8 -40.9] | disc c    98 r  -45 | box c    76 hw [-45.  45.] (95s)
+[  2622s] seed 2 st1 [100.0, 200.0, 300.0, 500.0] it  20 J  -19.98 dB rej  11 | walls mm [ 30.5 -35.4  15.7 -26.9] | disc c    77 r  -33 | box c    67 hw [-36.  30.] (133s)
+[  2660s] seed 2 st1 [100.0, 200.0, 300.0, 500.0] it  40 J  -19.98 dB rej  24 | walls mm [ 30.5 -35.4  15.7 -26.9] | disc c    77 r  -33 | box c    67 hw [-36.  30.] (170s)
+[  2697s] seed 2 st1 [100.0, 200.0, 300.0, 500.0] it  60 J  -19.98 dB rej  39 | walls mm [ 30.5 -35.4  15.7 -26.9] | disc c    77 r  -33 | box c    67 hw [-36.  30.] (208s)
+[  2735s] seed 2 st1 [100.0, 200.0, 300.0, 500.0] it  80 J  -19.98 dB rej  44 | walls mm [ 30.5 -35.4  15.7 -26.9] | disc c    77 r  -33 | box c    67 hw [-36.  30.] (246s)
+[  2775s] seed 2 st1 [100.0, 200.0, 300.0, 500.0] it  99 J  -19.98 dB rej  44 | walls mm [ 30.5 -35.4  15.7 -26.9] | disc c    77 r  -33 | box c    67 hw [-36.  30.] (285s)
+[  2777s] seed 2 st1 END: wall rms 28.1 mm, disc c 77 mm r -33, box c 67 mm hw [-36.  30.], |beta err| [0.05  0.031 0.036 0.052], J(all) -17.2 dB
+[  2782s] seed 2 st2 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it   0 J  -17.16 dB rej   1 | walls mm [ 30.5 -35.4  15.7 -26.9] | disc c    77 r  -33 | box c    67 hw [-36.  30.] (293s)
+[  2879s] seed 2 st2 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  20 J  -17.16 dB rej  21 | walls mm [ 30.5 -35.4  15.7 -26.9] | disc c    77 r  -33 | box c    67 hw [-36.  30.] (390s)
+[  2969s] seed 2 st2 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  40 J  -17.16 dB rej  41 | walls mm [ 30.5 -35.4  15.7 -26.9] | disc c    77 r  -33 | box c    67 hw [-36.  30.] (480s)
+[  3044s] seed 2 st2 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  60 J  -17.16 dB rej  45 | walls mm [ 30.5 -35.4  15.7 -26.9] | disc c    77 r  -33 | box c    67 hw [-36.  30.] (555s)
+[  3118s] seed 2 st2 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  80 J  -17.16 dB rej  45 | walls mm [ 30.5 -35.4  15.7 -26.9] | disc c    77 r  -33 | box c    67 hw [-36.  30.] (629s)
+[  3191s] seed 2 st2 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  99 J  -17.16 dB rej  45 | walls mm [ 30.5 -35.4  15.7 -26.9] | disc c    77 r  -33 | box c    67 hw [-36.  30.] (702s)
+[  3193s] seed 2 st2 END: wall rms 28.1 mm, disc c 77 mm r -33, box c 67 mm hw [-36.  30.], |beta err| [0.05  0.031 0.036 0.052], J(all) -17.2 dB
+[  3381s] seed 2 DONE: wall err mm [ 30.5 -35.4  15.7 -26.9] (start [ 76. -85.  62. -60.]) | disc c 77 mm (start 162) r -33 | box c 67 mm (start 183) hw [-36.  30.] | |beta err| [0.05  0.031 0.036 0.052]
+        recon dB: est [-25.7 -16.  -11.1  -7.9  -3.9  -3.6] start [-15.3  -6.6  -3.1  -1.2   0.3  -0.1] flat+true objs [-37.3 -29.4 -28.9 -25.5 -22.2 -19.7] tape [-19.3  -5.2  -6.8  -6.7  -6.1  -8.2] true [-45.  -32.5 -31.8 -38.8 -40.8 -36.1]
+[  3381s] STAGED OBJS DONE

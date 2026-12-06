@@ -1,0 +1,26 @@
+M= 2 seed 0: centre   98.8 mm, radius +108.8 mm | completion est   -7.6  true  -15.4  empty   -7.3 dB | 1 kHz est  -10.7 true  -20.1 | 24s
+M= 2 seed 1: centre  231.1 mm, radius  -68.6 mm | completion est   -6.5  true  -24.9  empty   -9.2 dB | 1 kHz est   -7.3 true  -36.9 | 21s
+M= 2 seed 2: centre  120.5 mm, radius  +88.7 mm | completion est   -7.6  true  -18.1  empty   -7.9 dB | 1 kHz est   -8.5 true  -26.9 | 22s
+M= 2 seed 3: centre  342.6 mm, radius   -0.2 mm | completion est   -4.8  true  -20.3  empty   -8.1 dB | 1 kHz est   -7.6 true  -39.4 | 21s
+M= 2 seed 4: centre  133.0 mm, radius  -14.0 mm | completion est   -3.7  true  -20.5  empty   -7.9 dB | 1 kHz est   -3.7 true  -33.5 | 21s
+M= 4 seed 0: centre    0.9 mm, radius   +1.5 mm | completion est  -22.4  true  -24.3  empty   -8.8 dB | 1 kHz est  -35.4 true  -40.1 | 21s
+M= 4 seed 1: centre  105.1 mm, radius  -95.9 mm | completion est   -8.5  true  -25.3  empty   -9.4 dB | 1 kHz est  -12.0 true  -36.3 | 20s
+M= 4 seed 2: centre  112.2 mm, radius  +67.9 mm | completion est   -7.5  true  -21.6  empty   -7.8 dB | 1 kHz est   -8.6 true  -30.5 | 21s
+M= 4 seed 3: centre   29.2 mm, radius  -26.4 mm | completion est  -12.7  true  -22.6  empty   -9.1 dB | 1 kHz est  -13.2 true  -28.5 | 21s
+M= 4 seed 4: centre  253.1 mm, radius  -68.6 mm | completion est   -6.6  true  -22.7  empty   -9.1 dB | 1 kHz est   -9.8 true  -35.6 | 21s
+M= 8 seed 0: centre    0.8 mm, radius   +1.1 mm | completion est  -24.9  true  -25.3  empty   -9.8 dB | 1 kHz est  -33.8 true  -34.1 | 21s
+M= 8 seed 1: centre    3.3 mm, radius   -4.1 mm | completion est  -23.9  true  -26.5  empty   -9.8 dB | 1 kHz est  -29.9 true  -36.0 | 21s
+M= 8 seed 2: centre    2.9 mm, radius   -0.6 mm | completion est  -24.4  true  -25.6  empty   -8.5 dB | 1 kHz est  -32.6 true  -36.3 | 21s
+M= 8 seed 3: centre    2.9 mm, radius   -0.3 mm | completion est  -23.3  true  -25.5  empty   -9.2 dB | 1 kHz est  -32.0 true  -36.2 | 21s
+M= 8 seed 4: centre    3.4 mm, radius   +1.9 mm | completion est  -24.1  true  -25.1  empty   -9.8 dB | 1 kHz est  -29.1 true  -30.5 | 21s
+M=16 seed 0: centre    2.1 mm, radius   +1.4 mm | completion est  -25.9  true  -26.5  empty  -10.3 dB | 1 kHz est  -32.6 true  -33.5 | 21s
+M=16 seed 1: centre    5.6 mm, radius   -1.7 mm | completion est  -22.6  true  -26.1  empty  -10.1 dB | 1 kHz est  -27.5 true  -33.9 | 22s
+M=16 seed 2: centre    1.2 mm, radius   -1.2 mm | completion est  -26.6  true  -26.9  empty   -8.9 dB | 1 kHz est  -32.6 true  -33.2 | 21s
+M=16 seed 3: centre    0.8 mm, radius   -1.1 mm | completion est  -26.5  true  -26.8  empty   -9.8 dB | 1 kHz est  -34.2 true  -35.2 | 22s
+M=16 seed 4: centre    1.4 mm, radius   -1.1 mm | completion est  -26.2  true  -26.7  empty   -9.9 dB | 1 kHz est  -33.8 true  -34.6 | 21s
+M=32 seed 0: centre    1.7 mm, radius   +0.3 mm | completion est  -24.7  true  -24.9  empty  -10.8 dB | 1 kHz est  -29.6 true  -29.9 | 22s
+M=32 seed 1: centre    4.9 mm, radius   +0.8 mm | completion est  -24.1  true  -25.5  empty  -10.6 dB | 1 kHz est  -29.7 true  -32.1 | 22s
+M=32 seed 2: centre    2.3 mm, radius   +1.0 mm | completion est  -25.1  true  -25.9  empty  -10.5 dB | 1 kHz est  -29.5 true  -31.1 | 22s
+M=32 seed 3: centre    4.0 mm, radius   -1.5 mm | completion est  -25.5  true  -26.1  empty  -10.9 dB | 1 kHz est  -29.7 true  -31.5 | 22s
+M=32 seed 4: centre    3.3 mm, radius   +1.4 mm | completion est  -25.2  true  -25.6  empty  -10.9 dB | 1 kHz est  -30.4 true  -31.3 | 22s
+ALL DONE

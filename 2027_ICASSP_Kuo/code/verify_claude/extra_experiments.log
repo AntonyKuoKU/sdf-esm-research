@@ -1,0 +1,106 @@
+  shoebox  M= 2: kernel(best lam)   -1.81 | kernel(lam 1e-4)   -1.47 | ESM noBC best-lam   -0.07 | ESM noBC default   -0.06 | proposed  -34.12 dB (beta err med 0.019)
+  shoebox  M= 4: kernel(best lam)   -3.11 | kernel(lam 1e-4)   -3.08 | ESM noBC best-lam   -0.15 | ESM noBC default   -0.15 | proposed  -36.73 dB (beta err med 0.014)
+  shoebox  M= 8: kernel(best lam)   -3.48 | kernel(lam 1e-4)   -3.45 | ESM noBC best-lam   -0.53 | ESM noBC default   -0.53 | proposed  -34.62 dB (beta err med 0.016)
+  shoebox  M=16: kernel(best lam)   -3.84 | kernel(lam 1e-4)   -3.60 | ESM noBC best-lam   -0.97 | ESM noBC default   -0.97 | proposed  -34.27 dB (beta err med 0.006)
+  shoebox  M=32: kernel(best lam)   -4.52 | kernel(lam 1e-4)   -4.33 | ESM noBC best-lam   -1.77 | ESM noBC default   -1.75 | proposed  -32.04 dB (beta err med 0.004)
+  shoebox  M=64: kernel(best lam)   -6.64 | kernel(lam 1e-4)   -6.48 | ESM noBC best-lam   -4.97 | ESM noBC default   -4.96 | proposed  -31.46 dB (beta err med 0.003)
+  lroom    M= 2: kernel(best lam)   -2.66 | kernel(lam 1e-4)   -2.66 | ESM noBC best-lam   -0.02 | ESM noBC default   -0.02 | proposed  -42.03 dB (beta err med 0.006)
+  lroom    M= 4: kernel(best lam)   -3.06 | kernel(lam 1e-4)   -3.06 | ESM noBC best-lam   -0.08 | ESM noBC default    0.01 | proposed  -36.76 dB (beta err med 0.012)
+  lroom    M= 8: kernel(best lam)   -2.95 | kernel(lam 1e-4)   -2.82 | ESM noBC best-lam   -0.27 | ESM noBC default   -0.25 | proposed  -34.58 dB (beta err med 0.015)
+  lroom    M=16: kernel(best lam)   -3.60 | kernel(lam 1e-4)   -3.58 | ESM noBC best-lam   -0.74 | ESM noBC default   -0.73 | proposed  -34.79 dB (beta err med 0.007)
+  lroom    M=32: kernel(best lam)   -4.38 | kernel(lam 1e-4)   -4.11 | ESM noBC best-lam   -1.85 | ESM noBC default   -1.81 | proposed  -30.54 dB (beta err med 0.006)
+  lroom    M=64: kernel(best lam)   -5.77 | kernel(lam 1e-4)   -3.87 | ESM noBC best-lam   -5.08 | ESM noBC default   -5.08 | proposed  -30.49 dB (beta err med 0.005)
+  w_bc=  0.1: median  -25.35 dB  seeds  -26.3  -29.3  -25.0  -21.4  -25.3
+  w_bc=  0.3: median  -35.80 dB  seeds  -32.1  -38.3  -37.9  -32.5  -35.8
+  w_bc=  1.0: median  -36.40 dB  seeds  -32.8  -38.5  -36.4  -32.6  -37.1
+  w_bc=  3.0: median  -36.75 dB  seeds  -33.5  -39.6  -36.7  -32.9  -38.6
+  w_bc= 10.0: median  -38.71 dB  seeds  -34.8  -44.3  -38.7  -34.5  -44.1
+  lam_reg=   1e-12: median  -36.16 dB  seeds  -32.9  -38.4  -36.2  -32.5  -37.2
+  lam_reg=   1e-10: median  -36.16 dB  seeds  -32.9  -38.4  -36.2  -32.5  -37.2
+  lam_reg=   1e-08: median  -36.40 dB  seeds  -32.8  -38.5  -36.4  -32.6  -37.1
+  lam_reg=   1e-06: median  -25.20 dB  seeds  -26.1  -29.1  -24.8  -21.2  -25.2
+  lam_reg=   1e-04: median   -2.28 dB  seeds   -3.3   -2.9   -1.9   -1.4   -2.3
+  lam_reg=   1e-02: median   -0.35 dB  seeds   -0.6   -0.5   -0.3   -0.2   -0.4
+== EXP3: mic-count sweep, random mics, with/without BC rows, L-room and pillar (paper defaults), 5 seeds ==
+Traceback (most recent call last):
+  File "/private/tmp/claude-501/-Users-yoshii-Desktop-2027-ICASSP-Kuo/2faf8bfc-0b97-4a36-819c-cbe64a6a8dca/scratchpad/extra_experiments.py", line 132, in <module>
+    p_gt, p_refl_gt, _ = truth(room, cb, pin, np.zeros((0, 2)))
+                         ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/claude-501/-Users-yoshii-Desktop-2027-ICASSP-Kuo/2faf8bfc-0b97-4a36-819c-cbe64a6a8dca/scratchpad/extra_experiments.py", line 40, in truth
+    return cfg.beta_true*b.G(pin, src, cfg.k)[:, 0] + pr, pr, cfg.beta_true*b.G(mics, src, cfg.k)[:, 0] + basis.probes(mics.T) @ u
+                                                                                                          ~~~~~~~~~~~~^^^^^^^^
+  File "/private/tmp/claude-501/-Users-yoshii-Desktop-2027-ICASSP-Kuo/2faf8bfc-0b97-4a36-819c-cbe64a6a8dca/scratchpad/venv_gmsh/lib/python3.14/site-packages/skfem/assembly/basis/cell_basis.py", line 208, in probes
+    cells = self.mesh.element_finder(mapping=self.mapping)(*x)
+  File "/private/tmp/claude-501/-Users-yoshii-Desktop-2027-ICASSP-Kuo/2faf8bfc-0b97-4a36-819c-cbe64a6a8dca/scratchpad/venv_gmsh/lib/python3.14/site-packages/skfem/mesh/mesh_tri_1.py", line 449, in finder
+    if not inside.max(axis=0).all():
+           ~~~~~~~~~~^^^^^^^^
+  File "/private/tmp/claude-501/-Users-yoshii-Desktop-2027-ICASSP-Kuo/2faf8bfc-0b97-4a36-819c-cbe64a6a8dca/scratchpad/venv_gmsh/lib/python3.14/site-packages/numpy/_core/_methods.py", line 41, in _amax
+    return umr_maximum(a, axis, None, out, keepdims, initial, where)
+ValueError: zero-size array to reduction operation maximum which has no identity
+EXIT=1
+== EXP3: mic-count sweep, random mics, with/without BC rows, L-room and pillar (paper defaults), 5 seeds ==
+  lroom: BVP floor (no mics, known beta) = -50.67 dB
+  lroom   M= 2: +BC median  -42.03 [ -46.8, -34.4]  noBC median   -0.02  beta_err med 0.006
+  lroom   M= 4: +BC median  -36.76 [ -40.6, -29.5]  noBC median    0.01  beta_err med 0.012
+  lroom   M= 8: +BC median  -34.58 [ -39.1, -31.8]  noBC median   -0.25  beta_err med 0.015
+  lroom   M=16: +BC median  -34.79 [ -35.3, -31.9]  noBC median   -0.73  beta_err med 0.007
+  lroom   M=32: +BC median  -30.54 [ -32.1, -29.9]  noBC median   -1.81  beta_err med 0.006
+  pillar: BVP floor (no mics, known beta) = -47.85 dB
+  pillar  M= 2: +BC median  -28.30 [ -37.8, -18.6]  noBC median   -0.05  beta_err med 0.038
+  pillar  M= 4: +BC median  -32.68 [ -35.0, -29.7]  noBC median   -0.11  beta_err med 0.021
+  pillar  M= 8: +BC median  -33.10 [ -35.3, -30.8]  noBC median   -0.35  beta_err med 0.017
+  pillar  M=16: +BC median  -34.07 [ -34.9, -32.8]  noBC median   -0.69  beta_err med 0.007
+  pillar  M=32: +BC median  -31.36 [ -32.7, -30.0]  noBC median   -1.77  beta_err med 0.013
+== EXP4: medium loss sweep, L-room, BVP mode and M=10 (seed 0) ==
+  loss= 0.001 (Q~  500): BVP refl  -41.11 dB | M=10 total  -29.49 dB beta_err 0.014 | rms refl/direct 1.76
+  loss= 0.003 (Q~  167): BVP refl  -43.52 dB | M=10 total  -31.00 dB beta_err 0.014 | rms refl/direct 1.09
+  loss= 0.010 (Q~   50): BVP refl  -47.54 dB | M=10 total  -32.84 dB beta_err 0.017 | rms refl/direct 0.50
+  loss= 0.030 (Q~   17): BVP refl  -46.14 dB | M=10 total  -33.37 dB beta_err 0.015 | rms refl/direct 0.16
+  loss= 0.100 (Q~    5): BVP refl  -18.96 dB | M=10 total  -34.76 dB beta_err 0.014 | rms refl/direct 0.01
+== EXP5: frequency sweep, L-room, BVP reflected NMSE and M=10 total NMSE (seed 0), FEM h=0.02 ==
+  f=  400 Hz (lambda/h=42.9): BVP refl  -40.76 dB | M=10 total  -23.32 dB beta_err 0.035 | B=99 Nc=116 t_B 8 ms
+  f=  500 Hz (lambda/h=34.3): BVP refl  -42.22 dB | M=10 total  -28.32 dB beta_err 0.032 | B=122 Nc=145 t_B 11 ms
+  f=  600 Hz (lambda/h=28.6): BVP refl  -49.04 dB | M=10 total  -29.91 dB beta_err 0.015 | B=145 Nc=174 t_B 14 ms
+  f=  700 Hz (lambda/h=24.5): BVP refl  -43.60 dB | M=10 total  -31.06 dB beta_err 0.012 | B=169 Nc=203 t_B 18 ms
+  f=  800 Hz (lambda/h=21.4): BVP refl  -47.43 dB | M=10 total  -29.63 dB beta_err 0.015 | B=192 Nc=233 t_B 21 ms
+  f=  900 Hz (lambda/h=19.1): BVP refl  -45.87 dB | M=10 total  -32.31 dB beta_err 0.013 | B=215 Nc=262 t_B 25 ms
+  f= 1000 Hz (lambda/h=17.2): BVP refl  -47.54 dB | M=10 total  -32.84 dB beta_err 0.017 | B=239 Nc=291 t_B 31 ms
+  f= 1100 Hz (lambda/h=15.6): BVP refl  -45.86 dB | M=10 total  -34.39 dB beta_err 0.008 | B=262 Nc=320 t_B 38 ms
+  f= 1200 Hz (lambda/h=14.3): BVP refl  -45.62 dB | M=10 total  -31.77 dB beta_err 0.013 | B=285 Nc=349 t_B 47 ms
+== EXP6: 20 random source/mic configurations, pillar room, M=10, paper defaults ==
+  trial  0 src=(0.88,1.11): total  -34.69 refl  -33.78 beta_err 0.015 t_FEM 9.2s t_B 36ms
+  trial  1 src=(2.00,4.55): total  -33.96 refl  -31.76 beta_err 0.005 t_FEM 9.3s t_B 40ms
+  trial  2 src=(3.00,1.77): total  -36.56 refl  -33.80 beta_err 0.005 t_FEM 9.3s t_B 38ms
+  trial  3 src=(2.20,1.31): total  -32.14 refl  -31.48 beta_err 0.023 t_FEM 9.2s t_B 35ms
+  trial  4 src=(2.51,5.16): total  -33.67 refl  -31.51 beta_err 0.009 t_FEM 9.3s t_B 38ms
+  trial  5 src=(1.78,5.39): total  -32.50 refl  -31.46 beta_err 0.015 t_FEM 9.3s t_B 38ms
+  trial  6 src=(3.15,5.39): total  -27.67 refl  -27.34 beta_err 0.036 t_FEM 9.4s t_B 36ms
+  trial  7 src=(1.32,2.88): total  -36.21 refl  -34.01 beta_err 0.009 t_FEM 9.3s t_B 37ms
+  trial  8 src=(3.41,5.28): total  -34.81 refl  -33.96 beta_err 0.013 t_FEM 9.3s t_B 38ms
+  trial  9 src=(1.43,1.22): total  -33.39 refl  -30.80 beta_err 0.011 t_FEM 9.2s t_B 36ms
+  trial 10 src=(2.01,4.86): total  -32.48 refl  -31.26 beta_err 0.017 t_FEM 9.3s t_B 39ms
+  trial 11 src=(1.30,2.36): total  -34.68 refl  -31.65 beta_err 0.007 t_FEM 9.3s t_B 37ms
+  trial 12 src=(0.99,1.08): total  -37.13 refl  -34.66 beta_err 0.003 t_FEM 9.3s t_B 35ms
+  trial 13 src=(0.58,3.78): total  -36.11 refl  -33.22 beta_err 0.003 t_FEM 9.3s t_B 39ms
+  trial 14 src=(0.87,3.32): total  -32.30 refl  -31.22 beta_err 0.020 t_FEM 9.2s t_B 39ms
+  trial 15 src=(2.58,2.52): total  -34.55 refl  -31.83 beta_err 0.006 t_FEM 9.2s t_B 35ms
+  trial 16 src=(3.15,2.01): total  -32.48 refl  -31.01 beta_err 0.016 t_FEM 9.1s t_B 37ms
+  trial 17 src=(1.24,2.35): total  -36.26 refl  -33.49 beta_err 0.007 t_FEM 9.2s t_B 37ms
+  trial 18 src=(1.46,4.65): total  -34.23 refl  -33.03 beta_err 0.015 t_FEM 9.3s t_B 40ms
+  trial 19 src=(2.53,1.26): total  -35.10 refl  -33.42 beta_err 0.013 t_FEM 9.3s t_B 39ms
+  pillar 20 configs: total median -34.39 [-37.1,-27.7] | refl median -31.80 | beta_err max 0.036 | t_B median 37.4 ms | FEM median 9.3 s
+== EXP7: wall admittance sweep, BVP reflected NMSE, loss=0.001, pillar and L-room ==
+  pillar  eta=0.00 (alpha_n=0.00): BVP refl  -16.92 dB
+  pillar  eta=0.02 (alpha_n=0.08): BVP refl  -26.01 dB
+  pillar  eta=0.05 (alpha_n=0.18): BVP refl  -33.37 dB
+  pillar  eta=0.10 (alpha_n=0.33): BVP refl  -39.92 dB
+  pillar  eta=0.20 (alpha_n=0.56): BVP refl  -44.84 dB
+  pillar  eta=0.40 (alpha_n=0.82): BVP refl  -46.86 dB
+  lroom   eta=0.00 (alpha_n=0.00): BVP refl  -41.11 dB
+  lroom   eta=0.02 (alpha_n=0.08): BVP refl  -42.73 dB
+  lroom   eta=0.05 (alpha_n=0.18): BVP refl  -45.03 dB
+  lroom   eta=0.10 (alpha_n=0.33): BVP refl  -47.46 dB
+  lroom   eta=0.20 (alpha_n=0.56): BVP refl  -49.44 dB
+  lroom   eta=0.40 (alpha_n=0.82): BVP refl  -49.96 dB
+ALL DONE
+EXIT=0

@@ -1,0 +1,12 @@
+[lroom_bump_x2.8_a0.05_W0.4] FEM ndof=260197; variants=['true', 'csg-only', 'pure-igr', 'hybrid-band']
+  true               zero-set 0.000/0.00 mm  normal 0.00/0.0 deg  wedge=2 corners=[(2.0, 3.0, 270.0)]  offset 0.00mm  BVP  -46.00 dB  est  -35.57 dB  [bump: 0.00/0.00mm  corner: 0.00/0.00mm  rest: 0.00/0.00mm]
+  csg-only           zero-set 6.959/49.98 mm  normal 1.76/14.8 deg  wedge=2 corners=[(2.0, 3.0, 270.0)]  offset 6.76mm  BVP  -12.13 dB  est  -15.25 dB  [bump: 35.79/49.98mm  corner: 0.00/0.00mm  rest: 0.00/0.00mm]
+[train] pure-igr
+  pure-igr_pe5@1000  zero-set 40.864/104.36 mm  normal 4.94/43.2 deg  wedge=2 corners=[(1.992, 2.976, 205.1)]  offset 41.72mm  BVP    1.47 dB  est   -2.66 dB  [bump: 41.34/55.40mm  corner: 50.75/56.99mm  rest: 40.43/104.36mm]
+  pure-igr_pe5@3000  zero-set 20.253/42.95 mm  normal 1.62/10.3 deg  wedge=2 corners=[(2.023, 3.023, 233.4)]  offset 21.21mm  BVP   -3.20 dB  est   -6.49 dB  [bump: 38.33/42.95mm  corner: 6.41/8.09mm  rest: 19.44/33.99mm]
+  pure-igr_pe5@8000  zero-set 0.644/7.03 mm  normal 0.82/6.5 deg  wedge=2 corners=[(2.013, 3.013, 247.7)]  offset 1.83mm  BVP  -28.45 dB  est  -30.50 dB  [bump: 2.87/7.03mm  corner: 0.30/0.68mm  rest: 0.33/4.62mm]
+[train] hybrid-band (gated residual + normal-ray band supervision)
+  hybrid-band_pe5@1000 zero-set 0.380/1.41 mm  normal 0.33/2.0 deg  wedge=2 corners=[(1.999, 2.999, 272.2)]  offset 4.22mm  BVP  -35.08 dB  est  -32.62 dB  [bump: 0.39/0.80mm  corner: 0.51/1.03mm  rest: 0.38/1.41mm]
+  hybrid-band_pe5@3000 zero-set 0.675/1.50 mm  normal 0.25/1.2 deg  wedge=2 corners=[(1.999, 2.999, 271.7)]  offset 3.29mm  BVP  -29.33 dB  est  -32.69 dB  [bump: 0.90/1.13mm  corner: 0.49/0.89mm  rest: 0.67/1.50mm]
+  hybrid-band_pe5@8000 zero-set 0.068/0.92 mm  normal 0.12/0.9 deg  wedge=2 corners=[(1.999, 3.0, 272.1)]  offset 2.41mm  BVP  -44.22 dB  est  -36.05 dB  [bump: 0.04/0.06mm  corner: 0.33/0.92mm  rest: 0.04/0.53mm]
+ALL DONE

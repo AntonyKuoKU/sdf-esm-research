@@ -1,0 +1,16 @@
+# Markdown table of the final (8k) checkpoints in stage1_results.json
+import json, sys
+from pathlib import Path
+R = json.loads((Path(__file__).resolve().parent/"stage1_results.json").read_text())
+print("| 房間 | 擬合 | 寬度 | 零水平集 RMS / max (mm) | 法線 RMS (°) | 偏移面 RMS (mm) | 偵測角 (位置誤差 mm, 開角°) | BVP (dB) | 推定中位數 (dB) | +真實角 BVP (dB) |")
+print("|---|---|---|---|---|---|---|---|---|---|")
+for room, d in R.items():
+    a = d["analytic"]; name = "L 形" if room == "lroom" else "柱"
+    print(f"| {name} | 解析 SDF | – | 0 / 0 | 0 | 0 | {'(0, 270.0)' if a['corners'] else '–'} | {a['bvp_refl_dB']:.1f} | {a['est_median_dB']:.1f} | – |")
+    for k, run in d.items():
+        if k == "analytic": continue
+        mode, w = k.split("_w"); rows = [r for r in run["rows"] if "error" not in r and r["iters"] == run["iters"]]
+        main = [r for r in rows if not r.get("oracle_corners")][0]; oc = [r for r in rows if r.get("oracle_corners")]
+        c = main["corners"]; cs = f"({c[0]['pos_err_mm']:.0f}, {c[0]['alpha_deg']:.0f})" if c else "–"
+        print(f"| {name} | {mode} | {w} | {main['zero_rms_mm']:.2f} / {main['zero_max_mm']:.1f} | {main['normal_rms_deg']:.2f} | {main['offset_rms_mm']:.1f} | {cs} | {main['bvp_refl_dB']:.1f} | {main['est_median_dB']:.1f} | {oc[0]['bvp_refl_dB']:.1f} |" if oc else
+              f"| {name} | {mode} | {w} | {main['zero_rms_mm']:.2f} / {main['zero_max_mm']:.1f} | {main['normal_rms_deg']:.2f} | {main['offset_rms_mm']:.1f} | {cs} | {main['bvp_refl_dB']:.1f} | {main['est_median_dB']:.1f} | – |")

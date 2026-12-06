@@ -1,0 +1,27 @@
+lambda = 0.343 m,  k0 = 18.32 rad/m
+--- Method A PINN  (f=1000 Hz, M=5, obs=True, known_beta=False, lam_pde=100.0, lam_bc=10.0, iters=10000+500 lbfgs, 3x128, disp_frac=0.0, wall_frac=0.3) ---
+  out_scale = 0.0010
+  it      1  L_obs=1.223e-05  L_pde=5.081e-06  L_bc=1.065e-06  beta=(+0.000,+0.000)
+  it   1000  L_obs=1.190e-08  L_pde=4.464e-09  L_bc=1.316e-09  beta=(+0.096,-0.004)
+  it   2000  L_obs=1.338e-08  L_pde=1.773e-09  L_bc=1.157e-09  beta=(+0.121,-0.001)
+  it   3000  L_obs=2.604e-08  L_pde=2.319e-09  L_bc=1.145e-09  beta=(+0.169,-0.006)
+  it   4000  L_obs=2.616e-09  L_pde=2.236e-09  L_bc=9.260e-10  beta=(+0.243,-0.005)
+  it   5000  L_obs=9.362e-09  L_pde=1.623e-09  L_bc=5.196e-10  beta=(+0.334,-0.002)
+  it   6000  L_obs=1.091e-09  L_pde=1.035e-09  L_bc=3.123e-10  beta=(+0.441,+0.003)
+  it   7000  L_obs=2.875e-09  L_pde=8.156e-10  L_bc=2.477e-10  beta=(+0.546,+0.004)
+  it   8000  L_obs=1.268e-09  L_pde=6.084e-10  L_bc=1.349e-10  beta=(+0.626,+0.006)
+  it   9000  L_obs=6.343e-10  L_pde=2.715e-10  L_bc=8.573e-11  beta=(+0.668,+0.007)
+  it  10000  L_obs=6.991e-10  L_pde=2.698e-10  L_bc=8.119e-11  beta=(+0.675,+0.008)
+  lbfgs eval   200  L_obs=2.709e-12  L_pde=2.441e-11  L_bc=2.824e-11  beta=(+0.676,+0.008)
+  lbfgs eval   400  L_obs=1.404e-12  L_pde=1.776e-11  L_bc=2.463e-11  beta=(+0.676,+0.008)
+  lbfgs eval   600  L_obs=8.428e-13  L_pde=1.441e-11  L_bc=2.237e-11  beta=(+0.676,+0.008)
+  NMSE_refl_dB  : -8.181
+  NMSE_total_dB : -9.769
+  beta_err      : 0.3246
+  BC_res_est    : 0.003771
+  train_s       : 797.8
+  M             : 5
+  lam_pde       : 100
+  lam_bc        : 10
+  iters         : 10000
+  figure -> figs/method_a_est_L010_M5.png

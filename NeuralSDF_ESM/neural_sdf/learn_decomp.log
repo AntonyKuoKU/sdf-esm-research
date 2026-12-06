@@ -1,0 +1,211 @@
+[    8s] == circle 300 Hz  delta 10.0 cm  |  net ES offset err rms 0.03 max 0.1 mm  (B true 412 net 412)  |  net col err rms 0.036 max 0.29 mm  normal rms 0.04 max 0.1 deg
+[   10s]    all true                         BVP  -66.8 dB
+[   12s]    net col+normal, true ES          BVP  -60.0 dB
+[   13s]    net col, true normal, true ES    BVP  -59.7 dB
+[   15s]    true col, net ES                 BVP  -66.8 dB
+[   17s]    all net, true wedge              BVP  -60.0 dB
+[   19s]    all net                          BVP  -60.0 dB
+[   25s] == circle 500 Hz  delta 6.9 cm  |  net ES offset err rms 0.01 max 0.0 mm  (B true 593 net 593)  |  net col err rms 0.036 max 0.29 mm  normal rms 0.03 max 0.1 deg
+[   27s]    all true                         BVP  -74.2 dB
+[   29s]    net col+normal, true ES          BVP  -64.6 dB
+[   31s]    net col, true normal, true ES    BVP  -64.0 dB
+[   33s]    true col, net ES                 BVP  -74.2 dB
+[   36s]    all net, true wedge              BVP  -64.6 dB
+[   38s]    all net                          BVP  -64.6 dB
+[   45s] == circle 1000 Hz  delta 3.4 cm  |  net ES offset err rms 0.01 max 0.1 mm  (B true 1171 net 1171)  |  net col err rms 0.036 max 0.29 mm  normal rms 0.03 max 0.1 deg
+[   51s]    all true                         BVP  -66.7 dB
+[   56s]    net col+normal, true ES          BVP  -53.9 dB
+[   61s]    net col, true normal, true ES    BVP  -53.9 dB
+[   65s]    true col, net ES                 BVP  -66.7 dB
+[   70s]    all net, true wedge              BVP  -53.9 dB
+[   75s]    all net                          BVP  -53.9 dB
+[   91s] == ellipse 300 Hz  delta 10.0 cm  |  net ES offset err rms 0.03 max 0.1 mm  (B true 424 net 424)  |  net col err rms 0.012 max 0.10 mm  normal rms 0.03 max 0.1 deg
+[   93s]    all true                         BVP  -69.6 dB
+[   95s]    net col+normal, true ES          BVP  -66.5 dB
+[   97s]    net col, true normal, true ES    BVP  -65.3 dB
+[   99s]    true col, net ES                 BVP  -69.6 dB
+[  102s]    all net, true wedge              BVP  -66.5 dB
+[  104s]    all net                          BVP  -66.5 dB
+[  117s] == ellipse 500 Hz  delta 6.9 cm  |  net ES offset err rms 0.01 max 0.0 mm  (B true 611 net 611)  |  net col err rms 0.012 max 0.10 mm  normal rms 0.03 max 0.1 deg
+[  120s]    all true                         BVP  -74.7 dB
+[  123s]    net col+normal, true ES          BVP  -70.9 dB
+[  125s]    net col, true normal, true ES    BVP  -71.1 dB
+[  127s]    true col, net ES                 BVP  -74.7 dB
+[  130s]    all net, true wedge              BVP  -70.9 dB
+[  133s]    all net                          BVP  -70.9 dB
+[  147s] == ellipse 1000 Hz  delta 3.4 cm  |  net ES offset err rms 0.01 max 0.1 mm  (B true 1206 net 1206)  |  net col err rms 0.012 max 0.10 mm  normal rms 0.03 max 0.1 deg
+[  152s]    all true                         BVP  -68.0 dB
+[  157s]    net col+normal, true ES          BVP  -63.9 dB
+[  161s]    net col, true normal, true ES    BVP  -64.1 dB
+[  167s]    true col, net ES                 BVP  -68.0 dB
+[  171s]    all net, true wedge              BVP  -63.9 dB
+[  177s]    all net                          BVP  -63.9 dB
+[  185s] == rounded_rect 300 Hz  delta 10.0 cm  |  net ES offset err rms 0.14 max 0.8 mm  (B true 444 net 444)  |  net col err rms 0.157 max 0.86 mm  normal rms 0.11 max 0.5 deg
+[  187s]    all true                         BVP  -54.4 dB
+[  189s]    net col+normal, true ES          BVP  -43.1 dB
+[  192s]    net col, true normal, true ES    BVP  -45.4 dB
+[  194s]    true col, net ES                 BVP  -54.4 dB
+[  198s]    all net, true wedge              BVP  -43.1 dB
+[  200s]    all net                          BVP  -43.1 dB
+[  206s] == rounded_rect 500 Hz  delta 6.9 cm  |  net ES offset err rms 0.02 max 0.2 mm  (B true 640 net 640)  |  net col err rms 0.157 max 0.87 mm  normal rms 0.10 max 0.5 deg
+[  209s]    all true                         BVP  -68.2 dB
+[  213s]    net col+normal, true ES          BVP  -44.6 dB
+[  215s]    net col, true normal, true ES    BVP  -46.6 dB
+[  219s]    true col, net ES                 BVP  -68.2 dB
+[  222s]    all net, true wedge              BVP  -44.6 dB
+[  225s]    all net                          BVP  -44.6 dB
+[  232s] == rounded_rect 1000 Hz  delta 3.4 cm  |  net ES offset err rms 0.11 max 0.6 mm  (B true 1265 net 1265)  |  net col err rms 0.157 max 0.88 mm  normal rms 0.10 max 0.5 deg
+[  238s]    all true                         BVP  -64.4 dB
+[  244s]    net col+normal, true ES          BVP  -43.1 dB
+[  251s]    net col, true normal, true ES    BVP  -43.7 dB
+[  257s]    true col, net ES                 BVP  -64.4 dB
+[  262s]    all net, true wedge              BVP  -43.1 dB
+[  268s]    all net                          BVP  -43.1 dB
+[  275s] == rect 300 Hz  delta 10.0 cm  |  net ES offset err rms 3.12 max 25.3 mm  (B true 465 net 470)  |  net col err rms 0.035 max 0.63 mm  normal rms 0.04 max 0.8 deg
+[  278s]    all true                         BVP  -95.3 dB
+[  281s]    net col+normal, true ES          BVP  -64.2 dB
+[  284s]    net col, true normal, true ES    BVP  -66.9 dB
+[  287s]    true col, net ES                 BVP  -91.4 dB
+[  290s]    all net, true wedge              BVP  -64.1 dB
+[  293s]    all net                          BVP  -64.1 dB
+[  298s] == rect 500 Hz  delta 6.9 cm  |  net ES offset err rms 1.55 max 17.1 mm  (B true 672 net 674)  |  net col err rms 0.035 max 0.64 mm  normal rms 0.05 max 0.8 deg
+[  302s]    all true                         BVP  -91.8 dB
+[  305s]    net col+normal, true ES          BVP  -57.6 dB
+[  308s]    net col, true normal, true ES    BVP  -61.6 dB
+[  312s]    true col, net ES                 BVP  -90.0 dB
+[  315s]    all net, true wedge              BVP  -57.6 dB
+[  319s]    all net                          BVP  -57.6 dB
+[  325s] == rect 1000 Hz  delta 3.4 cm  |  net ES offset err rms 0.58 max 9.2 mm  (B true 1328 net 1330)  |  net col err rms 0.035 max 0.66 mm  normal rms 0.08 max 1.9 deg
+[  333s]    all true                         BVP  -75.4 dB
+[  339s]    net col+normal, true ES          BVP  -54.2 dB
+[  346s]    net col, true normal, true ES    BVP  -55.3 dB
+[  352s]    true col, net ES                 BVP  -75.4 dB
+[  360s]    all net, true wedge              BVP  -54.2 dB
+[  368s]    all net                          BVP  -54.2 dB
+[  379s] == triangle 300 Hz  delta 10.0 cm  |  net ES offset err rms 9.00 max 76.5 mm  (B true 525 net 534)  |  net col err rms 0.004 max 0.02 mm  normal rms 0.01 max 0.1 deg
+[  382s]    all true                         BVP  -85.8 dB
+[  386s]    net col+normal, true ES          BVP  -79.0 dB
+[  388s]    net col, true normal, true ES    BVP  -80.1 dB
+[  391s]    true col, net ES                 BVP  -82.4 dB
+[  395s]    all net, true wedge              BVP  -76.9 dB
+[  398s]    all net                          BVP  -76.9 dB
+[  409s] == triangle 500 Hz  delta 6.9 cm  |  net ES offset err rms 4.84 max 50.4 mm  (B true 759 net 768)  |  net col err rms 0.004 max 0.04 mm  normal rms 0.01 max 0.3 deg
+[  412s]    all true                         BVP  -90.7 dB
+[  416s]    net col+normal, true ES          BVP  -76.5 dB
+[  421s]    net col, true normal, true ES    BVP  -78.0 dB
+[  425s]    true col, net ES                 BVP  -86.8 dB
+[  428s]    all net, true wedge              BVP  -75.0 dB
+[  431s]    all net                          BVP  -75.0 dB
+[  440s] == triangle 1000 Hz  delta 3.4 cm  |  net ES offset err rms 1.42 max 24.2 mm  (B true 1501 net 1509)  |  net col err rms 0.004 max 0.03 mm  normal rms 0.03 max 1.3 deg
+[  448s]    all true                         BVP  -75.7 dB
+[  456s]    net col+normal, true ES          BVP  -72.8 dB
+[  463s]    net col, true normal, true ES    BVP  -72.8 dB
+[  470s]    true col, net ES                 BVP  -75.6 dB
+[  478s]    all net, true wedge              BVP  -72.3 dB
+[  485s]    all net                          BVP  -72.3 dB
+[  493s] == hexagon 300 Hz  delta 10.0 cm  |  net ES offset err rms 1.11 max 7.6 mm  (B true 431 net 432)  |  net col err rms 0.003 max 0.02 mm  normal rms 0.01 max 0.2 deg
+[  495s]    all true                         BVP  -85.8 dB
+[  497s]    net col+normal, true ES          BVP  -79.0 dB
+[  500s]    net col, true normal, true ES    BVP  -80.3 dB
+[  502s]    true col, net ES                 BVP  -85.3 dB
+[  505s]    all net, true wedge              BVP  -78.8 dB
+[  507s]    all net                          BVP  -78.8 dB
+[  514s] == hexagon 500 Hz  delta 6.9 cm  |  net ES offset err rms 0.62 max 5.3 mm  (B true 622 net 624)  |  net col err rms 0.003 max 0.03 mm  normal rms 0.03 max 0.6 deg
+[  517s]    all true                         BVP  -73.4 dB
+[  520s]    net col+normal, true ES          BVP  -68.1 dB
+[  523s]    net col, true normal, true ES    BVP  -67.9 dB
+[  526s]    true col, net ES                 BVP  -73.3 dB
+[  529s]    all net, true wedge              BVP  -68.1 dB
+[  533s]    all net                          BVP  -68.1 dB
+[  540s] == hexagon 1000 Hz  delta 3.4 cm  |  net ES offset err rms 0.22 max 2.8 mm  (B true 1228 net 1230)  |  net col err rms 0.004 max 0.07 mm  normal rms 0.05 max 1.2 deg
+[  547s]    all true                         BVP  -74.9 dB
+[  553s]    net col+normal, true ES          BVP  -61.9 dB
+[  559s]    net col, true normal, true ES    BVP  -63.7 dB
+[  566s]    true col, net ES                 BVP  -74.8 dB
+[  571s]    all net, true wedge              BVP  -61.9 dB
+[  577s]    all net                          BVP  -61.9 dB
+[  587s] == lroom 300 Hz  delta 10.0 cm  |  net ES offset err rms 3.14 max 25.8 mm  (B true 515 net 518)  |  net col err rms 0.007 max 0.05 mm  normal rms 0.01 max 0.1 deg
+[  592s]    all true                         BVP  -72.5 dB
+[  595s]    net col+normal, true ES          BVP  -70.7 dB
+[  597s]    net col, true normal, true ES    BVP  -70.7 dB
+[  600s]    true col, net ES                 BVP  -72.4 dB
+[  602s]    all net, true wedge              BVP  -70.6 dB
+[  605s]    all net                          BVP  -70.8 dB
+[  614s] == lroom 500 Hz  delta 6.9 cm  |  net ES offset err rms 1.73 max 17.6 mm  (B true 743 net 746)  |  net col err rms 0.008 max 0.05 mm  normal rms 0.03 max 0.5 deg
+[  618s]    all true                         BVP  -77.7 dB
+[  621s]    net col+normal, true ES          BVP  -75.8 dB
+[  625s]    net col, true normal, true ES    BVP  -75.8 dB
+[  627s]    true col, net ES                 BVP  -77.6 dB
+[  630s]    all net, true wedge              BVP  -75.7 dB
+[  634s]    all net                          BVP  -75.7 dB
+[  642s] == lroom 1000 Hz  delta 3.4 cm  |  net ES offset err rms 0.56 max 8.5 mm  (B true 1472 net 1474)  |  net col err rms 0.008 max 0.08 mm  normal rms 0.15 max 3.4 deg
+[  649s]    all true                         BVP  -74.0 dB
+[  655s]    net col+normal, true ES          BVP  -65.5 dB
+[  662s]    net col, true normal, true ES    BVP  -71.4 dB
+[  669s]    true col, net ES                 BVP  -74.0 dB
+[  676s]    all net, true wedge              BVP  -65.5 dB
+[  684s]    all net                          BVP  -65.5 dB
+[  699s] == cross 300 Hz  delta 8.1 cm  |  net ES offset err rms 2.90 max 28.9 mm  (B true 756 net 761)  |  net col err rms 0.008 max 0.11 mm  normal rms 0.05 max 0.6 deg
+[  703s]    all true                         BVP  -66.2 dB
+[  708s]    net col+normal, true ES          BVP  -61.0 dB
+[  713s]    net col, true normal, true ES    BVP  -61.5 dB
+[  718s]    true col, net ES                 BVP  -66.3 dB
+[  723s]    all net, true wedge              BVP  -61.0 dB
+[  728s]    all net                          BVP  -62.9 dB
+[  743s] == cross 500 Hz  delta 6.9 cm  |  net ES offset err rms 2.27 max 26.1 mm  (B true 884 net 894)  |  net col err rms 0.008 max 0.11 mm  normal rms 0.07 max 1.3 deg
+[  748s]    all true                         BVP  -75.6 dB
+[  752s]    net col+normal, true ES          BVP  -65.9 dB
+[  757s]    net col, true normal, true ES    BVP  -69.4 dB
+[  761s]    true col, net ES                 BVP  -75.7 dB
+[  766s]    all net, true wedge              BVP  -66.0 dB
+[  771s]    all net                          BVP  -67.9 dB
+[  785s] == cross 1000 Hz  delta 3.4 cm  |  net ES offset err rms 0.75 max 10.3 mm  (B true 1760 net 1766)  |  net col err rms 0.011 max 0.30 mm  normal rms 0.24 max 4.9 deg
+[  798s]    all true                         BVP  -65.8 dB
+[  810s]    net col+normal, true ES          BVP  -51.9 dB
+[  822s]    net col, true normal, true ES    BVP  -58.3 dB
+[  835s]    true col, net ES                 BVP  -65.9 dB
+[  845s]    all net, true wedge              BVP  -51.8 dB
+[  856s]    all net                          BVP  -51.7 dB
+[  891s] == star5_r0.5 300 Hz  delta 10.0 cm  |  net ES offset err rms 14.29 max 97.2 mm  (B true 625 net 647)  |  net col err rms 0.012 max 0.11 mm  normal rms 0.03 max 0.4 deg
+[  895s]    all true                         BVP  -82.0 dB
+[  899s]    net col+normal, true ES          BVP  -72.3 dB
+[  903s]    net col, true normal, true ES    BVP  -74.4 dB
+[  908s]    true col, net ES                 BVP  -78.2 dB
+[  912s]    all net, true wedge              BVP  -69.9 dB
+[  918s]    all net                          BVP  -69.7 dB
+[  951s] == star5_r0.5 500 Hz  delta 6.9 cm  |  net ES offset err rms 7.04 max 62.3 mm  (B true 909 net 923)  |  net col err rms 0.012 max 0.14 mm  normal rms 0.08 max 1.7 deg
+[  957s]    all true                         BVP  -81.5 dB
+[  964s]    net col+normal, true ES          BVP  -62.4 dB
+[  970s]    net col, true normal, true ES    BVP  -67.9 dB
+[  976s]    true col, net ES                 BVP  -78.9 dB
+[  982s]    all net, true wedge              BVP  -62.1 dB
+[  989s]    all net                          BVP  -61.8 dB
+[ 1019s] == star5_r0.5 1000 Hz  delta 3.4 cm  |  net ES offset err rms 1.80 max 24.7 mm  (B true 1800 net 1812)  |  net col err rms 0.015 max 0.27 mm  normal rms 0.16 max 4.3 deg
+[ 1032s]    all true                         BVP  -76.0 dB
+[ 1045s]    net col+normal, true ES          BVP  -58.6 dB
+[ 1057s]    net col, true normal, true ES    BVP  -64.2 dB
+[ 1069s]    true col, net ES                 BVP  -75.8 dB
+[ 1079s]    all net, true wedge              BVP  -58.8 dB
+[ 1090s]    all net                          BVP  -58.6 dB
+[ 1126s] == star5_r0.6 300 Hz  delta 10.0 cm  |  net ES offset err rms 7.66 max 55.8 mm  (B true 540 net 550)  |  net col err rms 0.011 max 0.06 mm  normal rms 0.02 max 0.5 deg
+[ 1129s]    all true                         BVP  -76.9 dB
+[ 1132s]    net col+normal, true ES          BVP  -67.8 dB
+[ 1135s]    net col, true normal, true ES    BVP  -71.0 dB
+[ 1138s]    true col, net ES                 BVP  -76.1 dB
+[ 1141s]    all net, true wedge              BVP  -67.1 dB
+[ 1144s]    all net                          BVP  -66.9 dB
+[ 1179s] == star5_r0.6 500 Hz  delta 6.9 cm  |  net ES offset err rms 4.11 max 38.6 mm  (B true 781 net 790)  |  net col err rms 0.011 max 0.06 mm  normal rms 0.04 max 1.2 deg
+[ 1182s]    all true                         BVP  -89.9 dB
+[ 1186s]    net col+normal, true ES          BVP  -71.6 dB
+[ 1190s]    net col, true normal, true ES    BVP  -73.2 dB
+[ 1193s]    true col, net ES                 BVP  -87.3 dB
+[ 1197s]    all net, true wedge              BVP  -71.6 dB
+[ 1200s]    all net                          BVP  -71.9 dB
+[ 1236s] == star5_r0.6 1000 Hz  delta 3.4 cm  |  net ES offset err rms 1.36 max 19.1 mm  (B true 1546 net 1555)  |  net col err rms 0.012 max 0.19 mm  normal rms 0.11 max 2.4 deg
+[ 1243s]    all true                         BVP  -77.5 dB
+[ 1251s]    net col+normal, true ES          BVP  -64.4 dB
+[ 1259s]    net col, true normal, true ES    BVP  -65.9 dB
+[ 1267s]    true col, net ES                 BVP  -77.5 dB
+[ 1274s]    all net, true wedge              BVP  -64.4 dB
+[ 1282s]    all net                          BVP  -64.5 dB
+[ 1282s] DECOMP DONE

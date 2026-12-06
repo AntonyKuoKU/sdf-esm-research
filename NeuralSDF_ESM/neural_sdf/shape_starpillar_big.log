@@ -1,0 +1,12 @@
+[starpillar_r0.45_a0.04_0.0] FEM ndof=313283; variants=['true', 'csg-only', 'pure-igr', 'hybrid-band']
+  true               zero-set 0.000/0.00 mm  normal 0.00/0.0 deg  wedge=0 corners=[]  offset 0.00mm  BVP  -35.84 dB  est  -34.13 dB  [feature: 0.00/0.00mm  corner: 0.00/0.00mm  rest: 0.00/0.00mm]
+  csg-only           zero-set 0.000/0.00 mm  normal 0.00/0.0 deg  wedge=0 corners=[]  offset 0.00mm  BVP   -6.25 dB  est   -9.29 dB  [corner: 0.00/0.00mm  rest: 0.00/0.00mm]
+[train] pure-igr (width 128, no PE)
+  pure-igr@1000      zero-set 23.674/50.24 mm  normal 2.99/24.5 deg  wedge=0 corners=[]  offset 23.63mm  BVP   -0.58 dB  est   -5.00 dB  [feature: 24.19/50.24mm  corner: 25.56/50.24mm  rest: 0.57/0.93mm]
+  pure-igr@3000      zero-set 13.566/24.91 mm  normal 0.99/6.2 deg  wedge=0 corners=[]  offset 14.16mm  BVP   -5.60 dB  est   -9.32 dB  [feature: 13.77/24.91mm  corner: 15.11/24.91mm  rest: 0.58/0.98mm]
+  pure-igr@8000      zero-set 0.169/0.95 mm  normal 0.28/2.2 deg  wedge=0 corners=[]  offset 2.53mm  BVP  -34.44 dB  est  -33.56 dB  [feature: 0.13/0.36mm  corner: 0.31/0.95mm  rest: 0.15/0.41mm]
+[train] hybrid-band (gated residual, band 0.1 m, pe 5)
+  hybrid-band@1000   zero-set 62.595/411.43 mm  normal 17.31/162.9 deg  wedge=14 corners=[(0.349, 3.729, 253.1), (0.384, 3.712, 251.3), (0.395, 3.759, 245.9), (2.185, 5.647, 255.7), (2.324, 5.632, 247.2), (2.207, 5.686, 226.0), (2.289, 5.6, 221.7)]  offset 11.40mm  BVP   -3.35 dB  est   -8.87 dB  [feature: 102.72/411.43mm  corner: 0.55/1.46mm  rest: 0.46/0.99mm]
+  hybrid-band@3000   zero-set 60.977/438.47 mm  normal 17.06/169.2 deg  wedge=14 corners=[(0.433, 3.708, 245.8), (0.422, 3.763, 240.1), (0.384, 3.695, 239.5), (0.366, 3.738, 220.8), (2.235, 5.682, 251.4), (2.296, 5.647, 241.0), (2.219, 5.639, 222.7)]  offset 8.50mm  BVP   -3.69 dB  est   -9.56 dB  [feature: 154.44/438.47mm  corner: 0.32/0.65mm  rest: 0.39/0.99mm]
+  hybrid-band@8000   zero-set 68.557/451.10 mm  normal 18.31/168.5 deg  wedge=14 corners=[(0.381, 3.704, 242.9), (0.414, 3.772, 239.1), (0.441, 3.728, 228.2), (0.371, 3.736, 209.9), (2.237, 5.679, 242.5), (2.302, 5.649, 232.7), (2.229, 5.61, 232.6)]  offset 8.09mm  BVP   -4.08 dB  est  -10.64 dB  [feature: 175.82/451.10mm  corner: 0.10/0.48mm  rest: 0.01/0.04mm]
+ALL DONE

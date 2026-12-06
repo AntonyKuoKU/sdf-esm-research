@@ -1,0 +1,10 @@
+[curved_bow-0.15_amp0.08] FEM ndof=415369; variants=['pure-igr', 'hybrid-band']
+[train] pure-igr (width 128, no PE)
+  pure-igr@1000      zero-set 33.183/74.65 mm  normal 3.13/20.4 deg  wedge=0 corners=[]  offset 33.73mm  BVP    0.52 dB  est   -4.53 dB  [feature: 33.23/74.65mm  corner: 44.63/74.65mm  rest: 14.42/14.42mm]
+  pure-igr@3000      zero-set 15.053/42.54 mm  normal 1.07/9.1 deg  wedge=0 corners=[]  offset 15.55mm  BVP   -6.29 dB  est  -10.21 dB  [feature: 15.17/42.54mm  corner: 19.33/42.54mm  rest: 5.75/12.44mm]
+  pure-igr@8000      zero-set 0.140/0.53 mm  normal 0.26/3.2 deg  wedge=0 corners=[]  offset 1.42mm  BVP  -38.80 dB  est  -33.63 dB  [feature: 0.12/0.49mm  corner: 0.25/0.53mm  rest: 0.20/0.31mm]
+[train] hybrid-band (gated residual, band 0.1 m, pe 5)
+  hybrid-band@1000   zero-set 1.154/4.68 mm  normal 0.26/2.4 deg  wedge=0 corners=[]  offset 1.38mm  BVP  -24.26 dB  est  -27.86 dB  [feature: 1.14/2.64mm  corner: 1.24/4.68mm  rest: 0.32/0.37mm]
+  hybrid-band@3000   zero-set 0.516/4.68 mm  normal 0.24/2.5 deg  wedge=0 corners=[]  offset 0.74mm  BVP  -31.09 dB  est  -32.81 dB  [feature: 0.36/0.96mm  corner: 1.19/4.68mm  rest: 0.22/0.28mm]
+  hybrid-band@8000   zero-set 0.392/4.72 mm  normal 0.24/2.4 deg  wedge=0 corners=[]  offset 0.57mm  BVP  -33.15 dB  est  -33.59 dB  [feature: 0.06/0.60mm  corner: 1.18/4.72mm  rest: 0.00/0.00mm]
+ALL DONE

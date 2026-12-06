@@ -1,0 +1,411 @@
+  [lroom] analytic       zero-set rms/max 0.000/0.000 mm  offset rms 0.000 mm  normal rms/max 0.00/0.00 deg  wedge=2 corners=[(2.0, 3.0, 270.0)]  BVP  -47.39 dB  est median  -35.92 dB  (sdf rms 0.00 mm, eik 0.000)
+[lroom] training neural SDF, mode=sdf, width=256, iters=8000, lr=0.0005
+  it      1 loss 3.2703e+00 surf 558.049mm norm 6.332e-01 eik 6.953e-02 [0s]
+  [lroom] sdf_w256@100   zero-set rms/max 36.126/102.690 mm  offset rms 46.030 mm  normal rms/max 11.32/54.22 deg  wedge=0 corners=[]  BVP   -0.34 dB  est median   -4.03 dB  (sdf rms 90.71 mm, eik 0.286)
+  [lroom] sdf_w256@100+oc zero-set rms/max 36.126/102.690 mm  offset rms 46.030 mm  normal rms/max 11.32/54.22 deg  wedge=2 corners=[]  BVP   -0.28 dB  est median   -3.74 dB  (sdf rms 90.71 mm, eik 0.286)
+  [lroom] sdf_w256@300   zero-set rms/max 23.892/74.103 mm  offset rms 28.877 mm  normal rms/max 8.57/56.54 deg  wedge=0 corners=[]  BVP   -1.34 dB  est median   -5.09 dB  (sdf rms 55.19 mm, eik 0.229)
+  [lroom] sdf_w256@300+oc zero-set rms/max 23.892/74.103 mm  offset rms 28.877 mm  normal rms/max 8.57/56.54 deg  wedge=2 corners=[]  BVP   -1.05 dB  est median   -4.93 dB  (sdf rms 55.19 mm, eik 0.229)
+  it    500 loss 1.7303e-01 surf 20.350mm norm 6.332e-02 eik 2.188e-02 [41s]
+  it   1000 loss 1.2624e-01 surf 17.249mm norm 3.984e-02 eik 1.268e-02 [59s]
+  [lroom] sdf_w256@1000  zero-set rms/max 11.135/35.222 mm  offset rms 11.660 mm  normal rms/max 5.33/47.20 deg  wedge=0 corners=[]  BVP   -6.21 dB  est median   -9.97 dB  (sdf rms 21.91 mm, eik 0.167)
+  [lroom] sdf_w256@1000+oc zero-set rms/max 11.135/35.222 mm  offset rms 11.660 mm  normal rms/max 5.33/47.20 deg  wedge=2 corners=[]  BVP   -4.52 dB  est median   -9.74 dB  (sdf rms 21.91 mm, eik 0.167)
+  it   1500 loss 1.2292e-01 surf 18.264mm norm 3.456e-02 eik 1.053e-02 [90s]
+  it   2000 loss 6.7127e-02 surf 7.884mm norm 2.583e-02 eik 8.228e-03 [111s]
+  it   2500 loss 6.6138e-02 surf 7.450mm norm 2.664e-02 eik 9.232e-03 [134s]
+  it   3000 loss 8.9515e-02 surf 13.176mm norm 2.181e-02 eik 7.637e-03 [158s]
+  [lroom] sdf_w256@3000  zero-set rms/max 6.869/19.433 mm  offset rms 7.103 mm  normal rms/max 2.12/17.06 deg  wedge=2 corners=[(2.024, 3.017, 219.9)]  BVP  -10.84 dB  est median  -14.80 dB  (sdf rms 11.49 mm, eik 0.121)
+  [lroom] sdf_w256@3000+oc zero-set rms/max 6.869/19.433 mm  offset rms 7.103 mm  normal rms/max 2.12/17.06 deg  wedge=2 corners=[(2.024, 3.017, 219.9)]  BVP  -10.73 dB  est median  -14.62 dB  (sdf rms 11.49 mm, eik 0.121)
+  it   3500 loss 7.4475e-02 surf 10.419mm norm 2.222e-02 eik 5.283e-03 [197s]
+  it   4000 loss 4.5627e-02 surf 5.370mm norm 1.743e-02 eik 5.286e-03 [220s]
+  it   4500 loss 5.8021e-02 surf 7.938mm norm 1.809e-02 eik 4.505e-03 [242s]
+  it   5000 loss 2.8586e-02 surf 2.893mm norm 1.170e-02 eik 6.113e-03 [267s]
+  it   5500 loss 3.5891e-02 surf 4.436mm norm 1.118e-02 eik 5.742e-03 [289s]
+  it   6000 loss 2.2977e-02 surf 2.022mm norm 9.607e-03 eik 4.182e-03 [311s]
+  it   6500 loss 2.1675e-02 surf 1.569mm norm 1.021e-02 eik 3.938e-03 [332s]
+  it   7000 loss 2.0043e-02 surf 0.885mm norm 1.100e-02 eik 4.710e-03 [354s]
+  it   7500 loss 1.7040e-02 surf 0.272mm norm 1.131e-02 eik 4.383e-03 [376s]
+  it   8000 loss 1.7145e-02 surf 0.237mm norm 1.130e-02 eik 4.913e-03 [397s]
+  [lroom] sdf_w256@8000  zero-set rms/max 0.224/1.455 mm  offset rms 1.391 mm  normal rms/max 1.12/10.60 deg  wedge=2 corners=[(2.023, 3.025, 221.6)]  BVP  -29.32 dB  est median  -31.32 dB  (sdf rms 7.31 mm, eik 0.102)
+  [lroom] sdf_w256@8000+oc zero-set rms/max 0.224/1.455 mm  offset rms 1.391 mm  normal rms/max 1.12/10.60 deg  wedge=2 corners=[(2.023, 3.025, 221.6)]  BVP  -25.28 dB  est median  -28.13 dB  (sdf rms 7.31 mm, eik 0.102)
+[lroom] training neural SDF, mode=sdf, width=128, iters=8000, lr=0.0005
+  it      1 loss 3.3694e+00 surf 585.525mm norm 6.303e-01 eik 7.481e-02 [0s]
+  [lroom] sdf_w128@100   zero-set rms/max 22.588/110.773 mm  offset rms 39.266 mm  normal rms/max 11.07/60.03 deg  wedge=0 corners=[]  BVP   -3.70 dB  est median   -7.80 dB  (sdf rms 88.30 mm, eik 0.287)
+  [lroom] sdf_w128@100+oc zero-set rms/max 22.588/110.773 mm  offset rms 39.266 mm  normal rms/max 11.07/60.03 deg  wedge=2 corners=[]  BVP   -3.43 dB  est median   -7.35 dB  (sdf rms 88.30 mm, eik 0.287)
+  [lroom] sdf_w128@300   zero-set rms/max 31.573/70.598 mm  offset rms 35.629 mm  normal rms/max 8.45/51.44 deg  wedge=0 corners=[]  BVP    0.74 dB  est median   -3.51 dB  (sdf rms 44.89 mm, eik 0.226)
+  [lroom] sdf_w128@300+oc zero-set rms/max 31.573/70.598 mm  offset rms 35.629 mm  normal rms/max 8.45/51.44 deg  wedge=2 corners=[]  BVP    1.04 dB  est median   -2.64 dB  (sdf rms 44.89 mm, eik 0.226)
+  it    500 loss 1.9507e-01 surf 23.931mm norm 6.437e-02 eik 2.164e-02 [28s]
+  it   1000 loss 1.0711e-01 surf 11.683mm norm 4.438e-02 eik 1.471e-02 [38s]
+  [lroom] sdf_w128@1000  zero-set rms/max 13.542/44.426 mm  offset rms 14.866 mm  normal rms/max 6.01/52.65 deg  wedge=0 corners=[]  BVP   -5.86 dB  est median   -8.84 dB  (sdf rms 25.17 mm, eik 0.173)
+  [lroom] sdf_w128@1000+oc zero-set rms/max 13.542/44.426 mm  offset rms 14.866 mm  normal rms/max 6.01/52.65 deg  wedge=2 corners=[]  BVP   -4.91 dB  est median   -8.95 dB  (sdf rms 25.17 mm, eik 0.173)
+  it   1500 loss 8.6988e-02 surf 9.355mm norm 3.571e-02 eik 1.216e-02 [57s]
+  it   2000 loss 9.1972e-02 surf 12.123mm norm 2.944e-02 eik 1.022e-02 [67s]
+  it   2500 loss 5.5641e-02 surf 4.415mm norm 2.709e-02 eik 1.076e-02 [77s]
+  it   3000 loss 5.7616e-02 surf 6.621mm norm 2.063e-02 eik 9.359e-03 [87s]
+  [lroom] sdf_w128@3000  zero-set rms/max 5.328/16.679 mm  offset rms 5.792 mm  normal rms/max 2.53/21.14 deg  wedge=2 corners=[(2.019, 3.019, 225.6)]  BVP  -12.35 dB  est median  -16.66 dB  (sdf rms 13.26 mm, eik 0.133)
+  [lroom] sdf_w128@3000+oc zero-set rms/max 5.328/16.679 mm  offset rms 5.792 mm  normal rms/max 2.53/21.14 deg  wedge=2 corners=[(2.019, 3.019, 225.6)]  BVP  -12.15 dB  est median  -16.48 dB  (sdf rms 13.26 mm, eik 0.133)
+  it   3500 loss 6.0979e-02 surf 7.582mm norm 2.201e-02 eik 6.801e-03 [108s]
+  it   4000 loss 5.2015e-02 surf 6.459mm norm 1.655e-02 eik 6.793e-03 [119s]
+  it   4500 loss 3.5641e-02 surf 3.340mm norm 1.556e-02 eik 5.624e-03 [129s]
+  it   5000 loss 3.1287e-02 surf 3.293mm norm 1.127e-02 eik 7.647e-03 [139s]
+  it   5500 loss 3.1426e-02 surf 2.934mm norm 1.209e-02 eik 7.101e-03 [149s]
+  it   6000 loss 2.5577e-02 surf 2.132mm norm 1.045e-02 eik 5.133e-03 [159s]
+  it   6500 loss 2.1075e-02 surf 1.162mm norm 1.056e-02 eik 5.066e-03 [171s]
+  it   7000 loss 1.9720e-02 surf 0.435mm norm 1.163e-02 eik 5.880e-03 [186s]
+  it   7500 loss 1.8551e-02 surf 0.235mm norm 1.214e-02 eik 5.314e-03 [201s]
+  it   8000 loss 1.8355e-02 surf 0.193mm norm 1.175e-02 eik 6.091e-03 [212s]
+  [lroom] sdf_w128@8000  zero-set rms/max 0.302/3.941 mm  offset rms 1.488 mm  normal rms/max 1.15/12.94 deg  wedge=2 corners=[(2.014, 3.017, 242.5)]  BVP  -26.67 dB  est median  -30.60 dB  (sdf rms 8.71 mm, eik 0.112)
+  [lroom] sdf_w128@8000+oc zero-set rms/max 0.302/3.941 mm  offset rms 1.488 mm  normal rms/max 1.15/12.94 deg  wedge=2 corners=[(2.014, 3.017, 242.5)]  BVP  -26.79 dB  est median  -30.62 dB  (sdf rms 8.71 mm, eik 0.112)
+[lroom] training neural SDF, mode=sdf, width=64, iters=8000, lr=0.0005
+  it      1 loss 7.2228e+00 surf 1340.750mm norm 9.574e-01 eik 2.344e-01 [0s]
+  [lroom] sdf_w64@100    zero-set rms/max 28.124/163.347 mm  offset rms 42.407 mm  normal rms/max 11.58/55.61 deg  wedge=0 corners=[]  BVP   -3.44 dB  est median   -7.18 dB  (sdf rms 117.43 mm, eik 0.312)
+  [lroom] sdf_w64@100+oc zero-set rms/max 28.124/163.347 mm  offset rms 42.407 mm  normal rms/max 11.58/55.61 deg  wedge=2 corners=[]  BVP   -2.84 dB  est median   -6.97 dB  (sdf rms 117.43 mm, eik 0.312)
+  [lroom] sdf_w64@300    zero-set rms/max 16.153/83.522 mm  offset rms 30.641 mm  normal rms/max 9.21/56.95 deg  wedge=0 corners=[]  BVP   -4.50 dB  est median   -8.26 dB  (sdf rms 62.60 mm, eik 0.244)
+  [lroom] sdf_w64@300+oc zero-set rms/max 16.153/83.522 mm  offset rms 30.641 mm  normal rms/max 9.21/56.95 deg  wedge=2 corners=[]  BVP   -2.51 dB  est median   -7.91 dB  (sdf rms 62.60 mm, eik 0.244)
+  it    500 loss 1.4557e-01 surf 9.194mm norm 8.035e-02 eik 2.635e-02 [22s]
+  it   1000 loss 9.2492e-02 surf 7.056mm norm 4.721e-02 eik 1.579e-02 [29s]
+  [lroom] sdf_w64@1000   zero-set rms/max 13.511/36.759 mm  offset rms 14.997 mm  normal rms/max 6.44/54.25 deg  wedge=0 corners=[]  BVP   -3.79 dB  est median   -8.29 dB  (sdf rms 25.82 mm, eik 0.178)
+  [lroom] sdf_w64@1000+oc zero-set rms/max 13.511/36.759 mm  offset rms 14.997 mm  normal rms/max 6.44/54.25 deg  wedge=2 corners=[]  BVP   -3.17 dB  est median   -8.31 dB  (sdf rms 25.82 mm, eik 0.178)
+  it   1500 loss 7.3850e-02 surf 5.448mm norm 3.787e-02 eik 1.303e-02 [49s]
+  it   2000 loss 6.5968e-02 surf 6.221mm norm 2.970e-02 eik 1.045e-02 [54s]
+  it   2500 loss 7.1320e-02 surf 7.128mm norm 3.109e-02 eik 1.173e-02 [62s]
+  it   3000 loss 5.5688e-02 surf 5.822mm norm 2.230e-02 eik 9.636e-03 [68s]
+  [lroom] sdf_w64@3000   zero-set rms/max 5.119/20.415 mm  offset rms 5.210 mm  normal rms/max 3.16/34.04 deg  wedge=2 corners=[(2.026, 3.02, 222.5)]  BVP  -11.40 dB  est median  -15.43 dB  (sdf rms 13.60 mm, eik 0.136)
+  [lroom] sdf_w64@3000+oc zero-set rms/max 5.119/20.415 mm  offset rms 5.210 mm  normal rms/max 3.16/34.04 deg  wedge=2 corners=[(2.026, 3.02, 222.5)]  BVP  -11.48 dB  est median  -15.45 dB  (sdf rms 13.60 mm, eik 0.136)
+  it   3500 loss 5.7098e-02 surf 6.097mm norm 2.332e-02 eik 7.412e-03 [83s]
+  it   4000 loss 4.0683e-02 surf 3.410mm norm 1.856e-02 eik 7.546e-03 [88s]
+  it   4500 loss 3.6610e-02 surf 2.419mm norm 1.976e-02 eik 6.716e-03 [94s]
+  it   5000 loss 3.8570e-02 surf 4.233mm norm 1.443e-02 eik 8.586e-03 [99s]
+  it   5500 loss 3.2217e-02 surf 2.367mm norm 1.485e-02 eik 7.981e-03 [105s]
+  it   6000 loss 2.3785e-02 surf 0.948mm norm 1.351e-02 eik 5.915e-03 [111s]
+  it   6500 loss 2.2479e-02 surf 0.503mm norm 1.397e-02 eik 5.853e-03 [117s]
+  it   7000 loss 2.4512e-02 surf 0.455mm norm 1.566e-02 eik 6.587e-03 [123s]
+  it   7500 loss 2.3313e-02 surf 0.347mm norm 1.562e-02 eik 6.424e-03 [129s]
+  it   8000 loss 2.3652e-02 surf 0.301mm norm 1.566e-02 eik 7.207e-03 [135s]
+  [lroom] sdf_w64@8000   zero-set rms/max 0.741/8.680 mm  offset rms 1.391 mm  normal rms/max 2.05/18.96 deg  wedge=2 corners=[(2.017, 3.022, 231.3)]  BVP  -21.42 dB  est median  -25.04 dB  (sdf rms 9.64 mm, eik 0.120)
+  [lroom] sdf_w64@8000+oc zero-set rms/max 0.741/8.680 mm  offset rms 1.391 mm  normal rms/max 2.05/18.96 deg  wedge=2 corners=[(2.017, 3.022, 231.3)]  BVP  -21.36 dB  est median  -24.93 dB  (sdf rms 9.64 mm, eik 0.120)
+[lroom] training neural SDF, mode=sdf, width=32, iters=8000, lr=0.0005
+  it      1 loss 6.3440e+00 surf 1139.356mm norm 9.830e-01 eik 2.780e-01 [0s]
+  [lroom] sdf_w32@100    zero-set rms/max 53.662/206.022 mm  offset rms 74.740 mm  normal rms/max 14.40/59.21 deg  wedge=0 corners=[]  BVP    0.80 dB  est median   -3.27 dB  (sdf rms 167.36 mm, eik 0.378)
+  [lroom] sdf_w32@100+oc zero-set rms/max 53.662/206.022 mm  offset rms 74.740 mm  normal rms/max 14.40/59.21 deg  wedge=2 corners=[]  BVP    0.81 dB  est median   -3.01 dB  (sdf rms 167.36 mm, eik 0.378)
+  [lroom] sdf_w32@300    zero-set rms/max 14.708/101.180 mm  offset rms 25.899 mm  normal rms/max 9.41/52.51 deg  wedge=0 corners=[]  BVP   -7.09 dB  est median  -10.89 dB  (sdf rms 70.90 mm, eik 0.264)
+  [lroom] sdf_w32@300+oc zero-set rms/max 14.708/101.180 mm  offset rms 25.899 mm  normal rms/max 9.41/52.51 deg  wedge=2 corners=[]  BVP   -6.73 dB  est median  -11.02 dB  (sdf rms 70.90 mm, eik 0.264)
+  it    500 loss 1.5587e-01 surf 6.545mm norm 9.331e-02 eik 3.428e-02 [18s]
+  it   1000 loss 9.6566e-02 surf 5.364mm norm 5.614e-02 eik 1.817e-02 [21s]
+  [lroom] sdf_w32@1000   zero-set rms/max 10.252/58.029 mm  offset rms 9.810 mm  normal rms/max 6.75/42.65 deg  wedge=0 corners=[]  BVP   -6.84 dB  est median  -10.97 dB  (sdf rms 31.04 mm, eik 0.190)
+  [lroom] sdf_w32@1000+oc zero-set rms/max 10.252/58.029 mm  offset rms 9.810 mm  normal rms/max 6.75/42.65 deg  wedge=2 corners=[]  BVP   -6.88 dB  est median  -11.03 dB  (sdf rms 31.04 mm, eik 0.190)
+  it   1500 loss 8.0165e-02 surf 4.566mm norm 4.585e-02 eik 1.555e-02 [31s]
+  it   2000 loss 6.6604e-02 surf 3.601mm norm 3.807e-02 eik 1.361e-02 [34s]
+  it   2500 loss 6.2376e-02 surf 2.627mm norm 3.781e-02 eik 1.390e-02 [37s]
+  it   3000 loss 5.1927e-02 surf 2.520mm norm 2.882e-02 eik 1.226e-02 [40s]
+  [lroom] sdf_w32@3000   zero-set rms/max 3.228/18.320 mm  offset rms 3.735 mm  normal rms/max 3.89/26.70 deg  wedge=2 corners=[(2.037, 3.023, 211.2)]  BVP  -14.49 dB  est median  -18.85 dB  (sdf rms 18.64 mm, eik 0.155)
+  [lroom] sdf_w32@3000+oc zero-set rms/max 3.228/18.320 mm  offset rms 3.735 mm  normal rms/max 3.89/26.70 deg  wedge=2 corners=[(2.037, 3.023, 211.2)]  BVP  -14.09 dB  est median  -18.32 dB  (sdf rms 18.64 mm, eik 0.155)
+  it   3500 loss 4.9940e-02 surf 2.516mm norm 2.803e-02 eik 1.024e-02 [51s]
+  it   4000 loss 5.0313e-02 surf 3.398mm norm 2.461e-02 eik 1.020e-02 [53s]
+  it   4500 loss 4.4093e-02 surf 1.715mm norm 2.648e-02 eik 9.223e-03 [57s]
+  it   5000 loss 3.7835e-02 surf 1.599mm norm 2.038e-02 eik 1.060e-02 [60s]
+  it   5500 loss 3.6981e-02 surf 1.180mm norm 2.121e-02 eik 1.109e-02 [63s]
+  it   6000 loss 3.4851e-02 surf 1.162mm norm 1.998e-02 eik 8.488e-03 [66s]
+  it   6500 loss 3.1002e-02 surf 0.475mm norm 1.901e-02 eik 9.261e-03 [69s]
+  it   7000 loss 3.5584e-02 surf 0.518mm norm 2.213e-02 eik 9.734e-03 [72s]
+  it   7500 loss 3.3887e-02 surf 0.468mm norm 2.227e-02 eik 9.948e-03 [75s]
+  it   8000 loss 3.3768e-02 surf 0.421mm norm 2.162e-02 eik 9.246e-03 [78s]
+  [lroom] sdf_w32@8000   zero-set rms/max 1.100/8.709 mm  offset rms 2.381 mm  normal rms/max 2.75/17.43 deg  wedge=2 corners=[(2.037, 3.012, 223.9)]  BVP  -18.84 dB  est median  -23.29 dB  (sdf rms 14.74 mm, eik 0.141)
+  [lroom] sdf_w32@8000+oc zero-set rms/max 1.100/8.709 mm  offset rms 2.381 mm  normal rms/max 2.75/17.43 deg  wedge=2 corners=[(2.037, 3.012, 223.9)]  BVP  -18.54 dB  est median  -22.93 dB  (sdf rms 14.74 mm, eik 0.141)
+[lroom] training neural SDF, mode=igr, width=256, iters=8000, lr=0.0005
+  it      1 loss 1.9824e+00 surf 558.049mm norm 6.332e-01 eik 6.953e-02 [0s]
+  [lroom] igr_w256@100   zero-set rms/max 71.293/208.179 mm  offset rms 66.020 mm  normal rms/max 11.13/54.85 deg  wedge=0 corners=[]  BVP    3.28 dB  est median   -1.04 dB  (sdf rms 116.17 mm, eik 0.282)
+  [lroom] igr_w256@100+oc zero-set rms/max 71.293/208.179 mm  offset rms 66.020 mm  normal rms/max 11.13/54.85 deg  wedge=2 corners=[]  BVP    3.24 dB  est median   -0.47 dB  (sdf rms 116.17 mm, eik 0.282)
+  [lroom] igr_w256@300   zero-set rms/max 33.980/74.139 mm  offset rms 34.957 mm  normal rms/max 7.80/65.64 deg  wedge=0 corners=[]  BVP    0.56 dB  est median   -3.11 dB  (sdf rms 72.02 mm, eik 0.245)
+  [lroom] igr_w256@300+oc zero-set rms/max 33.980/74.139 mm  offset rms 34.957 mm  normal rms/max 7.80/65.64 deg  wedge=2 corners=[]  BVP    0.80 dB  est median   -2.88 dB  (sdf rms 72.02 mm, eik 0.245)
+  it    500 loss 3.6562e-01 surf 30.732mm norm 6.156e-02 eik 2.415e-02 [51s]
+  it   1000 loss 3.6266e-01 surf 37.658mm norm 4.358e-02 eik 1.787e-02 [81s]
+  [lroom] igr_w256@1000  zero-set rms/max 30.931/63.941 mm  offset rms 32.557 mm  normal rms/max 4.26/50.61 deg  wedge=2 corners=[(2.078, 3.093, 210.9)]  BVP    0.68 dB  est median   -3.09 dB  (sdf rms 73.33 mm, eik 0.198)
+  [lroom] igr_w256@1000+oc zero-set rms/max 30.931/63.941 mm  offset rms 32.557 mm  normal rms/max 4.26/50.61 deg  wedge=2 corners=[(2.078, 3.093, 210.9)]  BVP    1.76 dB  est median   -2.86 dB  (sdf rms 73.33 mm, eik 0.198)
+  it   1500 loss 3.3245e-01 surf 22.002mm norm 3.646e-02 eik 1.505e-02 [131s]
+  it   2000 loss 3.2117e-01 surf 13.167mm norm 2.646e-02 eik 1.235e-02 [160s]
+  it   2500 loss 3.0327e-01 surf 10.280mm norm 2.746e-02 eik 1.155e-02 [191s]
+  it   3000 loss 3.1366e-01 surf 11.406mm norm 1.744e-02 eik 7.333e-03 [223s]
+  [lroom] igr_w256@3000  zero-set rms/max 18.931/34.537 mm  offset rms 20.430 mm  normal rms/max 1.22/12.82 deg  wedge=2 corners=[(2.05, 3.039, 221.6)]  BVP   -4.18 dB  est median   -8.13 dB  (sdf rms 51.79 mm, eik 0.136)
+  [lroom] igr_w256@3000+oc zero-set rms/max 18.931/34.537 mm  offset rms 20.430 mm  normal rms/max 1.22/12.82 deg  wedge=2 corners=[(2.05, 3.039, 221.6)]  BVP   -3.78 dB  est median   -7.78 dB  (sdf rms 51.79 mm, eik 0.136)
+  it   3500 loss 3.1225e-01 surf 12.690mm norm 1.995e-02 eik 6.881e-03 [264s]
+  it   4000 loss 2.8862e-01 surf 4.410mm norm 1.349e-02 eik 6.455e-03 [289s]
+  it   4500 loss 2.9213e-01 surf 7.209mm norm 1.644e-02 eik 7.594e-03 [314s]
+  it   5000 loss 2.8934e-01 surf 5.925mm norm 1.018e-02 eik 7.632e-03 [342s]
+  it   5500 loss 2.7786e-01 surf 2.907mm norm 8.822e-03 eik 6.838e-03 [368s]
+  it   6000 loss 2.7847e-01 surf 2.122mm norm 7.315e-03 eik 5.129e-03 [394s]
+  it   6500 loss 2.8024e-01 surf 1.822mm norm 8.709e-03 eik 5.616e-03 [419s]
+  it   7000 loss 2.7497e-01 surf 0.460mm norm 8.300e-03 eik 5.508e-03 [444s]
+  it   7500 loss 2.7903e-01 surf 0.337mm norm 8.397e-03 eik 5.745e-03 [469s]
+  it   8000 loss 2.7608e-01 surf 0.196mm norm 8.899e-03 eik 6.001e-03 [497s]
+  [lroom] igr_w256@8000  zero-set rms/max 0.189/1.049 mm  offset rms 1.628 mm  normal rms/max 0.58/7.24 deg  wedge=2 corners=[(2.02, 3.021, 230.3)]  BVP  -34.88 dB  est median  -33.80 dB  (sdf rms 36.87 mm, eik 0.112)
+  [lroom] igr_w256@8000+oc zero-set rms/max 0.189/1.049 mm  offset rms 1.628 mm  normal rms/max 0.58/7.24 deg  wedge=2 corners=[(2.02, 3.021, 230.3)]  BVP  -30.95 dB  est median  -32.09 dB  (sdf rms 36.87 mm, eik 0.112)
+[lroom] training neural SDF, mode=igr, width=128, iters=8000, lr=0.0005
+  it      1 loss 2.0327e+00 surf 585.525mm norm 6.303e-01 eik 7.481e-02 [0s]
+  [lroom] igr_w128@100   zero-set rms/max 33.866/109.504 mm  offset rms 45.045 mm  normal rms/max 10.97/63.34 deg  wedge=0 corners=[]  BVP   -2.83 dB  est median   -6.47 dB  (sdf rms 105.21 mm, eik 0.285)
+  [lroom] igr_w128@100+oc zero-set rms/max 33.866/109.504 mm  offset rms 45.045 mm  normal rms/max 10.97/63.34 deg  wedge=2 corners=[]  BVP   -2.61 dB  est median   -6.32 dB  (sdf rms 105.21 mm, eik 0.285)
+  [lroom] igr_w128@300   zero-set rms/max 31.561/98.554 mm  offset rms 32.392 mm  normal rms/max 7.62/43.11 deg  wedge=0 corners=[]  BVP    1.31 dB  est median   -3.15 dB  (sdf rms 78.66 mm, eik 0.237)
+  [lroom] igr_w128@300+oc zero-set rms/max 31.561/98.554 mm  offset rms 32.392 mm  normal rms/max 7.62/43.11 deg  wedge=2 corners=[]  BVP    1.72 dB  est median   -2.64 dB  (sdf rms 78.66 mm, eik 0.237)
+  it    500 loss 3.6287e-01 surf 27.129mm norm 5.715e-02 eik 2.351e-02 [32s]
+  it   1000 loss 3.3588e-01 surf 17.685mm norm 4.190e-02 eik 1.658e-02 [46s]
+  [lroom] igr_w128@1000  zero-set rms/max 24.692/66.501 mm  offset rms 25.478 mm  normal rms/max 4.70/48.67 deg  wedge=2 corners=[(2.036, 3.025, 209.6)]  BVP   -0.09 dB  est median   -4.29 dB  (sdf rms 67.68 mm, eik 0.190)
+  [lroom] igr_w128@1000+oc zero-set rms/max 24.692/66.501 mm  offset rms 25.478 mm  normal rms/max 4.70/48.67 deg  wedge=2 corners=[(2.036, 3.025, 209.6)]  BVP   -0.12 dB  est median   -4.32 dB  (sdf rms 67.68 mm, eik 0.190)
+  it   1500 loss 3.3095e-01 surf 17.264mm norm 3.477e-02 eik 1.489e-02 [70s]
+  it   2000 loss 3.0475e-01 surf 6.325mm norm 2.186e-02 eik 1.211e-02 [82s]
+  it   2500 loss 3.0972e-01 surf 13.959mm norm 2.695e-02 eik 1.254e-02 [96s]
+  it   3000 loss 3.1335e-01 surf 10.774mm norm 1.984e-02 eik 9.284e-03 [110s]
+  [lroom] igr_w128@3000  zero-set rms/max 15.823/30.048 mm  offset rms 17.038 mm  normal rms/max 1.50/13.68 deg  wedge=2 corners=[(2.04, 3.037, 236.9)]  BVP   -5.14 dB  est median   -8.89 dB  (sdf rms 49.17 mm, eik 0.147)
+  [lroom] igr_w128@3000+oc zero-set rms/max 15.823/30.048 mm  offset rms 17.038 mm  normal rms/max 1.50/13.68 deg  wedge=2 corners=[(2.04, 3.037, 236.9)]  BVP   -4.96 dB  est median   -8.92 dB  (sdf rms 49.17 mm, eik 0.147)
+  it   3500 loss 3.0074e-01 surf 8.715mm norm 1.724e-02 eik 8.072e-03 [134s]
+  it   4000 loss 2.9805e-01 surf 8.905mm norm 1.492e-02 eik 8.117e-03 [145s]
+  it   4500 loss 2.8383e-01 surf 5.404mm norm 1.373e-02 eik 8.059e-03 [156s]
+  it   5000 loss 2.8390e-01 surf 3.984mm norm 9.202e-03 eik 8.848e-03 [169s]
+  it   5500 loss 2.7826e-01 surf 2.551mm norm 8.998e-03 eik 7.789e-03 [181s]
+  it   6000 loss 2.7927e-01 surf 2.082mm norm 8.325e-03 eik 6.662e-03 [193s]
+  it   6500 loss 2.7798e-01 surf 1.233mm norm 8.599e-03 eik 7.045e-03 [204s]
+  it   7000 loss 2.7592e-01 surf 0.476mm norm 9.072e-03 eik 7.080e-03 [216s]
+  it   7500 loss 2.7995e-01 surf 0.265mm norm 9.376e-03 eik 6.995e-03 [228s]
+  it   8000 loss 2.7602e-01 surf 0.160mm norm 8.903e-03 eik 6.906e-03 [240s]
+  [lroom] igr_w128@8000  zero-set rms/max 0.185/1.211 mm  offset rms 1.630 mm  normal rms/max 0.54/5.19 deg  wedge=2 corners=[(2.013, 3.014, 246.9)]  BVP  -33.19 dB  est median  -33.73 dB  (sdf rms 35.87 mm, eik 0.125)
+  [lroom] igr_w128@8000+oc zero-set rms/max 0.185/1.211 mm  offset rms 1.630 mm  normal rms/max 0.54/5.19 deg  wedge=2 corners=[(2.013, 3.014, 246.9)]  BVP  -33.84 dB  est median  -34.37 dB  (sdf rms 35.87 mm, eik 0.125)
+[lroom] training neural SDF, mode=igr, width=64, iters=8000, lr=0.0005
+  it      1 loss 4.1360e+00 surf 1340.750mm norm 9.574e-01 eik 2.344e-01 [0s]
+  [lroom] igr_w64@100    zero-set rms/max 58.716/179.066 mm  offset rms 77.910 mm  normal rms/max 12.60/63.97 deg  wedge=0 corners=[]  BVP    2.59 dB  est median   -1.35 dB  (sdf rms 132.66 mm, eik 0.306)
+  [lroom] igr_w64@100+oc zero-set rms/max 58.716/179.066 mm  offset rms 77.910 mm  normal rms/max 12.60/63.97 deg  wedge=2 corners=[]  BVP    2.78 dB  est median   -0.99 dB  (sdf rms 132.66 mm, eik 0.306)
+  [lroom] igr_w64@300    zero-set rms/max 44.400/139.186 mm  offset rms 40.522 mm  normal rms/max 9.18/56.56 deg  wedge=0 corners=[]  BVP    0.88 dB  est median   -3.28 dB  (sdf rms 95.93 mm, eik 0.260)
+  [lroom] igr_w64@300+oc zero-set rms/max 44.400/139.186 mm  offset rms 40.522 mm  normal rms/max 9.18/56.56 deg  wedge=2 corners=[]  BVP    1.03 dB  est median   -3.22 dB  (sdf rms 95.93 mm, eik 0.260)
+  it    500 loss 3.7485e-01 surf 33.177mm norm 6.301e-02 eik 2.895e-02 [25s]
+  it   1000 loss 3.4287e-01 surf 23.789mm norm 4.337e-02 eik 2.259e-02 [31s]
+  [lroom] igr_w64@1000   zero-set rms/max 30.225/76.385 mm  offset rms 30.830 mm  normal rms/max 5.39/42.25 deg  wedge=2 corners=[(2.05, 3.017, 207.8)]  BVP    0.46 dB  est median   -3.41 dB  (sdf rms 90.25 mm, eik 0.220)
+  [lroom] igr_w64@1000+oc zero-set rms/max 30.225/76.385 mm  offset rms 30.830 mm  normal rms/max 5.39/42.25 deg  wedge=2 corners=[(2.05, 3.017, 207.8)]  BVP    0.42 dB  est median   -3.36 dB  (sdf rms 90.25 mm, eik 0.220)
+  it   1500 loss 3.1335e-01 surf 5.745mm norm 3.239e-02 eik 2.038e-02 [46s]
+  it   2000 loss 3.1794e-01 surf 9.750mm norm 2.876e-02 eik 1.821e-02 [51s]
+  it   2500 loss 3.0344e-01 surf 7.801mm norm 2.925e-02 eik 1.880e-02 [57s]
+  it   3000 loss 3.1243e-01 surf 8.635mm norm 2.165e-02 eik 1.432e-02 [64s]
+  [lroom] igr_w64@3000   zero-set rms/max 7.076/17.830 mm  offset rms 7.711 mm  normal rms/max 2.54/20.11 deg  wedge=2 corners=[(2.035, 3.026, 217.7)]  BVP  -10.54 dB  est median  -14.58 dB  (sdf rms 72.39 mm, eik 0.182)
+  [lroom] igr_w64@3000+oc zero-set rms/max 7.076/17.830 mm  offset rms 7.711 mm  normal rms/max 2.54/20.11 deg  wedge=2 corners=[(2.035, 3.026, 217.7)]  BVP  -10.51 dB  est median  -14.50 dB  (sdf rms 72.39 mm, eik 0.182)
+  it   3500 loss 3.0046e-01 surf 6.565mm norm 2.207e-02 eik 1.312e-02 [79s]
+  it   4000 loss 2.9872e-01 surf 5.493mm norm 1.976e-02 eik 1.431e-02 [85s]
+  it   4500 loss 2.8341e-01 surf 2.737mm norm 1.792e-02 eik 1.328e-02 [90s]
+  it   5000 loss 2.8731e-01 surf 3.400mm norm 1.279e-02 eik 1.517e-02 [96s]
+  it   5500 loss 2.8515e-01 surf 3.265mm norm 1.334e-02 eik 1.406e-02 [101s]
+  it   6000 loss 2.8181e-01 surf 1.010mm norm 1.210e-02 eik 1.233e-02 [107s]
+  it   6500 loss 2.8231e-01 surf 0.842mm norm 1.292e-02 eik 1.232e-02 [112s]
+  it   7000 loss 2.8203e-01 surf 0.671mm norm 1.417e-02 eik 1.278e-02 [118s]
+  it   7500 loss 2.8507e-01 surf 0.268mm norm 1.414e-02 eik 1.228e-02 [123s]
+  it   8000 loss 2.8264e-01 surf 0.265mm norm 1.456e-02 eik 1.321e-02 [129s]
+  [lroom] igr_w64@8000   zero-set rms/max 0.446/4.559 mm  offset rms 2.487 mm  normal rms/max 1.57/13.56 deg  wedge=2 corners=[(2.022, 3.024, 225.3)]  BVP  -24.84 dB  est median  -28.16 dB  (sdf rms 65.51 mm, eik 0.164)
+  [lroom] igr_w64@8000+oc zero-set rms/max 0.446/4.559 mm  offset rms 2.487 mm  normal rms/max 1.57/13.56 deg  wedge=2 corners=[(2.022, 3.024, 225.3)]  BVP  -23.76 dB  est median  -26.75 dB  (sdf rms 65.51 mm, eik 0.164)
+[lroom] training neural SDF, mode=igr, width=32, iters=8000, lr=0.0005
+  it      1 loss 3.6840e+00 surf 1139.356mm norm 9.830e-01 eik 2.780e-01 [0s]
+  [lroom] igr_w32@100    zero-set rms/max 82.270/288.609 mm  offset rms 103.112 mm  normal rms/max 14.91/65.19 deg  wedge=0 corners=[]  BVP    0.78 dB  est median   -2.50 dB  (sdf rms 196.03 mm, eik 0.360)
+  [lroom] igr_w32@100+oc zero-set rms/max 82.270/288.609 mm  offset rms 103.112 mm  normal rms/max 14.91/65.19 deg  wedge=2 corners=[]  BVP    1.19 dB  est median   -2.34 dB  (sdf rms 196.03 mm, eik 0.360)
+  [lroom] igr_w32@300    zero-set rms/max 37.497/122.796 mm  offset rms 51.466 mm  normal rms/max 9.50/62.32 deg  wedge=0 corners=[]  BVP   -0.15 dB  est median   -4.28 dB  (sdf rms 176.70 mm, eik 0.303)
+  [lroom] igr_w32@300+oc zero-set rms/max 37.497/122.796 mm  offset rms 51.466 mm  normal rms/max 9.50/62.32 deg  wedge=2 corners=[]  BVP    0.06 dB  est median   -4.11 dB  (sdf rms 176.70 mm, eik 0.303)
+  it    500 loss 3.6262e-01 surf 13.981mm norm 7.064e-02 eik 4.515e-02 [18s]
+  it   1000 loss 3.3244e-01 surf 9.782mm norm 4.717e-02 eik 3.794e-02 [22s]
+  [lroom] igr_w32@1000   zero-set rms/max 10.726/39.470 mm  offset rms 13.056 mm  normal rms/max 6.60/53.48 deg  wedge=2 corners=[(2.044, 3.038, 207.2)]  BVP   -6.31 dB  est median   -9.28 dB  (sdf rms 165.31 mm, eik 0.286)
+  [lroom] igr_w32@1000+oc zero-set rms/max 10.726/39.470 mm  offset rms 13.056 mm  normal rms/max 6.60/53.48 deg  wedge=2 corners=[(2.044, 3.038, 207.2)]  BVP   -5.45 dB  est median   -8.88 dB  (sdf rms 165.31 mm, eik 0.286)
+  it   1500 loss 3.2575e-01 surf 7.320mm norm 4.035e-02 eik 3.551e-02 [34s]
+  it   2000 loss 3.1614e-01 surf 4.903mm norm 3.438e-02 eik 2.943e-02 [38s]
+  it   2500 loss 3.0230e-01 surf 3.869mm norm 3.477e-02 eik 2.831e-02 [42s]
+  it   3000 loss 3.2176e-01 surf 8.890mm norm 2.837e-02 eik 2.270e-02 [46s]
+  [lroom] igr_w32@3000   zero-set rms/max 12.968/36.826 mm  offset rms 14.455 mm  normal rms/max 3.31/26.10 deg  wedge=2 corners=[(2.035, 3.028, 214.0)]  BVP   -5.07 dB  est median   -9.47 dB  (sdf rms 99.61 mm, eik 0.227)
+  [lroom] igr_w32@3000+oc zero-set rms/max 12.968/36.826 mm  offset rms 14.455 mm  normal rms/max 3.31/26.10 deg  wedge=2 corners=[(2.035, 3.028, 214.0)]  BVP   -5.09 dB  est median   -9.30 dB  (sdf rms 99.61 mm, eik 0.227)
+  it   3500 loss 3.0250e-01 surf 4.283mm norm 2.682e-02 eik 2.179e-02 [58s]
+  it   4000 loss 2.9767e-01 surf 2.950mm norm 2.296e-02 eik 2.378e-02 [62s]
+  it   4500 loss 2.8944e-01 surf 1.753mm norm 2.427e-02 eik 2.448e-02 [65s]
+  it   5000 loss 2.9186e-01 surf 2.727mm norm 1.836e-02 eik 2.400e-02 [69s]
+  it   5500 loss 2.8859e-01 surf 1.691mm norm 1.908e-02 eik 2.424e-02 [72s]
+  it   6000 loss 2.8836e-01 surf 1.302mm norm 1.688e-02 eik 2.136e-02 [76s]
+  it   6500 loss 2.8747e-01 surf 0.551mm norm 1.724e-02 eik 2.041e-02 [79s]
+  it   7000 loss 2.8774e-01 surf 0.459mm norm 1.907e-02 eik 2.183e-02 [83s]
+  it   7500 loss 2.9284e-01 surf 0.441mm norm 1.993e-02 eik 2.191e-02 [87s]
+  it   8000 loss 2.8975e-01 surf 0.386mm norm 1.988e-02 eik 2.269e-02 [91s]
+  [lroom] igr_w32@8000   zero-set rms/max 1.114/15.914 mm  offset rms 3.873 mm  normal rms/max 2.26/23.48 deg  wedge=2 corners=[(2.022, 3.025, 219.1)]  BVP  -22.17 dB  est median  -26.63 dB  (sdf rms 84.85 mm, eik 0.213)
+  [lroom] igr_w32@8000+oc zero-set rms/max 1.114/15.914 mm  offset rms 3.873 mm  normal rms/max 2.26/23.48 deg  wedge=2 corners=[(2.022, 3.025, 219.1)]  BVP  -20.73 dB  est median  -25.11 dB  (sdf rms 84.85 mm, eik 0.213)
+  [pillar] analytic       zero-set rms/max 0.000/0.000 mm  offset rms 0.000 mm  normal rms/max 0.00/0.00 deg  wedge=0 corners=[]  BVP  -44.85 dB  est median  -34.81 dB  (sdf rms 0.00 mm, eik 0.002)
+[pillar] training neural SDF, mode=sdf, width=256, iters=8000, lr=0.0005
+  it      1 loss 3.4433e+00 surf 628.058mm norm 5.391e-01 eik 5.232e-02 [0s]
+  [pillar] sdf_w256@100   zero-set rms/max 21.891/91.233 mm  offset rms 23.669 mm  normal rms/max 8.19/46.45 deg  wedge=0 corners=[]  BVP   -5.19 dB  est median   -8.61 dB  (sdf rms 83.00 mm, eik 0.306)
+  [pillar] sdf_w256@300   zero-set rms/max 22.113/67.640 mm  offset rms 23.053 mm  normal rms/max 5.93/44.21 deg  wedge=0 corners=[]  BVP   -2.47 dB  est median   -6.12 dB  (sdf rms 54.43 mm, eik 0.260)
+  it    500 loss 1.0567e-01 surf 11.849mm norm 3.341e-02 eik 2.440e-02 [48s]
+  it   1000 loss 1.4561e-01 surf 23.155mm norm 3.112e-02 eik 1.591e-02 [85s]
+  [pillar] sdf_w256@1000  zero-set rms/max 29.550/52.598 mm  offset rms 31.334 mm  normal rms/max 3.86/50.53 deg  wedge=0 corners=[]  BVP    1.02 dB  est median   -2.95 dB  (sdf rms 34.73 mm, eik 0.199)
+  it   1500 loss 9.6004e-02 surf 14.588mm norm 2.180e-02 eik 1.388e-02 [132s]
+  it   2000 loss 6.2939e-02 surf 9.182mm norm 1.492e-02 eik 1.202e-02 [163s]
+  it   2500 loss 9.4084e-02 surf 15.934mm norm 1.633e-02 eik 1.120e-02 [192s]
+  it   3000 loss 7.9287e-02 surf 12.877mm norm 1.696e-02 eik 9.495e-03 [221s]
+  [pillar] sdf_w256@3000  zero-set rms/max 5.812/11.710 mm  offset rms 6.910 mm  normal rms/max 0.98/9.49 deg  wedge=0 corners=[]  BVP  -11.84 dB  est median  -16.15 dB  (sdf rms 13.25 mm, eik 0.150)
+  it   3500 loss 4.7350e-02 surf 6.865mm norm 1.200e-02 eik 9.144e-03 [259s]
+  it   4000 loss 4.9896e-02 surf 7.813mm norm 8.917e-03 eik 9.047e-03 [286s]
+  it   4500 loss 3.3220e-02 surf 3.911mm norm 1.060e-02 eik 8.852e-03 [313s]
+  it   5000 loss 3.4518e-02 surf 4.751mm norm 8.145e-03 eik 7.992e-03 [341s]
+  it   5500 loss 2.6423e-02 surf 3.650mm norm 5.390e-03 eik 7.817e-03 [372s]
+  it   6000 loss 2.0329e-02 surf 1.752mm norm 7.492e-03 eik 7.250e-03 [400s]
+  it   6500 loss 2.0711e-02 surf 2.392mm norm 5.831e-03 eik 6.447e-03 [433s]
+  it   7000 loss 1.0512e-02 surf 0.445mm norm 3.691e-03 eik 6.668e-03 [461s]
+  it   7500 loss 1.2290e-02 surf 0.301mm norm 5.730e-03 eik 7.568e-03 [489s]
+  it   8000 loss 8.1851e-03 surf 0.081mm norm 2.848e-03 eik 7.335e-03 [517s]
+  [pillar] sdf_w256@8000  zero-set rms/max 0.122/0.921 mm  offset rms 1.499 mm  normal rms/max 0.32/3.92 deg  wedge=0 corners=[]  BVP  -39.43 dB  est median  -34.40 dB  (sdf rms 8.86 mm, eik 0.127)
+[pillar] training neural SDF, mode=sdf, width=128, iters=8000, lr=0.0005
+  it      1 loss 3.2841e+00 surf 585.825mm norm 5.972e-01 eik 5.219e-02 [0s]
+  [pillar] sdf_w128@100   zero-set rms/max 30.836/121.137 mm  offset rms 37.825 mm  normal rms/max 9.74/48.92 deg  wedge=0 corners=[]  BVP   -1.17 dB  est median   -5.12 dB  (sdf rms 112.44 mm, eik 0.337)
+  [pillar] sdf_w128@300   zero-set rms/max 32.529/95.624 mm  offset rms 34.229 mm  normal rms/max 6.00/41.17 deg  wedge=0 corners=[]  BVP    2.03 dB  est median   -3.21 dB  (sdf rms 58.27 mm, eik 0.249)
+  it    500 loss 1.5329e-01 surf 21.641mm norm 4.299e-02 eik 2.503e-02 [25s]
+  it   1000 loss 1.0301e-01 surf 13.456mm norm 2.726e-02 eik 1.640e-02 [36s]
+  [pillar] sdf_w128@1000  zero-set rms/max 13.853/53.217 mm  offset rms 13.460 mm  normal rms/max 4.06/39.28 deg  wedge=0 corners=[]  BVP   -6.24 dB  est median   -9.61 dB  (sdf rms 29.59 mm, eik 0.203)
+  it   1500 loss 1.5145e-01 surf 25.964mm norm 2.647e-02 eik 1.561e-02 [56s]
+  it   2000 loss 7.6637e-02 surf 12.074mm norm 1.645e-02 eik 1.343e-02 [68s]
+  it   2500 loss 6.9855e-02 surf 10.592mm norm 1.482e-02 eik 1.228e-02 [82s]
+  it   3000 loss 6.1148e-02 surf 8.570mm norm 1.499e-02 eik 1.039e-02 [95s]
+  [pillar] sdf_w128@3000  zero-set rms/max 10.283/17.422 mm  offset rms 11.228 mm  normal rms/max 1.45/10.77 deg  wedge=0 corners=[]  BVP   -7.48 dB  est median  -11.38 dB  (sdf rms 16.43 mm, eik 0.155)
+  it   3500 loss 5.0858e-02 surf 7.084mm norm 1.367e-02 eik 9.644e-03 [117s]
+  it   4000 loss 4.2607e-02 surf 6.039mm norm 9.374e-03 eik 9.797e-03 [131s]
+  it   4500 loss 2.9006e-02 surf 2.839mm norm 1.072e-02 eik 9.344e-03 [144s]
+  it   5000 loss 2.5319e-02 surf 2.579mm norm 8.681e-03 eik 8.521e-03 [158s]
+  it   5500 loss 2.6499e-02 surf 3.413mm norm 6.158e-03 eik 8.552e-03 [172s]
+  it   6000 loss 1.9083e-02 surf 0.989mm norm 8.730e-03 eik 7.768e-03 [185s]
+  it   6500 loss 1.7152e-02 surf 1.187mm norm 6.453e-03 eik 7.457e-03 [198s]
+  it   7000 loss 1.1842e-02 surf 0.440mm norm 4.217e-03 eik 7.776e-03 [211s]
+  it   7500 loss 1.4744e-02 surf 0.339mm norm 7.212e-03 eik 8.238e-03 [224s]
+  it   8000 loss 1.0612e-02 surf 0.111mm norm 4.074e-03 eik 8.684e-03 [237s]
+  [pillar] sdf_w128@8000  zero-set rms/max 0.124/0.861 mm  offset rms 1.555 mm  normal rms/max 0.57/5.10 deg  wedge=0 corners=[]  BVP  -34.02 dB  est median  -32.93 dB  (sdf rms 10.06 mm, eik 0.134)
+[pillar] training neural SDF, mode=sdf, width=64, iters=8000, lr=0.0005
+  it      1 loss 6.3881e+00 surf 1224.910mm norm 8.505e-01 eik 2.060e-01 [0s]
+  [pillar] sdf_w64@100    zero-set rms/max 33.775/101.063 mm  offset rms 96.342 mm  normal rms/max 9.04/58.34 deg  wedge=0 corners=[]  BVP   -1.31 dB  est median   -5.20 dB  (sdf rms 183.47 mm, eik 0.447)
+  [pillar] sdf_w64@300    zero-set rms/max 13.614/69.270 mm  offset rms 13.873 mm  normal rms/max 6.38/48.40 deg  wedge=0 corners=[]  BVP   -4.94 dB  est median   -9.78 dB  (sdf rms 51.80 mm, eik 0.246)
+  it    500 loss 8.6649e-02 surf 5.992mm norm 3.956e-02 eik 2.334e-02 [19s]
+  it   1000 loss 7.5249e-02 surf 7.826mm norm 2.691e-02 eik 1.608e-02 [25s]
+  [pillar] sdf_w64@1000   zero-set rms/max 7.835/39.470 mm  offset rms 8.146 mm  normal rms/max 4.37/36.85 deg  wedge=0 corners=[]  BVP   -9.10 dB  est median  -12.74 dB  (sdf rms 28.13 mm, eik 0.200)
+  it   1500 loss 6.9758e-02 surf 7.732mm norm 2.483e-02 eik 1.575e-02 [38s]
+  it   2000 loss 5.0038e-02 surf 4.891mm norm 1.777e-02 eik 1.459e-02 [45s]
+  it   2500 loss 4.7988e-02 surf 4.607mm norm 1.753e-02 eik 1.421e-02 [51s]
+  it   3000 loss 5.2448e-02 surf 5.837mm norm 1.825e-02 eik 1.199e-02 [57s]
+  [pillar] sdf_w64@3000   zero-set rms/max 7.122/24.369 mm  offset rms 7.503 mm  normal rms/max 2.63/31.21 deg  wedge=0 corners=[]  BVP  -12.23 dB  est median  -16.13 dB  (sdf rms 17.05 mm, eik 0.165)
+  it   3500 loss 5.1074e-02 surf 6.657mm norm 1.494e-02 eik 1.095e-02 [70s]
+  it   4000 loss 3.6162e-02 surf 3.868mm norm 1.020e-02 eik 1.176e-02 [77s]
+  it   4500 loss 3.9551e-02 surf 4.556mm norm 1.350e-02 eik 1.050e-02 [84s]
+  it   5000 loss 2.6677e-02 surf 2.039mm norm 1.076e-02 eik 9.812e-03 [92s]
+  it   5500 loss 2.1611e-02 surf 1.600mm norm 7.656e-03 eik 1.013e-02 [99s]
+  it   6000 loss 2.5310e-02 surf 1.490mm norm 1.134e-02 eik 9.046e-03 [105s]
+  it   6500 loss 1.8201e-02 surf 0.673mm norm 8.374e-03 eik 8.685e-03 [111s]
+  it   7000 loss 1.5340e-02 surf 0.223mm norm 6.634e-03 eik 9.445e-03 [118s]
+  it   7500 loss 1.8624e-02 surf 0.186mm norm 1.004e-02 eik 9.536e-03 [124s]
+  it   8000 loss 1.4172e-02 surf 0.118mm norm 6.134e-03 eik 1.035e-02 [130s]
+  [pillar] sdf_w64@8000   zero-set rms/max 0.382/5.184 mm  offset rms 1.841 mm  normal rms/max 1.13/13.33 deg  wedge=0 corners=[]  BVP  -28.86 dB  est median  -31.32 dB  (sdf rms 12.50 mm, eik 0.145)
+[pillar] training neural SDF, mode=sdf, width=32, iters=8000, lr=0.0005
+  it      1 loss 5.2723e+00 surf 959.937mm norm 7.985e-01 eik 2.437e-01 [0s]
+  [pillar] sdf_w32@100    zero-set rms/max 35.638/190.451 mm  offset rms 54.525 mm  normal rms/max 10.75/50.30 deg  wedge=0 corners=[]  BVP   -1.28 dB  est median   -4.87 dB  (sdf rms 211.53 mm, eik 0.416)
+  [pillar] sdf_w32@300    zero-set rms/max 7.689/49.965 mm  offset rms 10.560 mm  normal rms/max 5.78/38.42 deg  wedge=0 corners=[]  BVP  -10.05 dB  est median  -13.67 dB  (sdf rms 59.29 mm, eik 0.262)
+  it    500 loss 9.3563e-02 surf 6.035mm norm 4.314e-02 eik 2.551e-02 [15s]
+  it   1000 loss 8.4584e-02 surf 9.146mm norm 2.897e-02 eik 1.702e-02 [21s]
+  [pillar] sdf_w32@1000   zero-set rms/max 16.079/39.144 mm  offset rms 16.763 mm  normal rms/max 5.06/47.04 deg  wedge=0 corners=[]  BVP   -4.74 dB  est median   -8.91 dB  (sdf rms 30.61 mm, eik 0.208)
+  it   1500 loss 6.3550e-02 surf 5.441mm norm 2.605e-02 eik 1.685e-02 [34s]
+  it   2000 loss 4.4225e-02 surf 2.912mm norm 1.908e-02 eik 1.521e-02 [39s]
+  it   2500 loss 4.8890e-02 surf 4.300mm norm 1.910e-02 eik 1.476e-02 [42s]
+  it   3000 loss 4.4717e-02 surf 3.481mm norm 1.955e-02 eik 1.282e-02 [46s]
+  [pillar] sdf_w32@3000   zero-set rms/max 4.693/17.641 mm  offset rms 4.945 mm  normal rms/max 2.95/28.08 deg  wedge=0 corners=[]  BVP  -14.28 dB  est median  -18.21 dB  (sdf rms 17.64 mm, eik 0.170)
+  it   3500 loss 4.0476e-02 surf 3.461mm norm 1.620e-02 eik 1.179e-02 [56s]
+  it   4000 loss 3.4181e-02 surf 2.500mm norm 1.262e-02 eik 1.277e-02 [60s]
+  it   4500 loss 3.3642e-02 surf 1.840mm norm 1.684e-02 eik 1.168e-02 [66s]
+  it   5000 loss 2.8810e-02 surf 1.316mm norm 1.441e-02 eik 1.057e-02 [70s]
+  it   5500 loss 2.4426e-02 surf 0.792mm norm 1.155e-02 eik 1.143e-02 [74s]
+  it   6000 loss 2.7400e-02 surf 0.775mm norm 1.492e-02 eik 1.039e-02 [78s]
+  it   6500 loss 2.4495e-02 surf 0.698mm norm 1.296e-02 eik 1.047e-02 [82s]
+  it   7000 loss 2.0999e-02 surf 0.261mm norm 1.058e-02 eik 1.055e-02 [85s]
+  it   7500 loss 2.4634e-02 surf 0.327mm norm 1.401e-02 eik 1.104e-02 [89s]
+  it   8000 loss 2.0608e-02 surf 0.261mm norm 1.026e-02 eik 1.213e-02 [93s]
+  [pillar] sdf_w32@8000   zero-set rms/max 0.890/10.834 mm  offset rms 1.578 mm  normal rms/max 2.09/19.03 deg  wedge=0 corners=[]  BVP  -22.58 dB  est median  -26.06 dB  (sdf rms 14.20 mm, eik 0.153)
+[pillar] training neural SDF, mode=igr, width=256, iters=8000, lr=0.0005
+  it      1 loss 2.0409e+00 surf 628.058mm norm 5.391e-01 eik 5.232e-02 [0s]
+  [pillar] igr_w256@100   zero-set rms/max 68.600/206.272 mm  offset rms 63.212 mm  normal rms/max 8.06/50.23 deg  wedge=0 corners=[]  BVP    2.86 dB  est median   -1.18 dB  (sdf rms 109.34 mm, eik 0.311)
+  [pillar] igr_w256@300   zero-set rms/max 57.264/119.595 mm  offset rms 61.819 mm  normal rms/max 5.76/49.14 deg  wedge=0 corners=[]  BVP    1.74 dB  est median   -2.02 dB  (sdf rms 91.43 mm, eik 0.283)
+  it    500 loss 3.6418e-01 surf 36.715mm norm 4.994e-02 eik 3.457e-02 [49s]
+  it   1000 loss 3.4617e-01 surf 33.762mm norm 3.263e-02 eik 2.421e-02 [79s]
+  [pillar] igr_w256@1000  zero-set rms/max 40.693/83.056 mm  offset rms 42.985 mm  normal rms/max 2.45/24.61 deg  wedge=0 corners=[]  BVP    2.47 dB  est median   -1.96 dB  (sdf rms 75.82 mm, eik 0.243)
+  it   1500 loss 3.2263e-01 surf 18.677mm norm 2.379e-02 eik 2.403e-02 [118s]
+  it   2000 loss 3.2354e-01 surf 21.400mm norm 1.834e-02 eik 2.113e-02 [146s]
+  it   2500 loss 3.0574e-01 surf 17.744mm norm 1.720e-02 eik 1.823e-02 [174s]
+  it   3000 loss 3.1986e-01 surf 18.051mm norm 2.095e-02 eik 1.589e-02 [205s]
+  [pillar] igr_w256@3000  zero-set rms/max 20.834/61.915 mm  offset rms 24.001 mm  normal rms/max 0.61/5.12 deg  wedge=0 corners=[]  BVP   -3.86 dB  est median   -7.53 dB  (sdf rms 58.37 mm, eik 0.190)
+  it   3500 loss 3.1614e-01 surf 15.643mm norm 1.677e-02 eik 1.370e-02 [243s]
+  it   4000 loss 2.9488e-01 surf 8.533mm norm 9.408e-03 eik 1.421e-02 [274s]
+  it   4500 loss 2.8828e-01 surf 6.602mm norm 1.078e-02 eik 1.321e-02 [304s]
+  it   5000 loss 2.9092e-01 surf 5.479mm norm 8.450e-03 eik 1.183e-02 [333s]
+  it   5500 loss 2.7952e-01 surf 4.335mm norm 5.913e-03 eik 1.227e-02 [363s]
+  it   6000 loss 2.8222e-01 surf 2.075mm norm 6.411e-03 eik 1.024e-02 [392s]
+  it   6500 loss 2.7899e-01 surf 1.217mm norm 4.850e-03 eik 1.082e-02 [427s]
+  it   7000 loss 2.7711e-01 surf 0.972mm norm 3.248e-03 eik 1.068e-02 [458s]
+  it   7500 loss 2.8048e-01 surf 0.278mm norm 4.816e-03 eik 1.157e-02 [493s]
+  it   8000 loss 2.6837e-01 surf 0.082mm norm 2.311e-03 eik 1.272e-02 [522s]
+  [pillar] igr_w256@8000  zero-set rms/max 0.120/0.483 mm  offset rms 2.410 mm  normal rms/max 0.14/1.64 deg  wedge=0 corners=[]  BVP  -39.93 dB  est median  -34.35 dB  (sdf rms 38.00 mm, eik 0.163)
+[pillar] training neural SDF, mode=igr, width=128, iters=8000, lr=0.0005
+  it      1 loss 1.9977e+00 surf 585.825mm norm 5.972e-01 eik 5.219e-02 [0s]
+  [pillar] igr_w128@100   zero-set rms/max 39.042/139.047 mm  offset rms 38.810 mm  normal rms/max 7.36/43.18 deg  wedge=0 corners=[]  BVP    0.89 dB  est median   -3.34 dB  (sdf rms 87.09 mm, eik 0.297)
+  [pillar] igr_w128@300   zero-set rms/max 45.785/126.971 mm  offset rms 47.385 mm  normal rms/max 5.78/51.21 deg  wedge=0 corners=[]  BVP   -0.19 dB  est median   -3.80 dB  (sdf rms 82.46 mm, eik 0.272)
+  it    500 loss 3.4408e-01 surf 28.385mm norm 3.995e-02 eik 3.088e-02 [29s]
+  it   1000 loss 3.3101e-01 surf 23.831mm norm 2.716e-02 eik 2.203e-02 [44s]
+  [pillar] igr_w128@1000  zero-set rms/max 19.312/51.057 mm  offset rms 21.449 mm  normal rms/max 3.04/21.41 deg  wedge=0 corners=[]  BVP   -3.22 dB  est median   -7.11 dB  (sdf rms 67.02 mm, eik 0.233)
+  it   1500 loss 3.1095e-01 surf 9.587mm norm 2.091e-02 eik 2.300e-02 [63s]
+  it   2000 loss 3.2049e-01 surf 20.296mm norm 1.828e-02 eik 1.960e-02 [76s]
+  it   2500 loss 2.9705e-01 surf 10.496mm norm 1.315e-02 eik 1.902e-02 [89s]
+  it   3000 loss 2.9872e-01 surf 8.331mm norm 1.399e-02 eik 1.661e-02 [104s]
+  [pillar] igr_w128@3000  zero-set rms/max 11.306/34.363 mm  offset rms 13.283 mm  normal rms/max 0.88/8.49 deg  wedge=0 corners=[]  BVP   -7.01 dB  est median  -11.08 dB  (sdf rms 52.33 mm, eik 0.191)
+  it   3500 loss 3.1385e-01 surf 14.962mm norm 1.318e-02 eik 1.412e-02 [125s]
+  it   4000 loss 2.8746e-01 surf 4.909mm norm 8.498e-03 eik 1.459e-02 [140s]
+  it   4500 loss 2.8746e-01 surf 5.895mm norm 1.137e-02 eik 1.383e-02 [155s]
+  it   5000 loss 2.8638e-01 surf 3.068mm norm 8.955e-03 eik 1.214e-02 [169s]
+  it   5500 loss 2.7435e-01 surf 1.954mm norm 5.386e-03 eik 1.252e-02 [183s]
+  it   6000 loss 2.8063e-01 surf 1.023mm norm 7.445e-03 eik 1.092e-02 [198s]
+  it   6500 loss 2.8055e-01 surf 1.628mm norm 5.411e-03 eik 1.215e-02 [212s]
+  it   7000 loss 2.7700e-01 surf 0.686mm norm 3.394e-03 eik 1.160e-02 [226s]
+  it   7500 loss 2.8155e-01 surf 0.234mm norm 5.945e-03 eik 1.207e-02 [239s]
+  it   8000 loss 2.6929e-01 surf 0.112mm norm 3.147e-03 eik 1.309e-02 [252s]
+  [pillar] igr_w128@8000  zero-set rms/max 0.144/0.623 mm  offset rms 2.257 mm  normal rms/max 0.28/3.23 deg  wedge=0 corners=[]  BVP  -41.14 dB  est median  -34.72 dB  (sdf rms 39.58 mm, eik 0.167)
+[pillar] training neural SDF, mode=igr, width=64, iters=8000, lr=0.0005
+  it      1 loss 3.7707e+00 surf 1224.910mm norm 8.505e-01 eik 2.060e-01 [0s]
+  [pillar] igr_w64@100    zero-set rms/max 96.805/271.968 mm  offset rms 81.242 mm  normal rms/max 10.72/66.54 deg  wedge=0 corners=[]  BVP    1.86 dB  est median   -1.83 dB  (sdf rms 163.03 mm, eik 0.356)
+  [pillar] igr_w64@300    zero-set rms/max 26.482/69.296 mm  offset rms 26.931 mm  normal rms/max 6.40/52.99 deg  wedge=0 corners=[]  BVP   -1.61 dB  est median   -5.68 dB  (sdf rms 65.00 mm, eik 0.275)
+  it    500 loss 3.3022e-01 surf 12.391mm norm 3.800e-02 eik 3.025e-02 [18s]
+  it   1000 loss 3.2261e-01 surf 13.951mm norm 2.670e-02 eik 2.181e-02 [25s]
+  [pillar] igr_w64@1000   zero-set rms/max 19.239/48.720 mm  offset rms 19.510 mm  normal rms/max 3.69/37.32 deg  wedge=0 corners=[]  BVP   -0.03 dB  est median   -5.45 dB  (sdf rms 58.64 mm, eik 0.232)
+  it   1500 loss 3.0198e-01 surf 5.741mm norm 2.042e-02 eik 2.213e-02 [38s]
+  it   2000 loss 2.9610e-01 surf 5.103mm norm 1.359e-02 eik 2.034e-02 [46s]
+  it   2500 loss 2.8337e-01 surf 5.453mm norm 1.347e-02 eik 1.930e-02 [52s]
+  it   3000 loss 2.9606e-01 surf 4.881mm norm 1.371e-02 eik 1.754e-02 [59s]
+  [pillar] igr_w64@3000   zero-set rms/max 7.381/16.053 mm  offset rms 8.484 mm  normal rms/max 1.39/16.23 deg  wedge=0 corners=[]  BVP  -10.10 dB  est median  -13.79 dB  (sdf rms 42.94 mm, eik 0.193)
+  it   3500 loss 2.9941e-01 surf 7.529mm norm 1.144e-02 eik 1.484e-02 [71s]
+  it   4000 loss 2.8644e-01 surf 3.828mm norm 8.515e-03 eik 1.642e-02 [78s]
+  it   4500 loss 2.8296e-01 surf 3.257mm norm 1.022e-02 eik 1.548e-02 [85s]
+  it   5000 loss 2.8300e-01 surf 1.929mm norm 8.564e-03 eik 1.306e-02 [92s]
+  it   5500 loss 2.7433e-01 surf 1.558mm norm 5.906e-03 eik 1.437e-02 [105s]
+  it   6000 loss 2.8365e-01 surf 1.739mm norm 8.639e-03 eik 1.294e-02 [113s]
+  it   6500 loss 2.7922e-01 surf 0.650mm norm 6.376e-03 eik 1.414e-02 [120s]
+  it   7000 loss 2.7769e-01 surf 0.343mm norm 4.681e-03 eik 1.405e-02 [126s]
+  it   7500 loss 2.8331e-01 surf 0.148mm norm 7.635e-03 eik 1.401e-02 [132s]
+  it   8000 loss 2.7078e-01 surf 0.094mm norm 4.338e-03 eik 1.605e-02 [138s]
+  [pillar] igr_w64@8000   zero-set rms/max 0.181/1.612 mm  offset rms 2.324 mm  normal rms/max 0.52/5.02 deg  wedge=0 corners=[]  BVP  -35.17 dB  est median  -33.54 dB  (sdf rms 38.65 mm, eik 0.180)
+[pillar] training neural SDF, mode=igr, width=32, iters=8000, lr=0.0005
+  it      1 loss 3.0912e+00 surf 959.937mm norm 7.985e-01 eik 2.437e-01 [0s]
+  [pillar] igr_w32@100    zero-set rms/max 101.574/260.674 mm  offset rms 70.027 mm  normal rms/max 11.08/56.18 deg  wedge=0 corners=[]  BVP    1.87 dB  est median   -2.22 dB  (sdf rms 217.43 mm, eik 0.374)
+  [pillar] igr_w32@300    zero-set rms/max 12.330/64.693 mm  offset rms 12.340 mm  normal rms/max 5.78/43.33 deg  wedge=0 corners=[]  BVP   -6.64 dB  est median  -10.80 dB  (sdf rms 92.18 mm, eik 0.278)
+  it    500 loss 3.2586e-01 surf 8.952mm norm 3.664e-02 eik 3.380e-02 [14s]
+  it   1000 loss 3.1571e-01 surf 7.734mm norm 2.706e-02 eik 2.671e-02 [17s]
+  [pillar] igr_w32@1000   zero-set rms/max 9.141/28.770 mm  offset rms 9.119 mm  normal rms/max 4.99/52.98 deg  wedge=0 corners=[]  BVP   -9.74 dB  est median  -13.60 dB  (sdf rms 85.56 mm, eik 0.257)
+  it   1500 loss 3.0899e-01 surf 6.578mm norm 2.367e-02 eik 2.739e-02 [26s]
+  it   2000 loss 3.0329e-01 surf 6.505mm norm 1.861e-02 eik 2.601e-02 [30s]
+  it   2500 loss 2.8563e-01 surf 4.187mm norm 1.689e-02 eik 2.459e-02 [34s]
+  it   3000 loss 2.9893e-01 surf 3.920mm norm 1.753e-02 eik 2.254e-02 [37s]
+  [pillar] igr_w32@3000   zero-set rms/max 6.441/16.940 mm  offset rms 7.422 mm  normal rms/max 2.48/20.60 deg  wedge=0 corners=[]  BVP  -10.68 dB  est median  -15.18 dB  (sdf rms 65.35 mm, eik 0.226)
+  it   3500 loss 2.9383e-01 surf 2.483mm norm 1.510e-02 eik 2.198e-02 [46s]
+  it   4000 loss 2.8780e-01 surf 3.106mm norm 1.156e-02 eik 2.204e-02 [50s]
+  it   4500 loss 2.8370e-01 surf 1.100mm norm 1.561e-02 eik 2.111e-02 [54s]
+  it   5000 loss 2.8948e-01 surf 1.988mm norm 1.349e-02 eik 2.094e-02 [57s]
+  it   5500 loss 2.7957e-01 surf 1.430mm norm 1.056e-02 eik 2.060e-02 [61s]
+  it   6000 loss 2.8762e-01 surf 0.859mm norm 1.399e-02 eik 1.903e-02 [64s]
+  it   6500 loss 2.8562e-01 surf 0.756mm norm 1.183e-02 eik 2.020e-02 [68s]
+  it   7000 loss 2.8331e-01 surf 0.319mm norm 9.305e-03 eik 2.070e-02 [71s]
+  it   7500 loss 2.9007e-01 surf 0.297mm norm 1.313e-02 eik 2.175e-02 [75s]
+  it   8000 loss 2.7623e-01 surf 0.216mm norm 9.053e-03 eik 2.158e-02 [79s]
+  [pillar] igr_w32@8000   zero-set rms/max 0.675/9.239 mm  offset rms 3.047 mm  normal rms/max 1.87/19.34 deg  wedge=0 corners=[]  BVP  -24.92 dB  est median  -28.25 dB  (sdf rms 57.61 mm, eik 0.215)
+ALL DONE

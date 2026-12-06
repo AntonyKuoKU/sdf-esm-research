@@ -1,0 +1,22 @@
+[  149s] S5: 8 sources, M 10; upper -31.5, room+feats only -4.3
+[  460s] -- iter 0: TD map with 0 object(s) modelled, max 7.02; centroids [(1.45, 2.91, 88.5), (3.15, 3.61, 71.9), (3.51, 1.05, 68.8)]
+[  628s]    cand 0 (1.45, 2.91): grid [1.05, 2.51, 0.3] -> NM [0.997, 2.459, 0.331]  gain 3.1 dB
+[  744s]    cand 1 (3.15, 3.61): grid [3.35, 3.51, 0.2] -> NM [3.378, 3.457, 0.208]  gain 1.6 dB
+[  924s]    cand 2 (3.51, 1.05): grid [3.61, 0.95, 0.3] -> NM [3.643, 0.884, 0.312]  gain 3.3 dB
+[ 1119s] == iter 0: added object 0 (gain 3.3 dB) + joint NM: hits 0/3, objects 1, completion -3.5 dB, J -35.2 | disc: 2017 mm / +12 mm (disc); disc: 3084 mm / +92 mm (disc); rbox: 343 mm / +12 mm (disc)
+[ 1451s] -- iter 1: TD map with 1 object(s) modelled, max 5.77; centroids [(3.04, 1.06, 150.2), (3.5, 1.53, 146.6), (1.43, 3.03, 137.6)]
+[ 1619s]    cand 0 (3.04, 1.06): grid [2.64, 0.66, 0.3] -> NM [2.674, 0.691, 0.301]  gain 1.7 dB
+[ 1790s]    cand 1 (3.50, 1.53): grid [3.9, 1.93, 0.3] -> NM [3.843, 1.909, 0.338]  gain 2.9 dB
+[ 1985s]    cand 2 (1.43, 3.03): grid [1.43, 3.03, 0.2] -> NM [1.424, 3.042, 0.246]  gain 2.4 dB
+[ 2126s]    new object -> rbox (gain 1.3 dB)
+[ 2297s] == iter 1: added object 1 (gain 2.9 dB) + joint NM: hits 0/3, objects 2, completion -2.5 dB, J -39.2 | disc: 1054 mm / +53 mm (rbox); disc: 2673 mm / +133 mm (rbox); rbox: 374 mm / +20 mm (disc)
+[ 2702s] -- iter 2: TD map with 2 object(s) modelled, max 5.43; centroids [(2.19, 2.89, 59.9), (1.82, 2.29, 52.6), (0.86, 1.82, 43.4)]
+[ 2949s]    cand 0 (2.19, 2.89): grid [1.99, 3.19, 0.3] -> NM [2.064, 3.16, 0.377]  gain 2.2 dB
+[ 3234s]    cand 1 (1.82, 2.29): grid [1.42, 1.99, 0.3] -> NM [1.446, 2.009, 0.392]  gain 3.3 dB
+[ 3496s]    cand 2 (0.86, 1.82): grid [1.26, 2.12, 0.3] -> NM [1.274, 2.147, 0.288]  gain 2.3 dB
+[ 4031s] == iter 2: added object 2 (gain 3.3 dB) + joint NM: hits 0/3, objects 3, completion -1.2 dB, J -42.3 | disc: 1054 mm / +53 mm (rbox); disc: 967 mm / +166 mm (disc); rbox: 361 mm / +37 mm (disc)
+[ 4503s] -- iter 3: TD map with 3 object(s) modelled, max 5.48; centroids [(0.88, 1.71, 77.3), (0.73, 3.01, 71.2), (3.06, 0.91, 67.2)]
+[ 4743s]    cand 0 (0.88, 1.71): grid [0.58, 1.81, 0.2] -> NM [0.608, 1.902, 0.215]  gain 1.7 dB
+[ 4977s]    cand 1 (0.73, 3.01): grid [0.53, 2.81, 0.2] -> NM [0.511, 2.876, 0.166]  gain 1.5 dB
+[ 5290s]    cand 2 (3.06, 0.91): grid [2.66, 1.01, 0.3] -> NM [2.64, 0.932, 0.357]  gain 1.6 dB
+[ 5944s] == iter 3: added object 3 (gain 1.7 dB) + joint NM: hits 0/3, objects 4, completion -1.2 dB, J -43.5 | disc: 1054 mm / +53 mm (rbox); disc: 967 mm / +177 mm (disc); rbox: 368 mm / +38 mm (disc)

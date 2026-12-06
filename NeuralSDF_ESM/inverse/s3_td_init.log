@@ -1,0 +1,16 @@
+[fem_cache] scene1v2 h=0.02 k=18.32+0.1832j: ndof=327794 solved in 18.1s -> scene1v2_h0.02_k18.318325_0.183183_src4.4_0.6.npz
+[fem_cache] scene1v2 h=0.02 k=18.32+0.1832j: ndof=327794 solved in 17.4s -> scene1v2_h0.02_k18.318325_0.183183_src0.7_0.7.npz
+[fem_cache] scene1v2 h=0.02 k=18.32+0.1832j: ndof=327794 solved in 16.8s -> scene1v2_h0.02_k18.318325_0.183183_src2.6_3.5.npz
+[fem_cache] scene1v2 h=0.02 k=18.32+0.1832j: ndof=327794 solved in 17.1s -> scene1v2_h0.02_k18.318325_0.183183_src4.5_2.0.npz
+[  131s] S3: 8 sources, M 10, peaks [[3.5, 1.05], [3.0, 3.0], [2.7, 0.7], [2.0, 0.55], [1.5, 2.9], [1.85, 1.65]]
+[  246s] upper -31.5, room+feats only -4.3, J(true) -58.4
+[  303s] == init at TD peaks: completion -2.3 dB  J -37.1 | disc: 608 mm / -80 mm (disc); disc: 141 mm / +0 mm (disc); rbox: 250 mm / -80 mm (disc) | room [0.0, 0.0, 5.0, 4.0] | disc [3.5, 1.05, 0.22] | disc [3.0, 3.0, 0.22] | disc [2.7, 0.7, 0.22] | disc [2.0, 0.55, 0.22] | disc [1.5, 2.9, 0.22] | disc [1.85, 1.65, 0.22] | feat b [2.0, 0.08, 0.35] | feat t [3.9, -0.06, 0.3]
+[  797s] == ladder 0 @[500]: completion -1.5 dB  J -40.0 | disc: 663 mm / -87 mm (disc); disc: 67 mm / +81 mm (disc); rbox: 167 mm / +44 mm (disc) | room [0.0, 0.0, 5.0, 4.0] | disc [3.315, 1.066, 0.344] | disc [2.947, 3.02, 0.213] | disc [2.722, 0.642, 0.235] | disc [2.168, 0.545, 0.177] | disc [1.433, 3.058, 0.301] | disc [1.73, 1.747, 0.293] | feat b [2.0, 0.08, 0.35] | feat t [3.9, -0.06, 0.3]
+[ 3492s] == ladder 1 @[500, 700]: completion -0.7 dB  J -41.3 | disc: 635 mm / -60 mm (disc); disc: 58 mm / +69 mm (disc); rbox: 134 mm / +78 mm (disc) | room [0.0, 0.0, 5.0, 4.0] | disc [3.403, 0.986, 0.378] | disc [2.99, 3.077, 0.24] | disc [2.722, 0.642, 0.235] | disc [2.169, 0.558, 0.175] | disc [1.43, 3.05, 0.289] | disc [1.756, 1.726, 0.302] | feat b [2.0, 0.08, 0.35] | feat t [3.9, -0.06, 0.3]
+[ 6022s] == ladder 2 @[700, 1000]: completion 0.3 dB  J -40.9 | disc: 585 mm / -56 mm (disc); disc: 135 mm / +100 mm (disc); rbox: 162 mm / +94 mm (disc) | room [0.0, 0.0, 5.0, 4.0] | disc [3.434, 0.991, 0.394] | disc [3.042, 3.076, 0.244] | disc [2.718, 0.675, 0.237] | disc [2.169, 0.558, 0.175] | disc [1.418, 3.134, 0.32] | disc [1.808, 1.772, 0.34] | feat b [2.0, 0.08, 0.35] | feat t [3.9, -0.06, 0.3]
+[ 8957s] == ladder 3 @[500, 700, 1000]: completion -0.3 dB  J -41.8 | disc: 594 mm / -65 mm (disc); disc: 93 mm / +65 mm (disc); rbox: 144 mm / +71 mm (disc) | room [0.0, 0.0, 5.0, 4.0] | disc [3.408, 0.996, 0.371] | disc [3.04, 3.097, 0.235] | disc [2.726, 0.657, 0.24] | disc [2.143, 0.539, 0.203] | disc [1.419, 3.091, 0.285] | disc [1.803, 1.775, 0.339] | feat b [2.0, 0.08, 0.35] | feat t [3.9, -0.06, 0.3]
+[ 8990s]    drop object 1 (cost 1.5 dB)
+[ 9018s]    drop object 1 (cost 0.9 dB)
+[ 9042s]    drop object 1 (cost 1.0 dB)
+[ 9115s] == after backward elimination: completion -2.4 dB  J -38.4 | disc: 1914 mm / +71 mm (disc); disc: 93 mm / +65 mm (disc); rbox: 144 mm / +71 mm (disc) | room [0.0, 0.0, 5.0, 4.0] | disc [3.408, 0.996, 0.371] | disc [1.419, 3.091, 0.285] | disc [1.803, 1.775, 0.339] | feat b [2.0, 0.08, 0.35] | feat t [3.9, -0.06, 0.3]
+[ 9115s] S3 DONE

@@ -1,0 +1,5 @@
+[lroom] contour g=0.005      M=10, 20 seeds: total NMSE median -34.60 [-38.6, -31.5] dB, refl median -32.80 dB, beta_err max 0.021, t_B 30 ms
+[lroom] proj-corner g=0.02   M=10, 20 seeds: total NMSE median -34.26 [-38.1, -30.9] dB, refl median -32.33 dB, beta_err max 0.020, t_B 29 ms
+[pillar] contour g=0.005      M=10, 20 seeds: total NMSE median -35.14 [-38.9, -31.4] dB, refl median -32.86 dB, beta_err max 0.024, t_B 35 ms
+[pillar] proj-corner g=0.02   M=10, 20 seeds: total NMSE median -34.99 [-37.7, -31.2] dB, refl median -32.68 dB, beta_err max 0.024, t_B 35 ms
+ALL DONE

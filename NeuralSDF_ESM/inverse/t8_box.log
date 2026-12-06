@@ -1,0 +1,5 @@
+box es 1/8 col 1/10 delta 0.15 n_terms 2: BVP-only  -15.8 dB (n_es 235, n_col 296)
+box es 1/16 col 1/20 delta 0.08 n_terms 2: BVP-only  -15.7 dB (n_es 474, n_col 596)
+box es 1/16 col 1/20 delta 0.08 n_terms 4: BVP-only   -7.0 dB (n_es 474, n_col 596)
+box es 1/8 col 1/10 delta 0.15 n_terms 6: BVP-only   -8.6 dB (n_es 235, n_col 296)
+box es 1/12 col 1/15 delta 0.1 n_terms 3: BVP-only  -15.4 dB (n_es 354, n_col 444)

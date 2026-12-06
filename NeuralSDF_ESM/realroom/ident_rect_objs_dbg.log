@@ -1,0 +1,17 @@
+[     3s] truth real_rect with objects, freqs [200, 300, 500, 700, 1000], FEM ready
+[     5s] seed 0 it   0 (ph1 2f) J  -15.06 dB | walls mm [-21.5  17.7 -26.8  29.2] | disc c   235 mm r  -50 | box c   236 mm hw [-50.  50.] (0s)
+[     8s] seed 0 it  10 (ph1 2f) J  -17.82 dB | walls mm [-21.5  17.7 -26.8  29.2] | disc c   148 mm r  -50 | box c   179 mm hw [-50.  50.] (4s)
+[    12s] seed 0 it  20 (ph1 2f) J  -18.34 dB | walls mm [-21.5  17.7 -26.8  29.2] | disc c    56 mm r  -50 | box c   167 mm hw [-50.  50.] (8s)
+[    16s] seed 0 it  30 (ph1 2f) J  -17.89 dB | walls mm [-21.5  17.7 -26.8  29.2] | disc c     7 mm r  -50 | box c   169 mm hw [-50.  50.] (12s)
+[    20s] seed 0 it  40 (ph1 2f) J  -18.20 dB | walls mm [-21.5  17.7 -26.8  29.2] | disc c    23 mm r  -50 | box c   149 mm hw [-50.  50.] (16s)
+[    25s] seed 0 it  50 (ph2 5f) J  -15.19 dB | walls mm [-21.5  17.7 -26.8  29.2] | disc c    50 mm r  -48 | box c   128 mm hw [-52.  48.] (21s)
+[    45s] seed 0 it  60 (ph2 5f) J  -16.55 dB | walls mm [-21.5  17.7 -26.8  29.2] | disc c    61 mm r  -44 | box c   107 mm hw [-83.  28.] (41s)
+[    64s] seed 0 it  70 (ph2 5f) J  -17.50 dB | walls mm [-21.5  17.7 -26.8  29.2] | disc c    51 mm r  -37 | box c    75 mm hw [-79.  16.] (60s)
+[    84s] seed 0 it  80 (ph2 5f) J  -17.60 dB | walls mm [-21.5  17.7 -26.8  29.2] | disc c    24 mm r  -19 | box c    55 mm hw [-90.   3.] (79s)
+[   103s] seed 0 it  90 (ph2 5f) J  -16.69 dB | walls mm [-21.5  17.7 -26.8  29.2] | disc c    29 mm r   -3 | box c    46 mm hw [-101.   -3.] (99s)
+/Users/antonykuo/Desktop/NeuralSDF_ESM/esm_core/geometry_sdf.py:59: RuntimeWarning: invalid value encountered in divide
+  return g / np.linalg.norm(g, axis=1, keepdims=True)
+[   105s] seed 0 it 91: non-finite gradient [True, True, False, True] | disc [3.60241327 2.92886281 0.29728689] rbox [3.26140034 0.87495642 0.24930279 0.24718131] theta [-0.02152402  0.0177474   4.9731993   4.02917588] J 0.021652053690500828
+[   260s] seed 0 DONE: walls mm [-21.5  17.7 -26.8  29.2] | disc centre 29 mm (start 245) r -3 mm | box centre 46 mm (start 243) hw [-101.   -3.] | |beta err| [0.056 0.084 0.08  0.098]
+        recon dB: est [-17.2 -12.4 -11.3  -9.9  -6.7] start [-7.1 -4.9 -4.  -1.5 -4.7] flat+true objs [-30.8 -30.2 -25.8 -22.3 -20.6] tape [-9.3 -6.7 -5.4 -6.  -7.5] true [-35.2 -37.7 -41.8 -35.1 -34.9]
+[   260s] IDENT OBJS DONE

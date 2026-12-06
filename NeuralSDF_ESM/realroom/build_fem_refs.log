@@ -1,0 +1,47 @@
+[fem_cache] real_rect h=0.02 k=1.832+0.01832j: ndof=267531 solved in 14.4s -> real_rect_h0.02_k1.831832_0.018318_src1.1_1.4_rb1o1w10s0.npz
+[    15s] rect       100 Hz  ndof 267531  (15s)
+[fem_cache] real_rect h=0.02 k=3.664+0.03664j: ndof=267531 solved in 12.1s -> real_rect_h0.02_k3.663665_0.036637_src1.1_1.4_rb1o1w10s0.npz
+[    27s] rect       200 Hz  ndof 267531  (12s)
+[    27s] rect       300 Hz  ndof 267531  (0s)
+[    27s] rect       500 Hz  ndof 267531  (0s)
+[fem_cache] real_rect h=0.02 k=12.82+0.1282j: ndof=267531 solved in 11.8s -> real_rect_h0.02_k12.822827_0.128228_src1.1_1.4_rb1o1w10s0.npz
+[    40s] rect       700 Hz  ndof 267531  (12s)
+[fem_cache] real_rect h=0.02 k=18.32+0.1832j: ndof=267531 solved in 11.0s -> real_rect_h0.02_k18.318325_0.183183_src1.1_1.4_rb1o1w10s0.npz
+[    51s] rect      1000 Hz  ndof 267531  (11s)
+[fem_cache] real_rect h=0.02 k=22.9+0.229j: ndof=267531 solved in 10.7s -> real_rect_h0.02_k22.897906_0.228979_src1.1_1.4_rb1o1w10s0.npz
+[    62s] rect      1250 Hz  ndof 267531  (11s)
+[fem_cache] real_rect h=0.02 k=27.48+0.2748j: ndof=267531 solved in 11.7s -> real_rect_h0.02_k27.477487_0.274775_src1.1_1.4_rb1o1w10s0.npz
+[    74s] rect      1500 Hz  ndof 267531  (12s)
+[fem_cache] real_lroom h=0.02 k=1.832+0.01832j: ndof=231787 solved in 7.7s -> real_lroom_h0.02_k1.831832_0.018318_src1.3_2.1_rb1o1w10s0.npz
+[    82s] lroom      100 Hz  ndof 231787  (8s)
+[fem_cache] real_lroom h=0.02 k=3.664+0.03664j: ndof=231787 solved in 7.3s -> real_lroom_h0.02_k3.663665_0.036637_src1.3_2.1_rb1o1w10s0.npz
+[    89s] lroom      200 Hz  ndof 231787  (8s)
+[fem_cache] real_lroom h=0.02 k=5.495+0.05495j: ndof=231787 solved in 7.8s -> real_lroom_h0.02_k5.495497_0.054955_src1.3_2.1_rb1o1w10s0.npz
+[    97s] lroom      300 Hz  ndof 231787  (8s)
+[fem_cache] real_lroom h=0.02 k=9.159+0.09159j: ndof=231787 solved in 7.3s -> real_lroom_h0.02_k9.159162_0.091592_src1.3_2.1_rb1o1w10s0.npz
+[   105s] lroom      500 Hz  ndof 231787  (8s)
+[fem_cache] real_lroom h=0.02 k=12.82+0.1282j: ndof=231787 solved in 7.8s -> real_lroom_h0.02_k12.822827_0.128228_src1.3_2.1_rb1o1w10s0.npz
+[   113s] lroom      700 Hz  ndof 231787  (8s)
+[fem_cache] real_lroom h=0.02 k=18.32+0.1832j: ndof=231787 solved in 7.1s -> real_lroom_h0.02_k18.318325_0.183183_src1.3_2.1_rb1o1w10s0.npz
+[   120s] lroom     1000 Hz  ndof 231787  (7s)
+[fem_cache] real_lroom h=0.02 k=22.9+0.229j: ndof=231787 solved in 7.1s -> real_lroom_h0.02_k22.897906_0.228979_src1.3_2.1_rb1o1w10s0.npz
+[   127s] lroom     1250 Hz  ndof 231787  (7s)
+[fem_cache] real_lroom h=0.02 k=27.48+0.2748j: ndof=231787 solved in 7.3s -> real_lroom_h0.02_k27.477487_0.274775_src1.3_2.1_rb1o1w10s0.npz
+[   135s] lroom     1500 Hz  ndof 231787  (8s)
+[fem_cache] real_ellipse h=0.02 k=1.832+0.01832j: ndof=330660 solved in 16.0s -> real_ellipse_h0.02_k1.831832_0.018318_src2.4901936161855165_1.760129077457011_rb1o1w10s0.npz
+[   151s] ellipse    100 Hz  ndof 330660  (16s)
+[fem_cache] real_ellipse h=0.02 k=3.664+0.03664j: ndof=330660 solved in 16.2s -> real_ellipse_h0.02_k3.663665_0.036637_src2.4901936161855165_1.760129077457011_rb1o1w10s0.npz
+[   167s] ellipse    200 Hz  ndof 330660  (17s)
+[fem_cache] real_ellipse h=0.02 k=5.495+0.05495j: ndof=330660 solved in 15.6s -> real_ellipse_h0.02_k5.495497_0.054955_src2.4901936161855165_1.760129077457011_rb1o1w10s0.npz
+[   183s] ellipse    300 Hz  ndof 330660  (16s)
+[fem_cache] real_ellipse h=0.02 k=9.159+0.09159j: ndof=330660 solved in 16.2s -> real_ellipse_h0.02_k9.159162_0.091592_src2.4901936161855165_1.760129077457011_rb1o1w10s0.npz
+[   200s] ellipse    500 Hz  ndof 330660  (16s)
+[fem_cache] real_ellipse h=0.02 k=12.82+0.1282j: ndof=330660 solved in 15.9s -> real_ellipse_h0.02_k12.822827_0.128228_src2.4901936161855165_1.760129077457011_rb1o1w10s0.npz
+[   216s] ellipse    700 Hz  ndof 330660  (16s)
+[fem_cache] real_ellipse h=0.02 k=18.32+0.1832j: ndof=330660 solved in 15.3s -> real_ellipse_h0.02_k18.318325_0.183183_src2.4901936161855165_1.760129077457011_rb1o1w10s0.npz
+[   232s] ellipse   1000 Hz  ndof 330660  (16s)
+[fem_cache] real_ellipse h=0.02 k=22.9+0.229j: ndof=330660 solved in 15.1s -> real_ellipse_h0.02_k22.897906_0.228979_src2.4901936161855165_1.760129077457011_rb1o1w10s0.npz
+[   247s] ellipse   1250 Hz  ndof 330660  (15s)
+[fem_cache] real_ellipse h=0.02 k=27.48+0.2748j: ndof=330660 solved in 15.1s -> real_ellipse_h0.02_k27.477487_0.274775_src2.4901936161855165_1.760129077457011_rb1o1w10s0.npz
+[   262s] ellipse   1500 Hz  ndof 330660  (15s)
+FEM REFS DONE

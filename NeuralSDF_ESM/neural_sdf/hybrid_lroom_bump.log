@@ -1,0 +1,39 @@
+[lroom_bump_x2.8_a0.1_W0.4] FEM ndof=266485; variants=['true', 'csg-only', 'pure-igr', 'hybrid', 'hybrid-nogate']
+  true               zero-set 0.000/0.00 mm  normal 0.00/0.0 deg  wedge=2 corners=[(2.0, 3.0, 270.0)]  BVP  -42.47 dB  est  -34.78 dB  [bump: 0.00/0.00mm  corner: 0.00/0.00mm  rest: 0.00/0.00mm]
+  csg-only           zero-set 13.671/99.96 mm  normal 3.50/28.4 deg  wedge=2 corners=[(2.0, 3.0, 270.0)]  BVP   -8.57 dB  est  -11.81 dB  [bump: 70.32/99.96mm  corner: 0.00/0.00mm  rest: 0.00/0.00mm]
+[train] pure-igr
+  pure-igr@1000      zero-set 19.842/56.91 mm  normal 5.57/40.7 deg  wedge=0 corners=[]  BVP   -1.89 dB  est   -5.27 dB  [bump: 37.19/53.67mm  corner: 34.88/56.91mm  rest: 18.22/32.70mm]
+  pure-igr@3000      zero-set 11.622/34.96 mm  normal 1.88/13.2 deg  wedge=2 corners=[(2.009, 3.003, 228.4)]  BVP   -4.95 dB  est   -9.69 dB  [bump: 6.57/12.78mm  corner: 12.22/13.60mm  rest: 11.78/34.96mm]
+  pure-igr@8000      zero-set 0.439/5.32 mm  normal 0.78/6.3 deg  wedge=2 corners=[(2.014, 3.013, 247.2)]  BVP  -29.09 dB  est  -31.57 dB  [bump: 1.87/5.32mm  corner: 0.21/0.46mm  rest: 0.23/1.35mm]
+[train] hybrid (gated residual)
+  hybrid@1000        zero-set 13.459/83.07 mm  normal 3.46/26.4 deg  wedge=2 corners=[(2.002, 3.002, 275.5)]  BVP   -6.13 dB  est   -9.92 dB  [bump: 57.90/83.07mm  corner: 5.55/7.02mm  rest: 7.57/19.04mm]
+  hybrid@3000        zero-set 4.906/20.21 mm  normal 1.46/11.3 deg  wedge=2 corners=[(1.999, 3.0, 269.3)]  BVP  -11.52 dB  est  -16.60 dB  [bump: 6.99/20.21mm  corner: 0.58/1.05mm  rest: 4.87/11.06mm]
+  hybrid@8000        zero-set 0.244/3.38 mm  normal 0.47/3.6 deg  wedge=2 corners=[(2.0, 3.001, 268.9)]  BVP  -25.93 dB  est  -28.78 dB  [bump: 0.99/3.38mm  corner: 0.17/0.41mm  rest: 0.14/1.29mm]
+[train] hybrid-nogate
+  hybrid-nogate@1000 zero-set 15.279/85.01 mm  normal 3.55/26.1 deg  wedge=2 corners=[(2.012, 3.008, 252.8)]  BVP   -5.33 dB  est   -9.15 dB  [bump: 59.40/85.01mm  corner: 0.75/1.30mm  rest: 10.30/29.21mm]
+[lroom_bump_x2.8_a0.1_W0.4] FEM ndof=266485; variants=['hybrid', 'hybrid-nogate']
+[train] hybrid (gated residual)
+  hybrid@1000        zero-set 8.116/29.05 mm  normal 1.90/12.1 deg  wedge=2 corners=[(1.999, 3.0, 271.3)]  BVP  -10.55 dB  est  -13.63 dB  [bump: 10.11/29.05mm  corner: 1.57/2.63mm  rest: 8.13/22.83mm]
+  hybrid@3000        zero-set 2.819/14.53 mm  normal 1.33/9.4 deg  wedge=2 corners=[(2.0, 3.0, 271.6)]  BVP  -18.49 dB  est  -22.30 dB  [bump: 7.53/14.53mm  corner: 1.31/2.03mm  rest: 2.45/8.01mm]
+  hybrid@8000        zero-set 0.340/5.37 mm  normal 0.44/4.7 deg  wedge=2 corners=[(2.0, 3.0, 269.8)]  BVP  -33.15 dB  est  -32.45 dB  [bump: 1.56/5.37mm  corner: 0.14/0.35mm  rest: 0.13/1.10mm]
+[train] hybrid-nogate
+  hybrid-nogate@1000 zero-set 5.682/23.69 mm  normal 1.91/16.0 deg  wedge=2 corners=[(2.009, 3.011, 251.1)]  BVP  -13.57 dB  est  -17.32 dB  [bump: 12.27/23.69mm  corner: 1.46/2.36mm  rest: 5.29/13.97mm]
+  hybrid-nogate@3000 zero-set 7.643/37.78 mm  normal 1.78/20.0 deg  wedge=2 corners=[(2.008, 3.005, 257.0)]  BVP  -10.18 dB  est  -12.54 dB  [bump: 24.77/37.78mm  corner: 1.40/1.79mm  rest: 5.96/29.31mm]
+  hybrid-nogate@8000 zero-set 0.390/6.14 mm  normal 0.44/4.8 deg  wedge=2 corners=[(2.006, 3.003, 262.2)]  BVP  -32.25 dB  est  -31.95 dB  [bump: 1.78/6.14mm  corner: 0.06/0.11mm  rest: 0.15/1.50mm]
+ALL DONE
+[lroom_bump_x2.8_a0.1_W0.4] FEM ndof=266485; variants=['hybrid-band', 'hybrid-band-nogate']
+[train] hybrid-band (gated residual + normal-ray band supervision)
+  hybrid-band@1000   zero-set 3.521/22.14 mm  normal 1.52/12.3 deg  wedge=2 corners=[(1.999, 2.999, 268.8)]  offset 28.28mm  BVP  -17.60 dB  est  -20.98 dB  [bump: 7.66/22.14mm  corner: 2.78/3.88mm  rest: 3.24/14.27mm]
+  hybrid-band@3000   zero-set 3.160/11.34 mm  normal 0.80/5.5 deg  wedge=2 corners=[(1.999, 2.999, 269.2)]  offset 24.96mm  BVP  -16.69 dB  est  -20.62 dB  [bump: 8.21/11.34mm  corner: 2.71/3.66mm  rest: 2.74/6.40mm]
+  hybrid-band@8000   zero-set 0.224/3.13 mm  normal 0.45/5.2 deg  wedge=2 corners=[(2.0, 2.999, 269.3)]  offset 12.66mm  BVP  -36.68 dB  est  -35.43 dB  [bump: 0.94/3.13mm  corner: 0.20/0.49mm  rest: 0.12/0.73mm]
+[train] hybrid-band-nogate
+  hybrid-band-nogate@1000 zero-set 3.781/15.20 mm  normal 1.90/15.3 deg  wedge=2 corners=[(2.007, 3.011, 252.0)]  offset 30.66mm  BVP  -15.68 dB  est  -19.04 dB  [bump: 11.62/15.20mm  corner: 2.02/2.78mm  rest: 3.04/11.57mm]
+  hybrid-band-nogate@3000 zero-set 3.626/14.45 mm  normal 1.03/8.3 deg  wedge=2 corners=[(2.008, 3.006, 256.9)]  offset 27.10mm  BVP  -16.71 dB  est  -19.13 dB  [bump: 4.95/14.45mm  corner: 0.71/1.01mm  rest: 3.61/11.10mm]
+  hybrid-band-nogate@8000 zero-set 0.323/4.90 mm  normal 0.49/5.7 deg  wedge=2 corners=[(2.003, 3.007, 262.4)]  offset 12.50mm  BVP  -33.88 dB  est  -32.53 dB  [bump: 1.42/4.90mm  corner: 0.04/0.06mm  rest: 0.15/1.27mm]
+ALL DONE
+[lroom_bump_x2.8_a0.1_W0.4] FEM ndof=266485; variants=['hybrid-band']
+[train] hybrid-band (gated residual + normal-ray band supervision)
+  hybrid-band_pe5@1000 zero-set 0.366/1.33 mm  normal 0.40/2.9 deg  wedge=2 corners=[(2.0, 3.0, 272.1)]  offset 4.65mm  BVP  -31.99 dB  est  -32.81 dB  [bump: 0.62/1.33mm  corner: 0.42/0.85mm  rest: 0.35/1.12mm]
+  hybrid-band_pe5@3000 zero-set 0.317/0.88 mm  normal 0.21/1.4 deg  wedge=2 corners=[(1.999, 3.0, 272.0)]  offset 3.18mm  BVP  -34.74 dB  est  -33.69 dB  [bump: 0.57/0.88mm  corner: 0.40/0.65mm  rest: 0.30/0.80mm]
+  hybrid-band_pe5@8000 zero-set 0.066/0.63 mm  normal 0.12/1.1 deg  wedge=2 corners=[(1.999, 3.0, 272.0)]  offset 2.53mm  BVP  -41.64 dB  est  -34.98 dB  [bump: 0.14/0.30mm  corner: 0.27/0.63mm  rest: 0.04/0.58mm]
+ALL DONE

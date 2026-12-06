@@ -1,0 +1,25 @@
+[1f] FEM ready (0s)
+[1f] oracle    completion median  -34.81 dB [-37.1, -33.6]   fit  -62.47 dB   loo  -29.19 dB
+[1f] empty     completion median  -10.63 dB [-11.2, -9.7]   fit  -41.72 dB   loo   -9.95 dB
+[1f] dx+0.05   completion median  -11.60 dB [-11.7, -11.3]   fit  -44.67 dB   loo  -10.42 dB
+[1f] dx+0.10   completion median   -8.30 dB [-8.8, -7.8]   fit  -41.68 dB   loo   -7.39 dB
+[1f] dx+0.20   completion median  -11.60 dB [-11.8, -11.2]   fit  -45.92 dB   loo  -11.64 dB
+[1f] dr-0.10   completion median   -7.88 dB [-8.0, -7.0]   fit  -38.67 dB   loo   -6.19 dB
+[1f] dr-0.05   completion median   -9.77 dB [-10.0, -9.5]   fit  -41.13 dB   loo   -8.07 dB
+[1f] dr+0.05   completion median   -9.66 dB [-10.0, -9.1]   fit  -43.56 dB   loo   -9.36 dB
+[1f] dr+0.10   completion median   -6.70 dB [-6.9, -6.2]   fit  -39.03 dB   loo   -5.21 dB
+[1f] scan done: fit at dx=0 -61.3 dB, at dx=+0.2 -46.7 dB; loo -28.0 -> -12.9 dB
+[fem_cache] pillar h=0.02 k=9.159+0.09159j: ndof=273798 solved in 10.0s -> pillar_h0.02_k9.159162_0.091592_src1.3_2.1.npz
+[fem_cache] pillar h=0.02 k=12.82+0.1282j: ndof=273798 solved in 9.8s -> pillar_h0.02_k12.822827_0.128228_src1.3_2.1.npz
+[3f] FEM ready (20s)
+[3f] oracle    completion median  -26.15 dB [-26.7, -25.7]   fit  -46.17 dB   loo  -16.84 dB
+[3f] empty     completion median   -9.86 dB [-10.0, -9.1]   fit  -39.95 dB   loo   -9.63 dB
+[3f] dx+0.05   completion median  -11.07 dB [-12.0, -10.5]   fit  -41.10 dB   loo   -9.90 dB
+[3f] dx+0.10   completion median   -7.95 dB [-8.5, -6.7]   fit  -38.55 dB   loo   -7.53 dB
+[3f] dx+0.20   completion median   -7.82 dB [-8.0, -7.7]   fit  -39.88 dB   loo   -8.82 dB
+[3f] dr-0.10   completion median   -7.14 dB [-7.7, -6.1]   fit  -37.48 dB   loo   -6.43 dB
+[3f] dr-0.05   completion median   -9.85 dB [-10.2, -9.2]   fit  -40.72 dB   loo   -8.92 dB
+[3f] dr+0.05   completion median  -10.28 dB [-10.4, -9.9]   fit  -42.03 dB   loo   -8.91 dB
+[3f] dr+0.10   completion median   -5.75 dB [-6.1, -5.7]   fit  -38.44 dB   loo   -5.44 dB
+[3f] scan done: fit at dx=0 -49.9 dB, at dx=+0.2 -40.2 dB; loo -20.0 -> -9.5 dB
+ALL DONE

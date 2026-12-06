@@ -1,0 +1,31 @@
+[lroom] mesh h=0.02: 0.0s
+[lroom] FEM loss=0.01: ndof=181001 17.6s
+  loss=0.01   contour g=0.005: B=239 Nc=291 off_wall=0.000mm off_offset=0.053mm wedge=2 reentrant=[(2.0, 3.0, 270.0)] NMSE_refl= -47.54 dB  BCres=6.03e-03 cond=1.39e+02 t_geo=0.22s
+  loss=0.01   contour g=0.0025: B=239 Nc=291 off_wall=0.000mm off_offset=0.011mm wedge=2 reentrant=[(2.0, 3.0, 270.0)] NMSE_refl= -44.90 dB  BCres=5.94e-03 cond=9.80e+02 t_geo=0.77s
+  loss=0.01   proj    g=0.04: B=239 Nc=291 off_wall=0.000mm off_offset=0.000mm wedge=2 reentrant=[(2.0, 3.0, 270.0)] NMSE_refl= -46.31 dB  BCres=5.50e-03 cond=1.09e+03 t_geo=0.04s
+  loss=0.01   proj    g=0.02: B=239 Nc=291 off_wall=0.000mm off_offset=0.000mm wedge=2 reentrant=[(2.0, 3.0, 270.0)] NMSE_refl= -44.34 dB  BCres=5.68e-03 cond=1.18e+03 t_geo=0.05s
+  loss=0.01   proj    g=0.01: B=239 Nc=291 off_wall=0.000mm off_offset=0.000mm wedge=2 reentrant=[(2.0, 3.0, 270.0)] NMSE_refl= -46.11 dB  BCres=5.51e-03 cond=1.17e+03 t_geo=0.08s
+[lroom] FEM loss=0.001: ndof=181001 15.2s
+  loss=0.001  contour g=0.005: B=239 Nc=291 off_wall=0.000mm off_offset=0.053mm wedge=2 reentrant=[(2.0, 3.0, 270.0)] NMSE_refl= -41.11 dB  BCres=6.37e-03 cond=1.69e+02 t_geo=0.21s
+  loss=0.001  contour g=0.0025: B=239 Nc=291 off_wall=0.000mm off_offset=0.011mm wedge=2 reentrant=[(2.0, 3.0, 270.0)] NMSE_refl= -35.33 dB  BCres=6.24e-03 cond=1.19e+03 t_geo=0.77s
+  loss=0.001  proj    g=0.04: B=239 Nc=291 off_wall=0.000mm off_offset=0.000mm wedge=2 reentrant=[(2.0, 3.0, 270.0)] NMSE_refl= -33.90 dB  BCres=7.59e-03 cond=1.34e+03 t_geo=0.03s
+  loss=0.001  proj    g=0.02: B=239 Nc=291 off_wall=0.000mm off_offset=0.000mm wedge=2 reentrant=[(2.0, 3.0, 270.0)] NMSE_refl= -33.01 dB  BCres=7.85e-03 cond=1.44e+03 t_geo=0.05s
+  loss=0.001  proj    g=0.01: B=239 Nc=291 off_wall=0.000mm off_offset=0.000mm wedge=2 reentrant=[(2.0, 3.0, 270.0)] NMSE_refl= -33.43 dB  BCres=7.63e-03 cond=1.43e+03 t_geo=0.08s
+  estimation M=10 contour g=0.005: total NMSE per seed = -32.84, -38.47, -36.40, -32.56, -37.11  (median -36.40 dB), beta_err max 0.021, t_B 32 ms
+  estimation M=10 proj    g=0.02: total NMSE per seed = -31.18, -35.66, -35.22, -32.03, -34.24  (median -34.24 dB), beta_err max 0.022, t_B 29 ms
+[pillar] mesh h=0.02: 1.2s
+[pillar] FEM loss=0.01: ndof=273798 327.9s
+  loss=0.01   contour g=0.005: B=262 Nc=327 off_wall=2.480mm off_offset=0.042mm wedge=0 reentrant=[] NMSE_refl= -44.43 dB  BCres=8.44e-03 cond=1.13e+02 t_geo=0.22s
+  loss=0.01   contour g=0.0025: B=262 Nc=327 off_wall=1.240mm off_offset=0.011mm wedge=0 reentrant=[] NMSE_refl= -39.00 dB  BCres=1.34e-02 cond=7.28e+02 t_geo=0.68s
+  loss=0.01   proj    g=0.04: B=262 Nc=327 off_wall=0.000mm off_offset=0.000mm wedge=0 reentrant=[] NMSE_refl= -43.62 dB  BCres=9.20e-03 cond=3.50e+02 t_geo=0.06s
+  loss=0.01   proj    g=0.02: B=262 Nc=327 off_wall=0.000mm off_offset=0.000mm wedge=0 reentrant=[] NMSE_refl= -40.18 dB  BCres=1.03e-02 cond=6.01e+02 t_geo=0.06s
+  loss=0.01   proj    g=0.01: B=262 Nc=327 off_wall=0.000mm off_offset=0.000mm wedge=0 reentrant=[] NMSE_refl= -43.28 dB  BCres=9.23e-03 cond=3.67e+02 t_geo=0.08s
+[pillar] FEM loss=0.001: ndof=273798 308.0s
+  loss=0.001  contour g=0.005: B=262 Nc=327 off_wall=2.480mm off_offset=0.042mm wedge=0 reentrant=[] NMSE_refl= -16.92 dB  BCres=9.47e-03 cond=1.48e+02 t_geo=0.22s
+  loss=0.001  contour g=0.0025: B=262 Nc=327 off_wall=1.240mm off_offset=0.011mm wedge=0 reentrant=[] NMSE_refl= -11.02 dB  BCres=4.25e-02 cond=8.20e+02 t_geo=0.69s
+  loss=0.001  proj    g=0.04: B=262 Nc=327 off_wall=0.000mm off_offset=0.000mm wedge=0 reentrant=[] NMSE_refl= -15.72 dB  BCres=1.71e-02 cond=4.29e+02 t_geo=0.05s
+  loss=0.001  proj    g=0.02: B=262 Nc=327 off_wall=0.000mm off_offset=0.000mm wedge=0 reentrant=[] NMSE_refl= -13.51 dB  BCres=2.71e-02 cond=6.42e+02 t_geo=0.07s
+  loss=0.001  proj    g=0.01: B=262 Nc=327 off_wall=0.000mm off_offset=0.000mm wedge=0 reentrant=[] NMSE_refl= -15.32 dB  BCres=1.78e-02 cond=4.44e+02 t_geo=0.08s
+  estimation M=10 contour g=0.005: total NMSE per seed = -33.67, -34.62, -37.10, -35.13, -36.24  (median -35.13 dB), beta_err max 0.011, t_B 34 ms
+  estimation M=10 proj    g=0.02: total NMSE per seed = -32.91, -33.51, -35.47, -33.90, -35.67  (median -33.90 dB), beta_err max 0.012, t_B 33 ms
+ALL DONE

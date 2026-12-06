@@ -1,0 +1,6 @@
+[curved_bow-0.15_amp0.08] FEM ndof=415369; variants=['hybrid-band']
+[train] hybrid-band (gated residual, band 0.1 m, pe 5)
+  hybrid-band_r003@1000 zero-set 1.276/3.20 mm  normal 0.28/3.4 deg  wedge=0 corners=[]  offset 1.53mm  BVP  -23.64 dB  est  -27.86 dB  [feature: 1.32/3.20mm  corner: 0.82/2.30mm  rest: 0.46/0.52mm]
+  hybrid-band_r003@3000 zero-set 0.436/2.72 mm  normal 0.33/4.7 deg  wedge=0 corners=[]  offset 0.79mm  BVP  -32.21 dB  est  -32.58 dB  [feature: 0.45/2.72mm  corner: 0.70/2.72mm  rest: 0.23/0.27mm]
+  hybrid-band_r003@8000 zero-set 0.229/3.30 mm  normal 0.39/5.6 deg  wedge=0 corners=[]  offset 0.61mm  BVP  -33.62 dB  est  -33.59 dB  [feature: 0.24/3.30mm  corner: 0.69/3.30mm  rest: 0.00/0.00mm]
+ALL DONE

@@ -1,0 +1,26 @@
+[     1s] == 100 Hz  lambda 3.430 m  room delta 10.0 cm
+[    30s]   true             loops 4 delta[cm] 10.0 2.8 7.8 5.6 | manual: B 309 Nc 442 BVP  -37.3 est  -27.6 (9s)  room: B 277 Nc 365 BVP  -15.7 est  -30.5 (8s)  auto: B 371 Nc 620 BVP  -50.2 est  -30.2 (13s)
+[    50s]   igr_w128_pe0     loops 4 delta[cm] 10.0 2.8 7.8 5.6 | room: B 271 Nc 365 BVP  -13.8 est  -26.5 (8s)  auto: B 371 Nc 618 BVP  -54.5 est  -30.3 (11s)
+[    72s]   igr_w256_pe0     loops 4 delta[cm] 10.0 2.8 7.8 5.6 | room: B 271 Nc 364 BVP  -13.2 est  -26.5 (8s)  auto: B 370 Nc 618 BVP  -53.8 est  -30.2 (13s)
+[    91s]   hybrid_w128_pe4  loops 4 delta[cm] 10.0 2.8 7.8 5.6 | room: B 277 Nc 366 BVP  -18.6 est  -31.7 (8s)  auto: B 371 Nc 620 BVP  -49.1 est  -30.3 (12s)
+[    92s] == 300 Hz  lambda 1.143 m  room delta 10.0 cm
+[   112s]   true             loops 4 delta[cm] 10.0 2.8 7.8 5.6 | manual: B 309 Nc 442 BVP  -28.4 est  -27.4 (6s)  room: B 277 Nc 365 BVP   -8.0 est  -17.8 (5s)  auto: B 371 Nc 620 BVP  -37.6 est  -28.6 (9s)
+[   125s]   igr_w128_pe0     loops 4 delta[cm] 10.0 2.8 7.8 5.6 | room: B 271 Nc 365 BVP   -5.2 est  -14.2 (5s)  auto: B 371 Nc 618 BVP  -34.5 est  -28.7 (8s)
+[   141s]   igr_w256_pe0     loops 4 delta[cm] 10.0 2.8 7.8 5.6 | room: B 271 Nc 364 BVP   -4.5 est  -13.7 (6s)  auto: B 370 Nc 618 BVP  -32.6 est  -28.8 (10s)
+[   155s]   hybrid_w128_pe4  loops 4 delta[cm] 10.0 2.8 7.8 5.6 | room: B 277 Nc 366 BVP   -8.6 est  -17.7 (5s)  auto: B 371 Nc 620 BVP  -39.6 est  -28.6 (9s)
+[   155s] == 500 Hz  lambda 0.686 m  room delta 6.9 cm
+[   177s]   true             loops 4 delta[cm] 6.9 2.8 6.9 5.6 | manual: B 413 Nc 577 BVP  -40.2 est  -30.1 (7s)  room: B 396 Nc 513 BVP  -28.5 est  -26.6 (6s)  auto: B 478 Nc 792 BVP  -46.2 est  -31.5 (9s)
+[   192s]   igr_w128_pe0     loops 4 delta[cm] 6.9 2.8 6.9 5.6 | room: B 392 Nc 513 BVP  -22.1 est  -22.2 (6s)  auto: B 479 Nc 788 BVP  -37.5 est  -30.6 (8s)
+[   208s]   igr_w256_pe0     loops 4 delta[cm] 6.9 2.8 6.9 5.6 | room: B 393 Nc 512 BVP  -22.3 est  -22.8 (7s)  auto: B 478 Nc 789 BVP  -34.4 est  -30.5 (9s)
+[   222s]   hybrid_w128_pe4  loops 4 delta[cm] 6.9 2.8 6.9 5.6 | room: B 396 Nc 513 BVP  -26.8 est  -25.2 (6s)  auto: B 478 Nc 792 BVP  -47.5 est  -31.5 (8s)
+[   222s] == 700 Hz  lambda 0.490 m  room delta 4.9 cm
+[   248s]   true             loops 4 delta[cm] 4.9 2.8 4.9 4.9 | manual: B 565 Nc 774 BVP  -36.7 est  -30.0 (8s)  room: B 561 Nc 719 BVP  -38.8 est  -30.1 (8s)  auto: B 629 Nc 1030 BVP  -52.6 est  -32.1 (9s)
+[   264s]   igr_w128_pe0     loops 4 delta[cm] 4.9 2.8 4.9 4.9 | room: B 559 Nc 718 BVP  -31.4 est  -29.4 (7s)  auto: B 627 Nc 1028 BVP  -35.1 est  -30.3 (9s)
+[   282s]   igr_w256_pe0     loops 4 delta[cm] 4.9 2.8 4.9 4.9 | room: B 559 Nc 718 BVP  -31.6 est  -29.1 (8s)  auto: B 626 Nc 1029 BVP  -32.9 est  -29.7 (10s)
+[   299s]   hybrid_w128_pe4  loops 4 delta[cm] 4.9 2.8 4.9 4.9 | room: B 560 Nc 719 BVP  -36.2 est  -30.1 (8s)  auto: B 629 Nc 1030 BVP  -53.7 est  -32.1 (9s)
+[   299s] == 1000 Hz  lambda 0.343 m  room delta 3.4 cm
+[   332s]   true             loops 4 delta[cm] 3.4 2.8 3.4 3.4 | manual: B 814 Nc 1107 BVP  -49.2 est  -34.9 (11s)  room: B 808 Nc 1028 BVP  -49.0 est  -34.9 (10s)  auto: B 862 Nc 1403 BVP  -49.5 est  -35.0 (12s)
+[   354s]   igr_w128_pe0     loops 4 delta[cm] 3.4 2.8 3.4 3.4 | room: B 807 Nc 1025 BVP  -31.9 est  -31.8 (10s)  auto: B 861 Nc 1400 BVP  -31.9 est  -31.9 (11s)
+[   377s]   igr_w256_pe0     loops 4 delta[cm] 3.4 2.8 3.4 3.4 | room: B 807 Nc 1024 BVP  -30.2 est  -31.6 (11s)  auto: B 860 Nc 1401 BVP  -30.2 est  -31.6 (12s)
+[   398s]   hybrid_w128_pe4  loops 4 delta[cm] 3.4 2.8 3.4 3.4 | room: B 808 Nc 1028 BVP  -48.6 est  -34.8 (10s)  auto: B 862 Nc 1403 BVP  -49.4 est  -35.1 (12s)
+[   398s] STEP4 DONE

@@ -1,0 +1,7 @@
+f=1000.0 Hz  rms|p_refl| on train pts = 0.0243
+  it   2000  mse=1.169e-06
+  it   4000  mse=3.929e-07
+  it   6000  mse=1.146e-07
+  it   8000  mse=3.035e-08
+  it  10000  mse=1.662e-08
+SUPERVISED FIT  f=1000.0 w0=90.0 disp=0.5 3x128: NMSE_refl = -26.00 dB   (50s)
