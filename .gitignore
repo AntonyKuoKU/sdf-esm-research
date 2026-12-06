@@ -15,3 +15,6 @@ pre_submission_icassp2027/paper/
 pre_submission_icassp2027/revised/
 pre_submission_icassp2027/*.pdf
 *rebuttal*
+# Weekly reports and thesis progress tables stay local (not published)
+**/weekly_report_*
+**/thesis_progress_*
