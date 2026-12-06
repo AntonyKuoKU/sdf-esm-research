@@ -18,3 +18,7 @@ pre_submission_icassp2027/*.pdf
 # Weekly reports and thesis progress tables stay local (not published)
 **/weekly_report_*
 **/thesis_progress_*
+# Meeting scripts and roadmaps stay local too
+**/meeting_script_*
+**/mtg_*
+**/roadmap_*
