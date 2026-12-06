@@ -3,9 +3,14 @@ __pycache__/
 *.pyc
 .venv/
 cache/
-NeuralSDF_ESM/verify_proj/fem_cache/
+cache_sphere/
+# FEM reference cache (~2.3 GB): rebuilt automatically by post_submission/lib/fem_cache.py
+post_submission/fem_cache/
+# scratch dirs created in the working directory by method_b_esm / method_b_anyroom on import
+figs/
+!post_submission/figs_ja/
 # Paper manuscript and rebuttal are kept out of this repo
-2027_ICASSP_Kuo/paper/
-2027_ICASSP_Kuo/revised/
-2027_ICASSP_Kuo/*.pdf
+pre_submission_icassp2027/paper/
+pre_submission_icassp2027/revised/
+pre_submission_icassp2027/*.pdf
 *rebuttal*
