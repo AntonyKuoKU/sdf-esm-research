@@ -57,11 +57,12 @@ def canonical_start_t(phi_fn, ln_np, Xt, level):
     return torch.cat([c0, Xt[1:]], 0)
 
 
-def snap_corners_t(Xt, corners, k, snapped):
+def snap_corners_t(Xt, corners, ks, snapped):
     """SDFGeometryProj.corner_indices snapping in torch: corner vertex i -> intersection of the two wall lines fitted on the
-    windows (i-2k, i-k) and (i+k, i+2k) of Xt; only the corners `snapped` (bool per corner, decided in numpy) are moved."""
+    windows (i-2k, i-k) and (i+k, i+2k) of Xt (k per corner, geo.corner_k); only the corners `snapped` (bool per corner,
+    decided in numpy) are moved."""
     n = len(Xt); idx, pos = [], []
-    for i, s in zip(corners, snapped):
+    for i, k, s in zip(corners, ks, snapped):
         if not s: continue
         p1 = Xt[(i - 2*k) % n]; d1 = Xt[(i - k) % n] - p1; p2 = Xt[(i + 2*k) % n]; d2 = p2 - Xt[(i + k) % n]
         d1 = d1/torch.linalg.norm(d1); d2 = d2/torch.linalg.norm(d2)
@@ -96,8 +97,8 @@ def level_set_t(phi_fn, geo, level, spacing, stagger=0.0, counts=None, split=Tru
         if split:
             corners, ln2 = geo.corner_indices(ln, level)
             if corners:
-                seg = np.linalg.norm(np.roll(ln, -1, axis=0) - ln, axis=1); k = max(int(np.ceil(geo.corner_window/max(seg.mean(), 1e-12))), 2)
-                Xt = snap_corners_t(Xt, corners, k, [bool(np.any(ln2[i] != ln[i])) for i in corners])
+                seg = np.linalg.norm(np.roll(ln, -1, axis=0) - ln, axis=1); ks = [geo.corner_k(seg, i) for i in corners]
+                Xt = snap_corners_t(Xt, corners, ks, [bool(np.any(ln2[i] != ln[i])) for i in corners])
         if len(corners) == 0:
             segs.append((torch.cat([Xt, Xt[:1]], 0), True)); continue
         n = len(ln)

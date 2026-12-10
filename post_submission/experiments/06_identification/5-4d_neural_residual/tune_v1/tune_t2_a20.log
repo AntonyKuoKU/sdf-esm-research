@@ -1,0 +1,15 @@
+[    74s] truth real_rect_bump a 0.2 W 0.5, model res, stages [[100.0, 200.0], [100.0, 200.0], [300.0], [500.0], [700.0, 1000.0]], M 10, FEM ready
+[    74s] neural residual: 20097 weights (pe 6 octaves -> finest wavelength 0.156 m on the long wall, width 128, depth 2, s_out 0.2 m), gate r0 0.3 m (dead zone 0.1 m), output prior std 0.1 m on 108 skeleton points
+[    78s] stage 0 [100.0, 200.0] it   0 obj      -0.23 | walls err mm [-45.8 -58.6 -65.9  74.1] | beta 0.040+0.010j 0.040+0.010j 0.040+0.010j 0.040+0.010j | max|psi| 0.0 cm (5s)
+[   111s] stage 0 [100.0, 200.0] it  20 obj     -62.95 | walls err mm [-16.   17.6 -21.    5.8] | beta 0.037-0.069j 0.014-0.001j 0.115+0.055j 0.010+0.020j | max|psi| 0.0 cm (37s)
+[   140s] stage 0 [100.0, 200.0] it  40 obj     -72.09 | walls err mm [  7.9  32.5 -12.7 -10.1] | beta 0.032-0.112j 0.012+0.026j 0.103+0.033j 0.011-0.001j | max|psi| 0.0 cm (66s)
+[   166s] stage 0 [100.0, 200.0] it  60 obj     -73.01 | walls err mm [ 15.1  30.7  -9.2 -13.4] | beta 0.033-0.101j 0.014+0.028j 0.106+0.028j 0.011-0.014j | max|psi| 0.0 cm (92s)
+[   192s] stage 0 [100.0, 200.0] it  80 obj     -73.20 | walls err mm [ 17.7  32.5  -9.3 -13.7] | beta 0.030-0.106j 0.015+0.030j 0.106+0.029j 0.012-0.018j | max|psi| 0.0 cm (118s)
+[   217s] stage 0 [100.0, 200.0] it  99 obj     -73.23 | walls err mm [ 18.6  32.7  -9.  -13.7] | beta 0.030-0.106j 0.015+0.031j 0.106+0.029j 0.012-0.020j | max|psi| 0.0 cm (143s)
+[   217s] stage 0 END: wall rms 20.5 mm, |beta err| [0.108 0.015 0.022 0.031], bump height est 0.0 / true 20.0 cm, profile rms bump 98.4 / flat 30.0 mm
+/Users/antonykuo/Desktop/sdf-esm-research/post_submission/experiments/06_identification/5-4d_neural_residual/run_ident_bump_nn.py:91: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:821.)
+  return float(v), [torch.zeros_like(p) if p.grad is None else p.grad.detach().clone() for p in net.params]
+[   219s] stage 1 [100.0, 200.0] it   0 obj     -73.24 | walls err mm [ 28.6  22.7   1.  -23.7] | beta 0.040-0.116j 0.025+0.041j 0.096+0.039j 0.002-0.030j | max|psi| 11.4 cm (145s)
+/Users/antonykuo/Desktop/sdf-esm-research/post_submission/lib/geometry_sdf_proj.py:165: RuntimeWarning: invalid value encountered in divide
+  ti /= np.linalg.norm(ti, axis=1, keepdims=True); to /= np.linalg.norm(to, axis=1, keepdims=True)

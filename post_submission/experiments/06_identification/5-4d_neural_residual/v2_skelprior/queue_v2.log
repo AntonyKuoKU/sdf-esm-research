@@ -1,0 +1,40 @@
+[18:05] start ident_bump_nn_a10.log
+[18:05] start ident_bump_nn_a5.log
+[18:05] start ident_bump_nn_a30.log
+[18:31] end ident_bump_nn_a5.log 2
+[18:31] end ident_bump_nn_a10.log 2
+[18:31] start ident_bump_nn_a0.log
+[18:31] start ident_obj_nn_pe4.log
+[18:34] end ident_bump_nn_a30.log 2
+[18:34] start ident_bump_nnpe5_a10.log
+[18:54] end ident_bump_nn_a0.log 2
+[18:54] start ident_bump_nnpe5_a30.log
+[18:57] end ident_bump_nnpe5_a10.log 2
+[18:57] start ident_bump_nnpe7_a10.log
+[19:08] end ident_obj_nn_pe4.log 2
+[19:08] start ident_bump_nnpe7_a30.log
+[19:20] end ident_bump_nnpe5_a30.log 2
+[19:20] start ident_obj_nn_pe3.log
+[19:23] end ident_bump_nnpe7_a10.log 2
+[19:23] start ident_obj_nn_pe5.log
+[19:36] end ident_bump_nnpe7_a30.log 2
+[19:36] start ident_bump_nn_a10_M40.log
+[20:09] end ident_bump_nn_a10_M40.log 2
+[20:09] start ident_bump_nn_a30_M40.log
+[20:13] end ident_obj_nn_pe3.log 2
+[20:13] start ident_bump_nnpe7_a10_M40.log
+[20:16] end ident_obj_nn_pe5.log 2
+[20:16] start ident_obj_nn_pe4_M40.log
+[20:51] end ident_bump_nnpe7_a10_M40.log 2
+[20:51] end ident_bump_nn_a30_M40.log 2
+[21:01] end ident_obj_nn_pe4_M40.log 2
+[21:01] QUEUE DONE
+[21:01] start res4f a10
+[21:01] start res4f a30
+[21:01] start res4f a5
+[21:35] end res4f a30 2
+[21:35] end res4f a5 2
+[21:35] end res4f a10 2
+[21:35] start res4f a20
+[21:53] end res4f a20 2
+[21:53] QUEUE2 DONE

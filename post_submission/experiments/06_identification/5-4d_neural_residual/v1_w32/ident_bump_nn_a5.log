@@ -1,0 +1,42 @@
+[     4s] truth real_rect_bump a 0.05 W 0.5, model res, stages [[100.0, 200.0], [100.0, 200.0], [300.0], [500.0], [700.0, 1000.0]], M 10, FEM ready
+[     4s] neural residual: 1953 weights (pe 6 octaves -> finest wavelength 0.156 m on the long wall, width 32, depth 2, s_out 0.1 m), gate r0 0.3 m (dead zone 0.1 m), output prior std 0.1 m on 108 skeleton points
+[     6s] stage 0 [100.0, 200.0] it   0 obj      -0.37 | walls err mm [-45.8 -58.6 -65.9  74.1] | beta 0.040+0.010j 0.040+0.010j 0.040+0.010j 0.040+0.010j | max|psi| 0.0 cm (3s)
+[    19s] stage 0 [100.0, 200.0] it  20 obj     -85.07 | walls err mm [-19.    7.5  -8.8  14.4] | beta 0.018-0.003j 0.030+0.023j 0.101+0.070j 0.019+0.026j | max|psi| 0.0 cm (15s)
+[    31s] stage 0 [100.0, 200.0] it  40 obj     -91.86 | walls err mm [-6.6  9.3  4.6  9.2] | beta 0.013-0.018j 0.028+0.055j 0.101+0.059j 0.022+0.010j | max|psi| 0.0 cm (27s)
+[    48s] stage 0 [100.0, 200.0] it  60 obj     -92.40 | walls err mm [-6.6  8.2  2.9  8. ] | beta 0.015-0.013j 0.027+0.047j 0.102+0.058j 0.021+0.009j | max|psi| 0.0 cm (44s)
+[    63s] stage 0 [100.0, 200.0] it  80 obj     -92.55 | walls err mm [-7.1  8.8  2.1  8.6] | beta 0.013-0.014j 0.028+0.046j 0.102+0.060j 0.021+0.010j | max|psi| 0.0 cm (60s)
+[    78s] stage 0 [100.0, 200.0] it  99 obj     -92.57 | walls err mm [-7.2  9.1  2.3  8.7] | beta 0.013-0.015j 0.028+0.045j 0.102+0.060j 0.021+0.010j | max|psi| 0.0 cm (74s)
+[    78s] stage 0 END: wall rms 7.4 mm, |beta err| [0.015 0.016 0.011 0.001], bump height est 0.0 / true 5.0 cm, profile rms bump 22.6 / flat 6.8 mm
+/Users/antonykuo/Desktop/sdf-esm-research/post_submission/experiments/06_identification/5-4d_neural_residual/run_ident_bump_nn.py:91: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:821.)
+  return float(v), [torch.zeros_like(p) if p.grad is None else p.grad.detach().clone() for p in net.params]
+[    79s] stage 1 [100.0, 200.0] it   0 obj     -92.55 | walls err mm [ 2.8 -0.9 -7.7 -1.3] | beta 0.003-0.005j 0.038+0.055j 0.112+0.070j 0.011+0.020j | max|psi| 0.2 cm (75s)
+[    95s] stage 1 [100.0, 200.0] it  20 obj     -97.64 | walls err mm [-10.3   9.7   4.9   9.7] | beta 0.014-0.010j 0.029+0.045j 0.103+0.062j 0.022+0.009j | max|psi| 0.4 cm (92s)
+[   112s] stage 1 [100.0, 200.0] it  40 obj    -106.71 | walls err mm [-11.3   4.    4.6  11.1] | beta 0.014-0.004j 0.029+0.046j 0.101+0.067j 0.022+0.012j | max|psi| 1.1 cm (108s)
+[   128s] stage 1 [100.0, 200.0] it  60 obj    -113.64 | walls err mm [-14.5   0.8   5.5  13.2] | beta 0.014+0.006j 0.031+0.046j 0.101+0.072j 0.023+0.012j | max|psi| 1.7 cm (125s)
+[   145s] stage 1 [100.0, 200.0] it  80 obj    -117.62 | walls err mm [-16.1  -0.8   5.4  14.2] | beta 0.014+0.011j 0.032+0.046j 0.100+0.074j 0.023+0.013j | max|psi| 1.9 cm (141s)
+[   161s] stage 1 [100.0, 200.0] it  99 obj    -119.79 | walls err mm [-16.9  -1.7   4.9  15. ] | beta 0.014+0.014j 0.032+0.045j 0.100+0.076j 0.024+0.013j | max|psi| 2.0 cm (157s)
+[   161s] stage 1 END: wall rms 11.6 mm, |beta err| [0.015 0.015 0.026 0.005], bump height est 1.5 / true 5.0 cm, profile rms bump 25.3 / flat 9.5 mm
+[   163s] stage 2 [100.0, 200.0, 300.0] it   0 obj    -111.26 | walls err mm [-6.9  8.3 -5.1  5. ] | beta 0.004+0.024j 0.022+0.055j 0.110+0.086j 0.014+0.023j | max|psi| 2.0 cm (159s)
+[   188s] stage 2 [100.0, 200.0, 300.0] it  20 obj    -140.15 | walls err mm [-9.3  6.1 -0.9  6.5] | beta 0.013-0.001j 0.032+0.035j 0.100+0.061j 0.022+0.006j | max|psi| 1.0 cm (184s)
+[   213s] stage 2 [100.0, 200.0, 300.0] it  40 obj    -150.12 | walls err mm [-12.5  11.4   0.    4.7] | beta 0.010-0.002j 0.030+0.041j 0.099+0.058j 0.022+0.013j | max|psi| 1.6 cm (209s)
+[   239s] stage 2 [100.0, 200.0, 300.0] it  60 obj    -155.37 | walls err mm [-14.2  11.8   0.7   3.9] | beta 0.010-0.000j 0.031+0.040j 0.099+0.059j 0.022+0.013j | max|psi| 1.7 cm (235s)
+[   265s] stage 2 [100.0, 200.0, 300.0] it  80 obj    -158.90 | walls err mm [-14.9  12.2   1.5   3.4] | beta 0.010+0.000j 0.031+0.040j 0.099+0.059j 0.022+0.013j | max|psi| 1.9 cm (261s)
+[   289s] stage 2 [100.0, 200.0, 300.0] it  99 obj    -161.29 | walls err mm [-15.3  12.4   1.8   3.1] | beta 0.010+0.001j 0.031+0.040j 0.099+0.059j 0.023+0.013j | max|psi| 2.0 cm (286s)
+[   289s] stage 2 END: wall rms 10.0 mm, |beta err| [0.001 0.01  0.009 0.004], bump height est 1.8 / true 5.0 cm, profile rms bump 19.1 / flat 5.9 mm
+[   292s] stage 3 [100.0, 200.0, 300.0, 500.0] it   0 obj    -117.16 | walls err mm [-5.3  2.4 -8.2 -6.9] | beta 0.020+0.011j 0.041+0.050j 0.089+0.069j 0.013+0.023j | max|psi| 1.6 cm (288s)
+[   329s] stage 3 [100.0, 200.0, 300.0, 500.0] it  20 obj    -163.07 | walls err mm [-8.5  7.6 -2.9 -4.5] | beta 0.016+0.005j 0.034+0.034j 0.098+0.052j 0.023+0.000j | max|psi| 1.9 cm (325s)
+[   365s] stage 3 [100.0, 200.0, 300.0, 500.0] it  40 obj    -190.19 | walls err mm [-6.5  6.8  0.1 -4. ] | beta 0.011+0.010j 0.034+0.038j 0.097+0.053j 0.024-0.002j | max|psi| 2.3 cm (362s)
+[   402s] stage 3 [100.0, 200.0, 300.0, 500.0] it  60 obj    -203.60 | walls err mm [-6.4  5.9  0.5 -4.1] | beta 0.011+0.013j 0.033+0.038j 0.098+0.055j 0.024-0.002j | max|psi| 2.5 cm (398s)
+[   438s] stage 3 [100.0, 200.0, 300.0, 500.0] it  80 obj    -210.15 | walls err mm [-6.7  5.4  0.9 -3.9] | beta 0.011+0.013j 0.033+0.038j 0.099+0.055j 0.024-0.001j | max|psi| 2.7 cm (434s)
+[   472s] stage 3 [100.0, 200.0, 300.0, 500.0] it  99 obj    -213.76 | walls err mm [-7.   5.1  1.  -3.9] | beta 0.010+0.013j 0.033+0.039j 0.099+0.055j 0.024-0.001j | max|psi| 2.8 cm (468s)
+[   472s] stage 3 END: wall rms 4.7 mm, |beta err| [0.013 0.009 0.006 0.012], bump height est 4.0 / true 5.0 cm, profile rms bump 7.0 / flat 6.2 mm
+[   477s] stage 4 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it   0 obj    -251.25 | walls err mm [-17.   -4.9  -9.    6.1] | beta 0.000+0.003j 0.043+0.049j 0.109+0.045j 0.034-0.011j | max|psi| 2.4 cm (473s)
+[   555s] stage 4 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  20 obj    -274.29 | walls err mm [-9.6  3.8  1.  -3.4] | beta 0.007+0.012j 0.036+0.038j 0.100+0.057j 0.025+0.001j | max|psi| 2.8 cm (551s)
+[   633s] stage 4 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  40 obj    -304.72 | walls err mm [-8.9  3.9  2.  -3.7] | beta 0.006+0.012j 0.035+0.040j 0.098+0.056j 0.025+0.002j | max|psi| 3.0 cm (629s)
+[   710s] stage 4 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  60 obj    -313.50 | walls err mm [-9.5  3.5  1.7 -4.3] | beta 0.006+0.012j 0.034+0.040j 0.098+0.056j 0.024+0.002j | max|psi| 3.0 cm (707s)
+[   789s] stage 4 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  80 obj    -317.72 | walls err mm [-9.7  3.3  1.8 -4.8] | beta 0.006+0.012j 0.034+0.040j 0.098+0.056j 0.024+0.003j | max|psi| 3.0 cm (785s)
+[   864s] stage 4 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  99 obj    -319.93 | walls err mm [-9.8  3.2  1.9 -5. ] | beta 0.006+0.013j 0.034+0.040j 0.098+0.056j 0.024+0.003j | max|psi| 3.0 cm (860s)
+[   864s] stage 4 END: wall rms 5.8 mm, |beta err| [0.013 0.011 0.007 0.009], bump height est 3.9 / true 5.0 cm, profile rms bump 6.4 / flat 6.0 mm
+[  1030s] DONE: wall err mm [-9.8  3.2  1.9 -5. ] (start [-56. -69. -56.  84.]), |beta err| [0.013 0.011 0.007 0.009]; recon dB per f: est [-33.  -29.  -27.6 -24.3 -20.2 -18.1] nobump [-31.5 -28.5 -23.4 -15.6 -19.  -16.4] start [-16.6 -12.5  -5.8  -2.2  -1.1  -0.6] true [-33.4 -38.9 -48.  -38.5 -38.6 -40.8]
+[  1030s] IDENT BUMP NN DONE

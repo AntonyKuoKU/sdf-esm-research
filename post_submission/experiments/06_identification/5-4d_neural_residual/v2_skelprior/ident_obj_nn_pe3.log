@@ -1,0 +1,41 @@
+[     6s] truth real_rect (box [3.3, 0.9, 0.35, 0.25]), model res, stages [[100.0, 200.0], [100.0, 200.0], [300.0], [500.0], [700.0, 1000.0]], M 10, FEM ready
+[     6s] model res: object params 3 + neural residual 9345 weights (pe 3 -> finest wavelength 0.150 m at r0 0.3, width 64, depth 3, s_out 0.1, radial gate 0.3-0.6 r0); start walls [-56. -69. -56.  84.] mm, centre 194 mm off, prior std 0.1 m on 36 circle points
+[    11s] stage 0 [100.0, 200.0] it   0 obj       1.73 | walls err mm [-54.8 -67.6 -56.9  83.1] | centre  193 mm size [0.301] | beta 0.031+0.001j 0.031+0.001j 0.031+0.001j 0.031+0.001j | max|w| 0.0 cm (5s)
+[    49s] stage 0 [100.0, 200.0] it  20 obj     -51.06 | walls err mm [-33.3  10.4  -5.4  16.2] | centre  135 mm size [0.403] | beta 0.005+0.052j 0.016+0.007j 0.097+0.067j 0.017+0.022j | max|w| 0.0 cm (43s)
+[    87s] stage 0 [100.0, 200.0] it  40 obj     -69.18 | walls err mm [-15.6  -0.7  11.    5.6] | centre   74 mm size [0.392] | beta 0.000+0.024j 0.029+0.060j 0.099+0.045j 0.024+0.016j | max|w| 0.0 cm (81s)
+[   125s] stage 0 [100.0, 200.0] it  60 obj     -72.64 | walls err mm [-17.3   8.9   6.7 -11.8] | centre   97 mm size [0.397] | beta 0.000-0.002j 0.030+0.062j 0.099+0.023j 0.024+0.022j | max|w| 0.0 cm (119s)
+[   162s] stage 0 [100.0, 200.0] it  80 obj     -73.97 | walls err mm [-18.9  12.    3.2 -18.1] | centre   95 mm size [0.392] | beta 0.000-0.012j 0.030+0.060j 0.099+0.011j 0.023+0.027j | max|w| 0.0 cm (156s)
+[   197s] stage 0 [100.0, 200.0] it  99 obj     -74.45 | walls err mm [-19.6  14.1   1.6 -21.5] | centre   94 mm size [0.39] | beta 0.000-0.018j 0.029+0.059j 0.099+0.004j 0.023+0.029j | max|w| 0.0 cm (191s)
+[   198s] stage 0 END: wall rms 16.2 mm, |beta err| [0.021 0.029 0.046 0.019], centre 94 mm, radial rms 100.4 / max 164.0 mm (cover 1.00), area +39.9 %
+[   199s] stage 1 [100.0, 200.0] it   0 obj     -71.10 | walls err mm [-20.6  15.1   0.6 -22.5] | centre   93 mm size [0.389] | beta 0.000-0.019j 0.028+0.058j 0.100+0.003j 0.024+0.030j | max|w| 0.2 cm (193s)
+[   229s] stage 1 [100.0, 200.0] it  20 obj     -88.45 | walls err mm [-13.8  24.9  15.2 -20.4] | centre   21 mm size [0.361] | beta 0.000-0.040j 0.026+0.079j 0.102+0.010j 0.021+0.027j | max|w| 5.2 cm (223s)
+[   260s] stage 1 [100.0, 200.0] it  40 obj     -99.32 | walls err mm [-15.3   9.2   9.7   1.5] | centre   19 mm size [0.365] | beta 0.010+0.004j 0.032+0.059j 0.100+0.046j 0.021+0.020j | max|w| 7.6 cm (254s)
+[   291s] stage 1 [100.0, 200.0] it  60 obj    -102.93 | walls err mm [-13.3   6.8   6.4   3.4] | centre   18 mm size [0.355] | beta 0.011+0.007j 0.033+0.053j 0.101+0.050j 0.021+0.017j | max|w| 7.3 cm (285s)
+[   322s] stage 1 [100.0, 200.0] it  80 obj    -104.84 | walls err mm [-14.    5.3   5.1   6. ] | centre   19 mm size [0.35] | beta 0.011+0.010j 0.035+0.050j 0.100+0.054j 0.021+0.017j | max|w| 7.1 cm (316s)
+[   352s] stage 1 [100.0, 200.0] it  99 obj    -106.50 | walls err mm [-14.5   4.6   4.    7.5] | centre   19 mm size [0.348] | beta 0.010+0.012j 0.035+0.048j 0.100+0.056j 0.021+0.017j | max|w| 6.8 cm (346s)
+[   354s] stage 1 END: wall rms 8.7 mm, |beta err| [0.012 0.019 0.006 0.007], centre 19 mm, radial rms 31.8 / max 73.9 mm (cover 1.00), area +12.7 %, step cap hit 31/100
+[   359s] stage 2 [100.0, 200.0, 300.0] it   0 obj     -99.57 | walls err mm [-13.5   3.6   5.    6.5] | centre   20 mm size [0.347] | beta 0.009+0.011j 0.034+0.049j 0.101+0.057j 0.020+0.018j | max|w| 6.9 cm (353s)
+[   426s] stage 2 [100.0, 200.0, 300.0] it  20 obj    -137.71 | walls err mm [-5.4 -0.5  8.   2.8] | centre   13 mm size [0.331] | beta 0.011+0.008j 0.028+0.057j 0.103+0.049j 0.021+0.009j | max|w| 7.5 cm (420s)
+[   492s] stage 2 [100.0, 200.0, 300.0] it  40 obj    -146.20 | walls err mm [-6.5 -1.8  5.1  3.8] | centre   12 mm size [0.332] | beta 0.009+0.008j 0.032+0.050j 0.102+0.055j 0.023+0.008j | max|w| 6.7 cm (486s)
+[   558s] stage 2 [100.0, 200.0, 300.0] it  60 obj    -150.24 | walls err mm [-7.8 -1.7  3.6  5.7] | centre    9 mm size [0.332] | beta 0.008+0.011j 0.032+0.046j 0.102+0.057j 0.022+0.010j | max|w| 6.8 cm (552s)
+[   628s] stage 2 [100.0, 200.0, 300.0] it  80 obj    -151.32 | walls err mm [-7.4 -2.6  2.2  5.7] | centre    9 mm size [0.334] | beta 0.007+0.014j 0.032+0.044j 0.102+0.058j 0.022+0.008j | max|w| 6.6 cm (622s)
+[   697s] stage 2 [100.0, 200.0, 300.0] it  99 obj    -151.86 | walls err mm [-7.6 -3.   1.9  5.8] | centre    9 mm size [0.335] | beta 0.007+0.015j 0.033+0.043j 0.102+0.058j 0.022+0.008j | max|w| 6.5 cm (691s)
+[   698s] stage 2 END: wall rms 5.1 mm, |beta err| [0.015 0.014 0.008 0.003], centre 9 mm, radial rms 15.1 / max 33.0 mm (cover 1.00), area -1.4 %, step cap hit 36/100
+[   707s] stage 3 [100.0, 200.0, 300.0, 500.0] it   0 obj    -163.86 | walls err mm [-6.6 -2.   0.9  4.8] | centre   10 mm size [0.336] | beta 0.008+0.016j 0.034+0.044j 0.101+0.059j 0.021+0.009j | max|w| 6.2 cm (701s)
+[   805s] stage 3 [100.0, 200.0, 300.0, 500.0] it  20 obj    -186.87 | walls err mm [-0.1 -4.7 -2.4  2.4] | centre   15 mm size [0.351] | beta 0.011+0.013j 0.033+0.034j 0.099+0.052j 0.023-0.000j | max|w| 5.3 cm (799s)
+[   901s] stage 3 [100.0, 200.0, 300.0, 500.0] it  40 obj    -190.24 | walls err mm [-1.7 -4.6 -2.2  3.5] | centre   15 mm size [0.354] | beta 0.012+0.016j 0.036+0.037j 0.100+0.055j 0.023+0.002j | max|w| 5.2 cm (895s)
+[  1005s] stage 3 [100.0, 200.0, 300.0, 500.0] it  60 obj    -192.21 | walls err mm [-1.5 -4.3 -2.6  3.6] | centre   14 mm size [0.354] | beta 0.012+0.016j 0.035+0.036j 0.100+0.056j 0.023+0.002j | max|w| 5.4 cm (999s)
+/Users/antonykuo/Desktop/sdf-esm-research/post_submission/lib/geometry_sdf_proj.py:165: RuntimeWarning: invalid value encountered in divide
+  ti /= np.linalg.norm(ti, axis=1, keepdims=True); to /= np.linalg.norm(to, axis=1, keepdims=True)
+[  1116s] stage 3 [100.0, 200.0, 300.0, 500.0] it  80 obj    -191.31 | walls err mm [-1.6 -4.8 -2.6  3.9] | centre   11 mm size [0.355] | beta 0.012+0.016j 0.035+0.035j 0.100+0.056j 0.023+0.001j | max|w| 5.9 cm (1110s)
+[  1223s] stage 3 [100.0, 200.0, 300.0, 500.0] it  99 obj    -192.59 | walls err mm [-1.9 -5.  -2.6  3.7] | centre   11 mm size [0.355] | beta 0.012+0.017j 0.036+0.036j 0.100+0.056j 0.023+0.002j | max|w| 5.3 cm (1217s)
+[  1224s] stage 3 END: wall rms 3.5 mm, |beta err| [0.017 0.008 0.006 0.009], centre 11 mm, radial rms 14.8 / max 44.8 mm (cover 1.00), area +0.8 %, step cap hit 40/100
+[  1240s] stage 4 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it   0 obj    -210.55 | walls err mm [-0.9 -4.  -1.6  2.7] | centre   10 mm size [0.356] | beta 0.011+0.018j 0.037+0.037j 0.099+0.057j 0.022+0.003j | max|w| 5.4 cm (1234s)
+[  1476s] stage 4 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  20 obj    -255.85 | walls err mm [-2.9 -1.1 -4.1  3.1] | centre    1 mm size [0.354] | beta 0.012+0.014j 0.036+0.033j 0.098+0.052j 0.022+0.003j | max|w| 5.0 cm (1470s)
+[  1722s] stage 4 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  40 obj     -49.07 | walls err mm [-2.3  0.1 -4.3  3.9] | centre   10 mm size [0.353] | beta 0.012+0.011j 0.038+0.033j 0.099+0.052j 0.024+0.002j | max|w| 4.7 cm (1716s)
+[  2054s] stage 4 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  60 obj     -32.33 | walls err mm [-1.5  4.6 -5.4  6.9] | centre   32 mm size [0.357] | beta 0.032+0.018j 0.042+0.037j 0.109+0.048j 0.037+0.002j | max|w| 5.7 cm (2048s)
+[  2427s] stage 4 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  80 obj     -35.75 | walls err mm [-2.1  5.1 -4.9  6.7] | centre   36 mm size [0.361] | beta 0.041+0.020j 0.043+0.035j 0.112+0.049j 0.040+0.002j | max|w| 5.7 cm (2421s)
+[  2816s] stage 4 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  99 obj     -28.76 | walls err mm [-1.9  4.7 -5.2  6.2] | centre   33 mm size [0.363] | beta 0.046+0.021j 0.042+0.034j 0.113+0.050j 0.040+0.002j | max|w| 9.1 cm (2810s)
+[  2818s] stage 4 END: wall rms 4.8 mm, |beta err| [0.042 0.013 0.013 0.021], centre 33 mm, radial rms 66.1 / max 188.9 mm (cover 1.00), area -14.1 %, step cap hit 73/100
+[  3187s] DONE: wall err mm [-1.9  4.7 -5.2  6.2] (start [-56. -69. -56.  84.]), |beta err| [0.042 0.013 0.013 0.021], centre 33 mm, radial rms 66.1 mm; recon dB per f: est [-26.1 -21.4 -11.6  -9.4 -10.7  -9.1] noobj [-17.3 -11.2  -8.4  -7.9 -12.3 -10.8] start [-17.  -10.6  -4.9  -2.2  -0.9  -0.5] true [-33.9 -34.6 -42.8 -41.8 -38.9 -40.6]
+[  3187s] IDENT OBJ NN DONE

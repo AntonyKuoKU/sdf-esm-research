@@ -1,0 +1,41 @@
+[     4s] truth real_rect_bump a 0.3 W 0.5, model res, stages [[100.0, 200.0], [100.0, 200.0], [300.0], [500.0], [700.0, 1000.0]], M 40, FEM ready
+[     4s] neural residual: 10113 weights (pe 6 octaves -> finest wavelength 0.156 m on the long wall, width 64, depth 3, s_out 0.1 m), gate r0 0.3 m (dead zone 0.1 m), output prior std 0.1 m on 108 skeleton points
+[     7s] stage 0 [100.0, 200.0] it   0 obj    -152.45 | walls err mm [ 89.4  96.1  88.8 -65. ] | beta 0.029-0.001j 0.031+0.001j 0.031-0.001j 0.031-0.001j | max|psi| 0.0 cm (3s)
+[    22s] stage 0 [100.0, 200.0] it  20 obj    -299.71 | walls err mm [12.3 27.4 -3.3 -6.4] | beta 0.005-0.121j 0.041+0.084j 0.098+0.046j 0.023-0.065j | max|psi| 0.0 cm (18s)
+[    37s] stage 0 [100.0, 200.0] it  40 obj    -324.36 | walls err mm [ 18.6  48.7  -4.2 -21.4] | beta 0.004-0.150j 0.037+0.069j 0.096+0.011j 0.021-0.036j | max|psi| 0.0 cm (33s)
+[    53s] stage 0 [100.0, 200.0] it  60 obj    -326.00 | walls err mm [ 17.5  46.7   0.1 -23.8] | beta 0.005-0.135j 0.040+0.060j 0.091+0.009j 0.021-0.030j | max|psi| 0.0 cm (48s)
+[    69s] stage 0 [100.0, 200.0] it  80 obj    -326.24 | walls err mm [ 15.   45.4  -1.9 -20.7] | beta 0.005-0.134j 0.039+0.059j 0.092+0.014j 0.021-0.029j | max|psi| 0.0 cm (64s)
+[    84s] stage 0 [100.0, 200.0] it  99 obj    -326.29 | walls err mm [ 14.5  45.8  -1.9 -19.6] | beta 0.004-0.134j 0.040+0.057j 0.091+0.016j 0.022-0.028j | max|psi| 0.0 cm (80s)
+[    84s] stage 0 END: wall rms 26.0 mm, |beta err| [0.134 0.029 0.035 0.038], bump height est 0.0 / true 30.0 cm, profile rms bump 150.8 / flat 43.0 mm
+Traceback (most recent call last):
+  File "/Users/antonykuo/Desktop/sdf-esm-research/post_submission/experiments/06_identification/5-4d_neural_residual/run_ident_bump_nn.py", line 192, in <module>
+    pv, pg = prior_value_and_grad(); J += pv
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/sdf-esm-research/post_submission/experiments/06_identification/5-4d_neural_residual/run_ident_bump_nn.py", line 99, in prior_value_and_grad
+    with torch.no_grad(): C = prior_points()
+                              ^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/sdf-esm-research/post_submission/experiments/06_identification/5-4d_neural_residual/run_ident_bump_nn.py", line 94, in prior_points
+    geo = SDFGeometryProj(phi.sdf, T["bbox"], grad_fn=phi.grad, corner_min_turn_deg=45.0); Z = np.concatenate([np.asarray(L) for L in geo.oriented_loops(0.0)], 0)
+                                                                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/sdf-esm-research/post_submission/lib/geometry_sdf_proj.py", line 118, in oriented_loops
+    loops.append(self._canonical_start(self._refine_loop(ln, level), level))
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/sdf-esm-research/post_submission/lib/geometry_sdf_proj.py", line 87, in _refine_loop
+    ln, _ = self.project(ln, level)
+            ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/sdf-esm-research/post_submission/lib/geometry_sdf_proj.py", line 55, in project
+    g = self.grad(x[act])
+        ^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/sdf-esm-research/post_submission/lib/geometry_sdf_proj.py", line 43, in grad
+    return np.asarray(self.grad_fn(pts))
+                      ^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/sdf-esm-research/post_submission/lib/diffesm.py", line 43, in grad
+    y = self.phi_fn(x); g, = torch.autograd.grad(y, x, torch.ones_like(y))
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/sdf-esm-research/.venv/lib/python3.12/site-packages/torch/autograd/__init__.py", line 594, in grad
+    result = _engine_run_backward(
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/sdf-esm-research/.venv/lib/python3.12/site-packages/torch/autograd/graph.py", line 1072, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: element 0 of tensors does not require grad and does not have a grad_fn

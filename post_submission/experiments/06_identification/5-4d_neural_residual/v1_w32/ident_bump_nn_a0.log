@@ -1,0 +1,12 @@
+[fem_cache] real_rect_bump h=0.02 k=1.832+0.01832j: ndof=232677 solved in 13.4s -> real_rect_bump_h0.02_k1.831832_0.018318_src1.1_1.4_rb1o0w10s0_a0W50x2.6.npz
+[fem_cache] real_rect_bump h=0.02 k=3.664+0.03664j: ndof=232677 solved in 13.2s -> real_rect_bump_h0.02_k3.663665_0.036637_src1.1_1.4_rb1o0w10s0_a0W50x2.6.npz
+[fem_cache] real_rect_bump h=0.02 k=5.495+0.05495j: ndof=232677 solved in 13.3s -> real_rect_bump_h0.02_k5.495497_0.054955_src1.1_1.4_rb1o0w10s0_a0W50x2.6.npz
+[fem_cache] real_rect_bump h=0.02 k=9.159+0.09159j: ndof=232677 solved in 13.4s -> real_rect_bump_h0.02_k9.159162_0.091592_src1.1_1.4_rb1o0w10s0_a0W50x2.6.npz
+[fem_cache] real_rect_bump h=0.02 k=12.82+0.1282j: ndof=232677 solved in 13.7s -> real_rect_bump_h0.02_k12.822827_0.128228_src1.1_1.4_rb1o0w10s0_a0W50x2.6.npz
+[fem_cache] real_rect_bump h=0.02 k=18.32+0.1832j: ndof=232677 solved in 14.3s -> real_rect_bump_h0.02_k18.318325_0.183183_src1.1_1.4_rb1o0w10s0_a0W50x2.6.npz
+[    86s] truth real_rect_bump a 0.0 W 0.5, model res, stages [[100.0, 200.0], [100.0, 200.0], [300.0], [500.0], [700.0, 1000.0]], M 10, FEM ready
+[    86s] neural residual: 1953 weights (pe 6 octaves -> finest wavelength 0.156 m on the long wall, width 32, depth 2, s_out 0.1 m), gate r0 0.3 m (dead zone 0.1 m), output prior std 0.1 m on 108 skeleton points
+[    89s] stage 0 [100.0, 200.0] it   0 obj       0.14 | walls err mm [-45.8 -58.6 -65.9  74.1] | beta 0.040+0.010j 0.040+0.010j 0.040+0.010j 0.040+0.010j | max|psi| 0.0 cm (3s)
+[   105s] stage 0 [100.0, 200.0] it  20 obj     -86.42 | walls err mm [-18.1   4.2  -9.5  14.1] | beta 0.004+0.004j 0.033+0.027j 0.098+0.070j 0.021+0.027j | max|psi| 0.0 cm (19s)
+[   126s] stage 0 [100.0, 200.0] it  40 obj     -94.29 | walls err mm [-6.6  5.6  6.3  9.4] | beta 0.003-0.009j 0.029+0.060j 0.101+0.059j 0.023+0.011j | max|psi| 0.0 cm (40s)
+[   147s] stage 0 [100.0, 200.0] it  60 obj     -94.92 | walls err mm [-6.8  5.1  3.8  7.9] | beta 0.003-0.005j 0.029+0.050j 0.101+0.058j 0.023+0.011j | max|psi| 0.0 cm (60s)

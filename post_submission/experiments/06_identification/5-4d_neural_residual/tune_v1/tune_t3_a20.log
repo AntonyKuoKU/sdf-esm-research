@@ -1,0 +1,41 @@
+[    74s] truth real_rect_bump a 0.2 W 0.5, model res, stages [[100.0, 200.0], [100.0, 200.0], [300.0], [500.0], [700.0, 1000.0]], M 10, FEM ready
+[    74s] neural residual: 10113 weights (pe 6 octaves -> finest wavelength 0.156 m on the long wall, width 64, depth 3, s_out 0.1 m), gate r0 0.3 m (dead zone 0.1 m), output prior std 0.1 m on 108 skeleton points
+[    78s] stage 0 [100.0, 200.0] it   0 obj      -0.23 | walls err mm [-45.8 -58.6 -65.9  74.1] | beta 0.040+0.010j 0.040+0.010j 0.040+0.010j 0.040+0.010j | max|psi| 0.0 cm (4s)
+[   107s] stage 0 [100.0, 200.0] it  20 obj     -62.95 | walls err mm [-16.   17.6 -21.    5.8] | beta 0.037-0.069j 0.014-0.001j 0.115+0.055j 0.010+0.020j | max|psi| 0.0 cm (34s)
+[   135s] stage 0 [100.0, 200.0] it  40 obj     -72.09 | walls err mm [  7.9  32.5 -12.7 -10.1] | beta 0.032-0.112j 0.012+0.026j 0.103+0.033j 0.011-0.001j | max|psi| 0.0 cm (61s)
+[   159s] stage 0 [100.0, 200.0] it  60 obj     -73.01 | walls err mm [ 15.1  30.7  -9.2 -13.4] | beta 0.033-0.101j 0.014+0.028j 0.106+0.028j 0.011-0.014j | max|psi| 0.0 cm (85s)
+[   182s] stage 0 [100.0, 200.0] it  80 obj     -73.20 | walls err mm [ 17.7  32.5  -9.3 -13.7] | beta 0.030-0.106j 0.015+0.030j 0.106+0.029j 0.012-0.018j | max|psi| 0.0 cm (109s)
+[   206s] stage 0 [100.0, 200.0] it  99 obj     -73.23 | walls err mm [ 18.6  32.7  -9.  -13.7] | beta 0.030-0.106j 0.015+0.031j 0.106+0.029j 0.012-0.020j | max|psi| 0.0 cm (132s)
+[   206s] stage 0 END: wall rms 20.5 mm, |beta err| [0.108 0.015 0.022 0.031], bump height est 0.0 / true 20.0 cm, profile rms bump 98.4 / flat 30.0 mm
+/Users/antonykuo/Desktop/sdf-esm-research/post_submission/experiments/06_identification/5-4d_neural_residual/run_ident_bump_nn.py:91: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:821.)
+  return float(v), [torch.zeros_like(p) if p.grad is None else p.grad.detach().clone() for p in net.params]
+[   207s] stage 1 [100.0, 200.0] it   0 obj     -73.24 | walls err mm [ 28.6  22.7   1.  -23.7] | beta 0.040-0.116j 0.025+0.041j 0.096+0.039j 0.002-0.030j | max|psi| 1.5 cm (134s)
+[   232s] stage 1 [100.0, 200.0] it  20 obj     -77.34 | walls err mm [ 12.   40.2   9.9 -17.8] | beta 0.034-0.105j 0.022+0.044j 0.103+0.034j 0.010-0.025j | max|psi| 1.4 cm (158s)
+[   254s] stage 1 [100.0, 200.0] it  40 obj     -84.31 | walls err mm [ 17.9  39.8  -2.5 -13.8] | beta 0.029-0.093j 0.019+0.036j 0.104+0.034j 0.014-0.024j | max|psi| 1.8 cm (181s)
+[   278s] stage 1 [100.0, 200.0] it  60 obj     -94.41 | walls err mm [ 17.7  44.3  -1.3 -10.2] | beta 0.029-0.087j 0.025+0.042j 0.106+0.042j 0.012-0.027j | max|psi| 2.3 cm (204s)
+[   302s] stage 1 [100.0, 200.0] it  80 obj    -104.39 | walls err mm [16.4 46.7 -0.8 -6.4] | beta 0.032-0.081j 0.028+0.046j 0.108+0.047j 0.012-0.029j | max|psi| 2.8 cm (228s)
+[   325s] stage 1 [100.0, 200.0] it  99 obj    -106.82 | walls err mm [16.7 52.3 -0.3 -7.2] | beta 0.033-0.075j 0.031+0.047j 0.108+0.048j 0.012-0.028j | max|psi| 3.5 cm (252s)
+[   325s] stage 1 END: wall rms 27.7 mm, |beta err| [0.079 0.017 0.008 0.039], bump height est 5.2 / true 20.0 cm, profile rms bump 69.8 / flat 42.3 mm
+[   328s] stage 2 [100.0, 200.0, 300.0] it   0 obj     -79.24 | walls err mm [  6.7  42.3 -10.3   2.8] | beta 0.023-0.085j 0.021+0.037j 0.118+0.038j 0.002-0.038j | max|psi| 12.8 cm (254s)
+[   364s] stage 2 [100.0, 200.0, 300.0] it  20 obj    -116.89 | walls err mm [ 20.4  13.  -14.1   4.3] | beta 0.030-0.045j 0.024+0.019j 0.099+0.059j 0.013-0.015j | max|psi| 5.1 cm (290s)
+[   398s] stage 2 [100.0, 200.0, 300.0] it  40 obj    -113.31 | walls err mm [ 18.2  16.8 -13.3   9.5] | beta 0.027-0.033j 0.022+0.016j 0.105+0.066j 0.017-0.019j | max|psi| 4.8 cm (325s)
+[   435s] stage 2 [100.0, 200.0, 300.0] it  60 obj    -146.24 | walls err mm [ 16.4  18.4 -11.5  11.6] | beta 0.024-0.042j 0.023+0.021j 0.102+0.069j 0.016-0.015j | max|psi| 6.2 cm (361s)
+[   475s] stage 2 [100.0, 200.0, 300.0] it  80 obj    -165.74 | walls err mm [13.8 20.6 -9.4 11.7] | beta 0.023-0.039j 0.024+0.022j 0.102+0.069j 0.016-0.010j | max|psi| 5.0 cm (401s)
+[   509s] stage 2 [100.0, 200.0, 300.0] it  99 obj    -176.63 | walls err mm [12.8 21.8 -7.7 11.5] | beta 0.023-0.038j 0.026+0.021j 0.101+0.070j 0.016-0.007j | max|psi| 4.4 cm (435s)
+[   509s] stage 2 END: wall rms 14.4 mm, |beta err| [0.04  0.01  0.02  0.017], bump height est 13.2 / true 20.0 cm, profile rms bump 35.4 / flat 15.1 mm
+[   513s] stage 3 [100.0, 200.0, 300.0, 500.0] it   0 obj     -95.61 | walls err mm [ 22.8  31.8 -17.7   1.5] | beta 0.033-0.028j 0.016+0.031j 0.091+0.080j 0.006+0.003j | max|psi| 11.6 cm (440s)
+[   582s] stage 3 [100.0, 200.0, 300.0, 500.0] it  20 obj      42.01 | walls err mm [17.4 28.6 -8.9  9.4] | beta 0.026-0.040j 0.039-0.000j 0.097+0.053j 0.013-0.048j | max|psi| 12.5 cm (508s)
+/Users/antonykuo/Desktop/sdf-esm-research/post_submission/lib/geometry_sdf_proj.py:165: RuntimeWarning: invalid value encountered in divide
+  ti /= np.linalg.norm(ti, axis=1, keepdims=True); to /= np.linalg.norm(to, axis=1, keepdims=True)
+[   708s] stage 3 [100.0, 200.0, 300.0, 500.0] it  40 obj      60.42 | walls err mm [  2.6 -12.5 -14.7 -13.5] | beta 0.075-0.031j 0.067-0.004j 0.115+0.069j 0.042-0.053j | max|psi| 23.3 cm (635s)
+[   857s] stage 3 [100.0, 200.0, 300.0, 500.0] it  60 obj       8.53 | walls err mm [  4.  -13.7 -24.   -9.8] | beta 0.079-0.020j 0.075-0.014j 0.106+0.062j 0.048-0.051j | max|psi| 14.3 cm (783s)
+[   968s] stage 3 [100.0, 200.0, 300.0, 500.0] it  80 obj     -12.71 | walls err mm [  3.9 -12.6 -27.9  -8.8] | beta 0.077-0.002j 0.071-0.014j 0.098+0.062j 0.038-0.041j | max|psi| 10.2 cm (894s)
+[  1050s] stage 3 [100.0, 200.0, 300.0, 500.0] it  99 obj     -45.42 | walls err mm [ 16.   -3.5 -21.6  -7.8] | beta 0.070+0.020j 0.058-0.015j 0.093+0.067j 0.020-0.024j | max|psi| 9.4 cm (976s)
+[  1050s] stage 3 END: wall rms 14.1 mm, |beta err| [0.063 0.053 0.018 0.034], bump height est 11.3 / true 20.0 cm, profile rms bump 61.3 / flat 15.9 mm
+[  1075s] stage 4 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it   0 obj     -69.25 | walls err mm [ 26.    6.5 -11.6   2.2] | beta 0.060+0.010j 0.048-0.025j 0.103+0.057j 0.010-0.014j | max|psi| 12.1 cm (1001s)
+/Users/antonykuo/Desktop/sdf-esm-research/post_submission/lib/geometry_sdf_proj.py:182: RuntimeWarning: invalid value encountered in divide
+  d1 /= np.linalg.norm(d1); d2 /= np.linalg.norm(d2)
+/Users/antonykuo/Desktop/sdf-esm-research/.venv/lib/python3.12/site-packages/numpy/linalg/_linalg.py:2406: RuntimeWarning: invalid value encountered in det
+  r = _umath_linalg.det(a, signature=signature)
+[  1317s] stage 4 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  20 obj      75.17 | walls err mm [ 43.2  26.3  12.6 -23.9] | beta 0.153+0.033j 0.103+0.039j 0.135+0.101j 0.059-0.069j | max|psi| 16.1 cm (1244s)

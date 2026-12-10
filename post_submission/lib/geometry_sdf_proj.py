@@ -145,6 +145,15 @@ class SDFGeometryProj(SDFGeometry):
         keep[0] = True
         return out[keep]
 
+    def corner_k(self, seg, i, nloc=20):
+        """vertex half-window for the wall-line fit at corner i: corner_window metres measured with the LOCAL chord length
+        (mean of the segments within nloc vertices), not the loop mean.  With a curved residual elsewhere on the loop the
+        refinement makes the mean chord much shorter than the chords near the (straight) corner, the global k then reaches
+        1-2 dm along the wall, the fitted lines pick up the residual and the snap test fails (5-4 (d), 12/10).  Identical to
+        the old global k for polygons (uniform chords)."""
+        n = len(seg); idx = (np.arange(i - nloc, i + nloc + 1)) % n
+        return max(int(np.ceil(self.corner_window/max(seg[idx].mean(), 1e-12))), 2)
+
     def corner_indices(self, ln, level=0.0):
         """Indices of corner vertices of a refined closed polyline (local maxima
         of the turning angle between mean tangents over `corner_window` metres),
@@ -167,8 +176,9 @@ class SDFGeometryProj(SDFGeometry):
         corners = sorted(int(g[np.argmax(np.abs(turn[g]))]) for g in groups)
         ln = ln.copy()
         for i in corners:                       # snap to the intersection of the two wall lines,
-            p1 = ln[(i - 2*k) % n]; d1 = ln[(i - k) % n] - p1      # fitted on windows that exclude
-            p2 = ln[(i + 2*k) % n]; d2 = p2 - ln[(i + k) % n]      # the corner-cutting vertices
+            k = self.corner_k(seg, i)           # fitted on windows that exclude the corner-cutting vertices
+            p1 = ln[(i - 2*k) % n]; d1 = ln[(i - k) % n] - p1
+            p2 = ln[(i + 2*k) % n]; d2 = p2 - ln[(i + k) % n]
             d1 /= np.linalg.norm(d1); d2 /= np.linalg.norm(d2)
             A = np.array([d1, -d2]).T
             if abs(np.linalg.det(A)) > 1e-6:
