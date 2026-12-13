@@ -91,9 +91,10 @@ class TorchPhi:
         g["Zt"], g["colt"], g["nt"] = torch tensors differentiable w.r.t. every tensor phi_fn depends on (autograd through the
         projection, the canonical start, the corner snapping and the arc-length resampling with frozen counts).  Replaces the
         finite differences of the sampling map (one geometry() per parameter) -> usable for SDF residuals with hundreds of
-        coefficients.  Requires frozen counts (self.frozen, switched on here) and no wedge bases."""
+        coefficients.  Requires frozen counts (self.frozen, switched on here).  Wedge bases (self.wedges): detected from the SDF in
+        numpy and returned as `extra`; likelihood_torch evaluates their columns at the differentiable points (lib/corner_basis_t.py), the
+        corner itself is a constant -> exact for residual weights (gated away from the corners), FD needed for the skeleton (12/14)."""
         from tsampler import level_set_t
-        if self.wedges: raise ValueError("geometry_t: wedge (corner) bases are not differentiated; set phi.wedges = False")
         if self.frozen is None: self.frozen = {}
         geo = SDFGeometryProj(self.sdf, self.bbox, grid_h=grid_h, grad_fn=self.grad, corner_min_turn_deg=self.corner_min_turn); lam = cfg.wavelength
         key = round(float(np.real(cfg.k)), 6); fz = self.frozen.get(key); loops_at = {}
@@ -105,7 +106,7 @@ class TorchPhi:
             Zt, _, cZ = level_set_t(self.phi_fn, geo, cfg.delta_frac*lam, cfg.es_spacing_frac*lam, counts=None if fz is None else fz[0], split=self.z_split, loops=oloops(cfg.delta_frac*lam))
             colt, nt, cc = level_set_t(self.phi_fn, geo, 0.0, cfg.col_spacing_frac*lam, counts=None if fz is None else fz[1], split=True, loops=oloops(0.0))
             if fz is None: self.frozen[key] = (cZ, cc)
-            return dict(Z=Zt.detach().numpy(), col=colt.detach().numpy(), n=nt.detach().numpy(), Zt=Zt, colt=colt, nt=nt, extra=None, geo=geo, counts=(cZ, cc))
+            return dict(Z=Zt.detach().numpy(), col=colt.detach().numpy(), n=nt.detach().numpy(), Zt=Zt, colt=colt, nt=nt, extra=corner_bases_from_sdf(geo, cfg.k, 2) if self.wedges else None, geo=geo, counts=(cZ, cc))
         from scipy.spatial import cKDTree
         from autodelta import auto_discretisation
         loops = oloops(0.0); cent = np.array([L.mean(0) for L in loops])
@@ -131,7 +132,7 @@ class TorchPhi:
         if fz is None: self.frozen[key] = (info, cent0, {k2: v[2] for k2, v in cache.items()})
         emp = torch.zeros((0, 2))
         Zt = torch.cat(Zs, 0) if Zs else emp; colt = torch.cat(cols, 0) if cols else emp; nt = torch.cat(ns, 0) if ns else emp
-        return dict(Z=Zt.detach().numpy(), col=colt.detach().numpy(), n=nt.detach().numpy(), Zt=Zt, colt=colt, nt=nt, extra=None, geo=geo, counts=None, loops=info)
+        return dict(Z=Zt.detach().numpy(), col=colt.detach().numpy(), n=nt.detach().numpy(), Zt=Zt, colt=colt, nt=nt, extra=corner_bases_from_sdf(geo, cfg.k, 2) if self.wedges else None, geo=geo, counts=None, loops=info)
 
 
 # ----------------------------------------------------------------------------- assembly (mirrors solve_esm_aug, beta unknown, rigid)

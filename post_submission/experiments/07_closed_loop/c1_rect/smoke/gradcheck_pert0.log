@@ -1,0 +1,19 @@
+[     6s] truth real_rect objs [['disc', [3.6, 2.9, 0.3]], ['rbox', [3.3, 0.9, 0.35, 0.25]]], model nn, stages [[100.0, 200.0], [100.0, 200.0], [300.0], [500.0], [700.0, 1000.0]], eval [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0, 1250.0, 1500.0], M 10, FEM ready
+[     6s] model nn: skeleton 18 params + residuals 29315 weights (walls pe 6, objects pe 4, 64 x 3, s_out 0.1); start walls [-90. -85. -65. -89.] mm, centres [199, 175] mm off, r0 0.3
+[     6s] gradcheck: max|psi| walls / obj1 / obj2 [0. 0. 0.] cm
+[    14s] gradcheck theta x0       autograd -3.597791e+01 FD -3.598151e+01 ratio 0.9999
+[    17s] gradcheck theta y1       autograd -5.074611e+01 FD -5.074675e+01 ratio 1.0000
+[    21s] gradcheck beta0 re       autograd +1.445348e+00 FD +1.445347e+00 ratio 1.0000
+[    25s] gradcheck obj1 cx        autograd -9.193638e+00 FD -9.193660e+00 ratio 1.0000
+[    28s] gradcheck obj1 r0        autograd -1.366841e+01 FD -1.366766e+01 ratio 1.0001
+[    32s] gradcheck obj2 cy        autograd -6.909221e+00 FD -6.909260e+00 ratio 1.0000
+[    35s] gradcheck net0 W0[0,0]   autograd +0.000000e+00 FD +0.000000e+00 ratio nan
+[    38s] gradcheck net0 Wlast[3]  autograd +2.946283e+00 FD +2.945532e+00 ratio 1.0003
+[    41s] gradcheck net0 blast     autograd -4.096405e+00 FD -4.096407e+00 ratio 1.0000
+[    44s] gradcheck net1 W0[0,0]   autograd +0.000000e+00 FD +0.000000e+00 ratio nan
+[    47s] gradcheck net1 Wlast[3]  autograd -1.879033e+01 FD -1.876912e+01 ratio 1.0011
+[    51s] gradcheck net1 blast     autograd +1.366841e+00 FD +1.367113e+00 ratio 0.9998
+[    54s] gradcheck net2 W0[0,0]   autograd +0.000000e+00 FD +0.000000e+00 ratio nan
+[    57s] gradcheck net2 Wlast[3]  autograd -1.414496e+01 FD -1.413791e+01 ratio 1.0005
+[    60s] gradcheck net2 blast     autograd +3.259079e+00 FD +3.258713e+00 ratio 1.0001
+[    60s] GRADCHECK DONE

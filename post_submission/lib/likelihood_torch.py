@@ -98,6 +98,15 @@ def nll_high_t(P, ys, variance="band", noise_rel=1e-3, known_a=True):
 
 
 # ----------------------------------------------------------------------------- driver: value and gradient w.r.t. phi.params
+def _wedge_t(g, mics_t):
+    """wedge columns for the torch path: fields at the mics are constants, the BC rows are evaluated at the DIFFERENTIABLE
+    collocation points (lib/corner_basis_t.py); the corner position/angle are constants (see TorchPhi.geometry_t)."""
+    ex = g.get("extra")
+    if ex is None: return None
+    from corner_basis_t import to_torch
+    ext = to_torch(ex); return dict(obs=torch.as_tensor(ex.field(mics_t.detach().numpy())), gq=ext.grad(g["colt"]), col=ext.field(g["colt"]))
+
+
 def _leaves(g, mics):
     Z = torch.as_tensor(g["Z"]).requires_grad_(True); col = torch.as_tensor(g["col"]).requires_grad_(True); n = torch.as_tensor(g["n"]).requires_grad_(True)
     ex = g["extra"]; W = None
@@ -127,7 +136,7 @@ def value_and_grad(phi, cfgs, mics, ys, beta_fn, obj="low", known_source=False, 
     mics_t = torch.as_tensor(mics); src_t = torch.as_tensor(np.array([cfgs[0].src]))
     for p in phi.params: p.grad = None
     if sampling == "torch":
-        geoms = [phi.geometry_t(c) for c in cfgs]; leaves = [(g["Zt"], g["colt"], g["nt"], None) for g in geoms]
+        geoms = [phi.geometry_t(c) for c in cfgs]; leaves = [(g["Zt"], g["colt"], g["nt"], _wedge_t(g, mics_t)) for g in geoms]
     else:
         geoms = [phi.geometry(c) for c in cfgs]; leaves = [_leaves(g, mics) for g in geoms]
     lo = [i for i, c in enumerate(cfgs) if obj == "low" or (obj == "mix" and c.f < split)]; hi = [i for i in range(len(cfgs)) if i not in lo]

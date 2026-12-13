@@ -1,0 +1,9 @@
+[00:13] start closed_loop_rect_M10.log
+[00:13] start closed_loop_rect_M40.log
+[00:13] start closed_loop_rect_M5.log
+[01:54] end closed_loop_rect_M5.log 0
+[01:55] start closed_loop_rect_M20.log
+[02:08] end closed_loop_rect_M10.log 0
+[02:16] end closed_loop_rect_M40.log 0
+[03:09] end closed_loop_rect_M20.log 0
+QUEUE DONE

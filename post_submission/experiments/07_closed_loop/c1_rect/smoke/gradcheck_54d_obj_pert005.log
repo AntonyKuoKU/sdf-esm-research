@@ -1,0 +1,14 @@
+[     4s] truth real_rect (box [3.3, 0.9, 0.35, 0.25]), model res, stages [[100.0, 200.0], [100.0, 200.0], [300.0], [500.0], [700.0, 1000.0]], M 10, FEM ready
+[     4s] model res: object params 3 + neural residual 9601 weights (pe 4 -> finest wavelength 0.075 m at r0 0.3, width 64, depth 3, s_out 0.1, radial gate 0.3-0.6 r0); start walls [-56. -69. -56.  84.] mm, centre 194 mm off, prior std 0.1 m on 36 circle points
+[     4s] gradcheck: max|psi| on the skeleton circle 0.6 cm
+[     7s] gradcheck theta x0   autograd -1.701518e+01 FD -1.701499e+01 ratio 1.0000
+[     9s] gradcheck theta y1   autograd +2.547825e+01 FD +2.547966e+01 ratio 0.9999
+[    10s] gradcheck obj cx     autograd -8.076469e+00 FD -8.051818e+00 ratio 1.0031
+[    11s] gradcheck obj cy     autograd +8.802501e+00 FD +8.799688e+00 ratio 1.0003
+[    12s] gradcheck obj r0/hw  autograd +1.544659e+00 FD +1.575978e+00 ratio 0.9801
+[    14s] gradcheck W0[0,0]    autograd +3.750151e-03 FD +3.749626e-03 ratio 1.0001
+[    15s] gradcheck b0[3]      autograd -7.815343e-04 FD -7.811217e-04 ratio 1.0005
+[    16s] gradcheck Wlast[0]   autograd +4.099555e+00 FD +4.099638e+00 ratio 1.0000
+[    18s] gradcheck Wlast[7]   autograd -2.155618e+00 FD -2.155784e+00 ratio 0.9999
+[    19s] gradcheck blast      autograd +2.974408e-01 FD +2.974964e-01 ratio 0.9998
+[    19s] GRADCHECK DONE
