@@ -44,6 +44,7 @@ ap.add_argument("--model", default="nn", choices=["nn", "skel"], help="nn: skele
 ap.add_argument("--start_err", type=float, default=0.10); ap.add_argument("--obj_err", type=float, default=0.20); ap.add_argument("--r_start", type=float, default=0.30)
 ap.add_argument("--gradcheck", type=int, default=0); ap.add_argument("--gc_h", type=float, default=1e-4); ap.add_argument("--gc_pert", type=float, default=0.02)
 ap.add_argument("--tag", default="")
+ap.add_argument("--breakdown", default="", help="C4: path of a finished closed_loop_rect*.json; load its parameters, swap walls / beta / objects with the truth one at a time, reconstruct, write breakdown_rect{tag}.json and exit")
 args = ap.parse_args(); t00 = time.time(); log = lambda s: print(f"[{time.time()-t00:6.0f}s] {s}", flush=True)
 HERE = Path(__file__).resolve().parent; JF = HERE/f"closed_loop_rect{args.tag}.json"
 STAGES = [[float(x) for x in s.split(",")] for s in args.stages.split(";")]
@@ -164,6 +165,36 @@ def recon_nmse(R):
     for ctx, i in zip(ctxs, ev):
         m = Model(R, ctx.cfg, ctx.pin); x, _ = m.solve_loo(mics, p_obs[i]); out.append(float(b.nmse_db(m.field_at_pin(x)[ctx.mask], ctx.p_gt[ctx.mask])))
     return out
+
+# ---------------------------------------------------------------- C4: error breakdown of a finished run (no optimisation)
+if args.breakdown:
+    run = json.loads(Path(args.breakdown).read_text()); assert run["args"]["M"] == args.M and run["args"]["seed"] == args.seed, "breakdown: --M/--seed must match the json"
+    with torch.no_grad():
+        theta.copy_(torch.tensor(run["theta"])); betas.copy_(torch.tensor(run["betas"]))
+        for o, v in zip(objs, run["objs"]): o.copy_(torch.tensor(v))
+        for n, ps in zip(nets, run["net_params"]):
+            for q, v in zip(n.params, ps): q.copy_(torch.tensor(v))
+    sdf_est = phi.sdf; room_true = make_rect(seed=args.seed, objs=False)["sdf"](); beta_true_c = np.array([complex(*bb) for bb in B_TRUE])
+    def room_est(pts):
+        with torch.no_grad(): return (box_sdf_t(torch.as_tensor(np.atleast_2d(pts)), theta[0], theta[1], theta[2], theta[3]) + (psi_w(torch.as_tensor(np.atleast_2d(pts))) if NN else 0.0)).numpy()
+    def objs_est(pts): return np.minimum(obj_sdf_np(0)(pts), obj_sdf_np(1)(pts))
+    def objs_true(pts): return np.minimum(SDF_OBJ_TRUE[0](np.atleast_2d(pts)), SDF_OBJ_TRUE[1](np.atleast_2d(pts)))
+    def make_R(walls, beta, objects):
+        room = room_true if walls else room_est; ob = objs_true if objects else objs_est; bw = beta_true_c if beta else np.array([complex(*bb) for bb in betas.detach().numpy()])
+        th = TH_TRUE if walls else theta.detach().numpy()
+        def wd(pts): pts = np.atleast_2d(pts); return np.stack([np.abs(pts[:, 1] - th[1]), np.abs(pts[:, 0] - th[2]), np.abs(pts[:, 1] - th[3]), np.abs(pts[:, 0] - th[0])], 1)
+        def sdf(pts): pts = np.atleast_2d(pts); return np.maximum(room(pts), -ob(pts))
+        def beta_imp(pts):
+            pts = np.atleast_2d(pts); out = bw[np.argmin(wd(pts), 1)].copy(); out[np.abs(ob(pts)) < wd(pts).min(1)] = 0.0; return out
+        return dict(name="bd", label="", bbox=T["bbox"], sdf=lambda: sdf, beta_imp=beta_imp, true_corners=[], src=T["src"])
+    VAR = [("est", 0, 0, 0), ("walls_true", 1, 0, 0), ("beta_true", 0, 1, 0), ("objs_true", 0, 0, 1), ("only_walls_est", 0, 1, 1), ("only_beta_est", 1, 0, 1), ("only_objs_est", 1, 1, 0), ("true", 1, 1, 1)]
+    out = {}
+    for name, w, bb, ob in VAR:
+        out[name] = recon_nmse(make_R(w, bb, ob)); log(f"breakdown {name:15s} {np.round(out[name], 1)}")
+    out["true_ref"] = recon_nmse(T); log(f"breakdown {'true (T)':15s} {np.round(out['true_ref'], 1)}  (json est {np.round(run['recon_dB']['est'], 1)}, json true {np.round(run['recon_dB']['true'], 1)})")
+    (HERE/f"breakdown_rect{args.tag}.json").write_text(json.dumps(dict(M=args.M, seed=args.seed, eval_freqs=EVAL, source=str(args.breakdown), recon_dB=out, wall_rms_mm=run["wall_rms_mm"], outline_rms_mm=run["outline_rms_mm"],
+                                                                      beta_err=run["beta_err"], objects=run["objects"]), indent=1) + "\n")
+    log("BREAKDOWN DONE"); sys.exit(0)
 
 # ---------------------------------------------------------------- optional FD gradient check at 200 Hz
 if args.gradcheck:
