@@ -19,14 +19,20 @@ import torch
 
 class ResidualMLP:
     """psi(u) for u (N,2) in the skeleton frame.  Parameters are a flat list of float64 leaf tensors (TorchPhi.params)."""
-    def __init__(self, pe=5, width=32, depth=2, s_out=0.10, seed=0, zero_last=True, out="linear", a_max=0.40, b0=-4.0):
+    def __init__(self, pe=5, width=32, depth=2, s_out=0.10, seed=0, zero_last=True, out="linear", a_max=0.40, b0=-4.0, a_min=0.20):
         """out: output map of the raw last-layer value h (zero at initialisation).
            linear  : psi = s_out h                              (unbounded; the 5-4 (d) default)
            tanh    : psi = a_max tanh(s_out h / a_max)          (|psi| < a_max, psi = 0 and slope s_out at h = 0)
-           sigmoid : psi = a_max sigmoid(4 s_out h / a_max + b0) (0 < psi < a_max, one-sided; psi = a_max sigmoid(b0) at h = 0)"""
+           sigmoid : psi = a_max sigmoid(4 s_out h / a_max + b0) (0 < psi < a_max, one-sided; psi = a_max sigmoid(b0) at h = 0)
+           Two-sided bounded maps, -a_min < psi < a_max (bumps up to a_max AND dents down to a_min; 5-4 (h)):
+           sigmoid2: psi = R sigmoid(4 s_out h / R + c) - a_min,  R = a_max + a_min, c = logit(a_min / R)   (ONE shifted sigmoid:
+                     psi = 0 exactly at h = 0, slope 4 s_out (a_min/R)(a_max/R) there -> an asymmetric tanh)
+           dsig    : psi = a_max sigmoid(4 s_out h1 / a_max + b0) - a_min sigmoid(4 s_out h2 / a_min + b0)   (TWO output units, a bump
+                     channel minus a dent channel; each keeps the saturated, slow start of the one-sided sigmoid;
+                     psi = (a_max - a_min) sigmoid(b0) at h = 0)"""
         g = torch.Generator().manual_seed(seed)
-        self.pe, self.width, self.depth, self.s_out = pe, width, depth, s_out; self.out, self.a_max, self.b0 = out, a_max, b0
-        d0 = 2 + 4*pe; dims = [d0] + [width]*depth + [1]; self.params = []
+        self.pe, self.width, self.depth, self.s_out = pe, width, depth, s_out; self.out, self.a_max, self.b0, self.a_min = out, a_max, b0, a_min
+        d0 = 2 + 4*pe; dims = [d0] + [width]*depth + [2 if out == "dsig" else 1]; self.params = []
         for i in range(len(dims) - 1):
             fan_in = dims[i]
             W = torch.randn(dims[i + 1], fan_in, generator=g, dtype=torch.float64)/math.sqrt(fan_in)
@@ -48,7 +54,12 @@ class ResidualMLP:
             W, b = self.params[2*i], self.params[2*i + 1]
             h = h @ W.T + b
             if i < L - 1: h = torch.tanh(h)
+        if self.out == "dsig":
+            h = self.s_out*h
+            return self.a_max*torch.sigmoid(4.0*h[..., 0]/self.a_max + self.b0) - self.a_min*torch.sigmoid(4.0*h[..., 1]/self.a_min + self.b0)
         h = self.s_out*h.squeeze(-1)
+        if self.out == "sigmoid2":
+            R = self.a_max + self.a_min; return R*torch.sigmoid(4.0*h/R + math.log(self.a_min/self.a_max)) - self.a_min
         if self.out == "tanh": return self.a_max*torch.tanh(h/self.a_max)
         if self.out == "sigmoid": return self.a_max*torch.sigmoid(4.0*h/self.a_max + self.b0)
         return h

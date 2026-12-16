@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/Users/antonykuo/Desktop/sdf-esm-research/post_submission/experiments/06_identification/5-4h_two_sided_output/../5-4e_dent_multiwall/run_ident_feat_nn.py", line 57, in <module>
+    fems = [get_fem_room(T["name"], T, c.k) for c in cfgs]; ev = [fidx[f] for f in EVAL]; ctxs = [Context(sdf_t, geo_t, cfgs[i], fems[i]) for i in ev]
+                                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/sdf-esm-research/post_submission/lib/evalgeo.py", line 16, in __init__
+    self.p_refl_gt = fem.reflected(self.pin)
+                     ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/sdf-esm-research/post_submission/lib/fem_cache.py", line 22, in reflected
+    out[i:i+chunk] = self.basis.probes(P[i:i+chunk].T) @ self.u
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/sdf-esm-research/.venv/lib/python3.12/site-packages/skfem/assembly/basis/cell_basis.py", line 208, in probes
+    cells = self.mesh.element_finder(mapping=self.mapping)(*x)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/sdf-esm-research/.venv/lib/python3.12/site-packages/skfem/mesh/mesh_tri_1.py", line 452, in finder
+    return finder(x, y, _search_all=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/antonykuo/Desktop/sdf-esm-research/.venv/lib/python3.12/site-packages/skfem/mesh/mesh_tri_1.py", line 451, in finder
+    raise ValueError("Point is outside of the mesh.")
+ValueError: Point is outside of the mesh.

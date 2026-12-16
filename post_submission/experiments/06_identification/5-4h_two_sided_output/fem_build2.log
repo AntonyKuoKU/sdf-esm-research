@@ -1,0 +1,11 @@
+0:0.4:0.4:0.20 seed 3: wall 0 inward displacement min -0.1 max +19.9 cm
+0:0.4:0.4:0.20 seed 3: wall 1 inward displacement min -0.6 max +1.0 cm
+0:0.4:0.4:0.20 seed 3: wall 2 inward displacement min -0.5 max +1.0 cm
+0:0.4:0.4:0.20 seed 3: wall 3 inward displacement min -0.6 max +1.0 cm
+[fem_cache] real_rect_feat h=0.02 k=1.832+0.01832j: ndof=238896 solved in 9.3s -> real_rect_feat_h0.02_k1.831832_0.018318_src1.1_1.4_rb1o0w10s3_w0s0.4W0.4a+20.npz
+[fem_cache] real_rect_feat h=0.02 k=3.664+0.03664j: ndof=238896 solved in 9.2s -> real_rect_feat_h0.02_k3.663665_0.036637_src1.1_1.4_rb1o0w10s3_w0s0.4W0.4a+20.npz
+[fem_cache] real_rect_feat h=0.02 k=5.495+0.05495j: ndof=238896 solved in 9.1s -> real_rect_feat_h0.02_k5.495497_0.054955_src1.1_1.4_rb1o0w10s3_w0s0.4W0.4a+20.npz
+[fem_cache] real_rect_feat h=0.02 k=9.159+0.09159j: ndof=238896 solved in 9.1s -> real_rect_feat_h0.02_k9.159162_0.091592_src1.1_1.4_rb1o0w10s3_w0s0.4W0.4a+20.npz
+[fem_cache] real_rect_feat h=0.02 k=12.82+0.1282j: ndof=238896 solved in 9.1s -> real_rect_feat_h0.02_k12.822827_0.128228_src1.1_1.4_rb1o0w10s3_w0s0.4W0.4a+20.npz
+[fem_cache] real_rect_feat h=0.02 k=18.32+0.1832j: ndof=238896 solved in 9.0s -> real_rect_feat_h0.02_k18.318325_0.183183_src1.1_1.4_rb1o0w10s3_w0s0.4W0.4a+20.npz
+0:0.4:0.4:0.20 seed 3: FEM ready (56s)

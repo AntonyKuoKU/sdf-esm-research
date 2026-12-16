@@ -40,7 +40,8 @@ ap.add_argument("--w_from_stage", type=int, default=1, help="first stage in whic
 ap.add_argument("--prior_on", default="boundary", choices=["skeleton", "boundary"], help="where the pointwise prior on psi is evaluated: fixed skeleton points (12/10 runs: forces phi = 0 on the skeleton line under a bump -> sealed cavity / detached bump at a = 30 cm) or the current zero level set (= prior on the normal displacement, the analogue of the Gaussian-coefficient prior of 5-4 (a))")
 ap.add_argument("--psi_cap", type=float, default=0.005, help="trust region: max |delta psi| per optimiser step on the skeleton (m); 0 = off")
 ap.add_argument("--warmup", type=int, default=10, help="linear lr warm-up iterations at the start of every stage (Adam is re-created per stage)")
-ap.add_argument("--out", default="linear", choices=["linear", "tanh", "sigmoid"], help="output map of the residual (lib/nnres.ResidualMLP): linear = unbounded (5-4 (d)), tanh = bounded |psi| < a_max, sigmoid = one-sided 0 < psi < a_max")
+ap.add_argument("--out", default="linear", choices=["linear", "tanh", "sigmoid", "sigmoid2", "dsig"], help="output map of the residual (lib/nnres.ResidualMLP): linear = unbounded (5-4 (d)), tanh = bounded |psi| < a_max, sigmoid = one-sided 0 < psi < a_max, sigmoid2 / dsig = two-sided -a_min < psi < a_max (one shifted sigmoid / bump channel minus dent channel, 5-4 (h))")
+ap.add_argument("--a_min", type=float, default=0.20, help="lower bound (dent depth) of the residual for --out sigmoid2 / dsig (m)")
 ap.add_argument("--marg", type=float, default=0.4, help="wall profiles are evaluated on s in [marg, L - marg] (0.4 = clear of the corner gate; 0.05 for features near a corner, 5-4 (g))")
 ap.add_argument("--a_max", type=float, default=0.40, help="bound of the residual for --out tanh / sigmoid (m)"); ap.add_argument("--b0", type=float, default=-4.0, help="sigmoid offset: psi = a_max sigmoid(b0) at initialisation")
 ap.add_argument("--outdir", default="", help="directory for the result JSON (default: this folder)")
@@ -68,7 +69,7 @@ th0 = TH_TRUE + args.start_err*rng.choice([-1, 1], 4)*rng.uniform(0.5, 1.0, 4); 
 
 # ---------------------------------------------------------------- model: rectangle skeleton + gated NEURAL residual in the room frame
 theta = torch.tensor(th0); betas = torch.tensor(b0)
-net = ResidualMLP(pe=args.pe, width=args.width, depth=args.depth, s_out=args.s_out, seed=args.seed, out=args.out, a_max=args.a_max, b0=args.b0); K = net.n_params()
+net = ResidualMLP(pe=args.pe, width=args.width, depth=args.depth, s_out=args.s_out, seed=args.seed, out=args.out, a_max=args.a_max, b0=args.b0, a_min=args.a_min); K = net.n_params()
 nb = int(round((5.0 - 2*args.r0)/args.spacing)) + 1; nr = int(round((4.0 - 2*args.r0)/args.spacing)) + 1
 TB = torch.linspace(0, 1, nb); TR = torch.linspace(0, 1, nr)
 TBd = torch.linspace(0, 1, 4*nb); TRd = torch.linspace(0, 1, 4*nr)      # 4x denser skeleton samples for the step cap
