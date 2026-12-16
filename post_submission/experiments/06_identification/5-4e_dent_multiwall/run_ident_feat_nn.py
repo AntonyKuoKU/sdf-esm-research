@@ -41,6 +41,7 @@ ap.add_argument("--prior_on", default="boundary", choices=["skeleton", "boundary
 ap.add_argument("--psi_cap", type=float, default=0.005, help="trust region: max |delta psi| per optimiser step on the skeleton (m); 0 = off")
 ap.add_argument("--warmup", type=int, default=10, help="linear lr warm-up iterations at the start of every stage (Adam is re-created per stage)")
 ap.add_argument("--out", default="linear", choices=["linear", "tanh", "sigmoid"], help="output map of the residual (lib/nnres.ResidualMLP): linear = unbounded (5-4 (d)), tanh = bounded |psi| < a_max, sigmoid = one-sided 0 < psi < a_max")
+ap.add_argument("--marg", type=float, default=0.4, help="wall profiles are evaluated on s in [marg, L - marg] (0.4 = clear of the corner gate; 0.05 for features near a corner, 5-4 (g))")
 ap.add_argument("--a_max", type=float, default=0.40, help="bound of the residual for --out tanh / sigmoid (m)"); ap.add_argument("--b0", type=float, default=-4.0, help="sigmoid offset: psi = a_max sigmoid(b0) at initialisation")
 ap.add_argument("--outdir", default="", help="directory for the result JSON (default: this folder)")
 ap.add_argument("--model", default="res", choices=["res", "rect"]); ap.add_argument("--start_err", type=float, default=0.10); ap.add_argument("--tag", default="")
@@ -120,7 +121,7 @@ def est_room(outline):
     return _make("est_feat", "推定", o, wid, [complex(*bb) for bb in betas.detach().numpy()], [], tuple(src[0]), "", "")
 def recon_nmse(R, ctx, p_o):
     m = Model(R, ctx.cfg, ctx.pin); x, _ = m.solve_loo(mics, p_o); return float(b.nmse_db(m.field_at_pin(x)[ctx.mask], ctx.p_gt[ctx.mask]))
-MARG = 0.4
+MARG = args.marg
 def wall_profiles(outline, wid=None):
     """inward displacement d(s) of every wall relative to the NOMINAL wall line (true rectangle 5 x 4), on s in [MARG, L - MARG] step 1 cm.
     wid: exact wall ids of the outline points (truth); None -> nearest nominal wall (estimate)."""

@@ -28,7 +28,9 @@ def make_rect_feat(feats, seed=0, amp=WOBBLE_AMP, betas=True):
     out, wid = _wobbled_polygon(RECT, rng, amp)                 # same wobble as make_rect(seed) / make_rect_bump(seed)
     for w, s0, W, a in feats:
         a0, e, nin, L = wall_frame(w); m = wid == w; s = (out[m] - a0) @ e
-        assert W + 0.3 < s0 < L - W - 0.3, f"feature {w, s0, W, a} too close to a corner"
+        # the feature must lie on its wall; it MAY touch a corner (5-4 (g)).  Until 5-4 (f) every truth kept 0.3 m clear of the corners
+        # (the reach of the corner gate of the identification model), which was a choice of the experiments, not a limit of the geometry.
+        assert W <= s0 <= L - W, f"feature {w, s0, W, a} extends beyond its wall"
         out[m] += bump_profile((s - s0)/W, a)[:, None]*nin
     bt = BETA_SET[:4] if betas else [0.0]*4
     tag = "_".join(f"w{w}s{s0}W{W}a{100*a:+.0f}" for w, s0, W, a in feats)

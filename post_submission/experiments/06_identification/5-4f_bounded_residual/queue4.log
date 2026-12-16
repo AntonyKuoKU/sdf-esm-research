@@ -1,0 +1,7 @@
+[17:04] start sig_cap_a30_nogate.log
+[17:04] start lin_cap_a30_nogate.log
+[17:04] start lin_cap_a30_gate7.log
+[17:24] end lin_cap_a30_nogate.log 1
+[17:25] end sig_cap_a30_nogate.log 1
+[17:25] end lin_cap_a30_gate7.log 1
+[17:25] QUEUE DONE

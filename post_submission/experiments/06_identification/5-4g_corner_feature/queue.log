@@ -1,0 +1,17 @@
+[21:33] start sig_nogate_c20.log
+[21:33] start lin_gate_c20.log
+[21:33] start sig_gate_c20.log
+[21:53] end lin_gate_c20.log 1
+[21:53] end sig_gate_c20.log 1
+[21:53] end sig_nogate_c20.log 1
+[21:53] start lin_nogate_c20.log
+[21:53] start sig_nogate_c10.log
+[21:53] start lin_gate_c10.log
+[22:13] end lin_gate_c10.log 1
+[22:14] end sig_nogate_c10.log 1
+[22:14] end lin_nogate_c20.log 1
+[22:14] start sig_gate_c10.log
+[22:14] start lin_nogate_c10.log
+[22:31] end sig_gate_c10.log 1
+[22:32] end lin_nogate_c10.log 1
+[22:32] QUEUE DONE
