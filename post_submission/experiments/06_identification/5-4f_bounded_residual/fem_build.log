@@ -1,0 +1,22 @@
+0:2.6:0.5:0.20: wall 0 inward displacement min -0.4 max +19.5 cm
+0:2.6:0.5:0.20: wall 1 inward displacement min -0.3 max +1.0 cm
+0:2.6:0.5:0.20: wall 2 inward displacement min -1.0 max +0.3 cm
+0:2.6:0.5:0.20: wall 3 inward displacement min -1.0 max +0.3 cm
+[fem_cache] real_rect_feat h=0.02 k=1.832+0.01832j: ndof=254625 solved in 10.5s -> real_rect_feat_h0.02_k1.831832_0.018318_src1.1_1.4_rb1o0w10s0_w0s2.6W0.5a+20.npz
+[fem_cache] real_rect_feat h=0.02 k=3.664+0.03664j: ndof=254625 solved in 10.4s -> real_rect_feat_h0.02_k3.663665_0.036637_src1.1_1.4_rb1o0w10s0_w0s2.6W0.5a+20.npz
+[fem_cache] real_rect_feat h=0.02 k=5.495+0.05495j: ndof=254625 solved in 10.4s -> real_rect_feat_h0.02_k5.495497_0.054955_src1.1_1.4_rb1o0w10s0_w0s2.6W0.5a+20.npz
+[fem_cache] real_rect_feat h=0.02 k=9.159+0.09159j: ndof=254625 solved in 10.3s -> real_rect_feat_h0.02_k9.159162_0.091592_src1.1_1.4_rb1o0w10s0_w0s2.6W0.5a+20.npz
+[fem_cache] real_rect_feat h=0.02 k=12.82+0.1282j: ndof=254625 solved in 10.3s -> real_rect_feat_h0.02_k12.822827_0.128228_src1.1_1.4_rb1o0w10s0_w0s2.6W0.5a+20.npz
+[fem_cache] real_rect_feat h=0.02 k=18.32+0.1832j: ndof=254625 solved in 10.3s -> real_rect_feat_h0.02_k18.318325_0.183183_src1.1_1.4_rb1o0w10s0_w0s2.6W0.5a+20.npz
+0:2.6:0.5:0.20: FEM ready (63s)
+0:2.6:0.5:0.30: wall 0 inward displacement min -0.4 max +29.5 cm
+0:2.6:0.5:0.30: wall 1 inward displacement min -0.3 max +1.0 cm
+0:2.6:0.5:0.30: wall 2 inward displacement min -1.0 max +0.3 cm
+0:2.6:0.5:0.30: wall 3 inward displacement min -1.0 max +0.3 cm
+[fem_cache] real_rect_feat h=0.02 k=1.832+0.01832j: ndof=249688 solved in 9.9s -> real_rect_feat_h0.02_k1.831832_0.018318_src1.1_1.4_rb1o0w10s0_w0s2.6W0.5a+30.npz
+[fem_cache] real_rect_feat h=0.02 k=3.664+0.03664j: ndof=249688 solved in 9.8s -> real_rect_feat_h0.02_k3.663665_0.036637_src1.1_1.4_rb1o0w10s0_w0s2.6W0.5a+30.npz
+[fem_cache] real_rect_feat h=0.02 k=5.495+0.05495j: ndof=249688 solved in 9.8s -> real_rect_feat_h0.02_k5.495497_0.054955_src1.1_1.4_rb1o0w10s0_w0s2.6W0.5a+30.npz
+[fem_cache] real_rect_feat h=0.02 k=9.159+0.09159j: ndof=249688 solved in 9.9s -> real_rect_feat_h0.02_k9.159162_0.091592_src1.1_1.4_rb1o0w10s0_w0s2.6W0.5a+30.npz
+[fem_cache] real_rect_feat h=0.02 k=12.82+0.1282j: ndof=249688 solved in 9.9s -> real_rect_feat_h0.02_k12.822827_0.128228_src1.1_1.4_rb1o0w10s0_w0s2.6W0.5a+30.npz
+[fem_cache] real_rect_feat h=0.02 k=18.32+0.1832j: ndof=249688 solved in 9.9s -> real_rect_feat_h0.02_k18.318325_0.183183_src1.1_1.4_rb1o0w10s0_w0s2.6W0.5a+30.npz
+0:2.6:0.5:0.30: FEM ready (60s)

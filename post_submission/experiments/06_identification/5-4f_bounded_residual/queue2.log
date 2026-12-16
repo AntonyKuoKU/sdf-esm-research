@@ -1,0 +1,13 @@
+[15:11] start tanh_cap_a30.log
+[15:11] start sig_cap_a30.log
+[15:11] start lin_nocap_a30.log
+[15:39] end sig_cap_a30.log 1
+[15:39] end lin_nocap_a30.log 1
+[15:40] end tanh_cap_a30.log 1
+[15:40] start tanh_cap_a30_M40.log
+[15:40] start sig_cap_a30_M40.log
+[15:40] start lin_nocap_a30_M40.log
+[16:09] end tanh_cap_a30_M40.log 1
+[16:09] end sig_cap_a30_M40.log 1
+[16:23] end lin_nocap_a30_M40.log 0
+[16:23] QUEUE DONE

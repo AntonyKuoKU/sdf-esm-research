@@ -1,0 +1,19 @@
+[13:04] start lin_cap_a20.log
+[13:04] start lin_nocap_a20.log
+[13:06] start tanh_nocap_a20.log
+[13:27] end lin_nocap_a20.log 1
+[13:27] start sig_nocap_a20.log
+[13:28] end lin_cap_a20.log 1
+[13:28] start tanh_nocap_a30.log
+[13:29] end tanh_nocap_a20.log 1
+[13:30] start sig_nocap_a30.log
+[13:51] end sig_nocap_a20.log 1
+[13:51] start tanh_nocap_dent10.log
+[13:52] end tanh_nocap_a30.log 1
+[13:52] start sig_nocap_dent10.log
+[13:54] end sig_nocap_a30.log 1
+[13:54] start tanh_nocap_a30_M40.log
+[14:16] end tanh_nocap_dent10.log 1
+[14:18] end sig_nocap_dent10.log 1
+[15:10] end tanh_nocap_a30_M40.log 0
+[15:10] QUEUE DONE

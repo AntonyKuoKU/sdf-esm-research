@@ -19,9 +19,13 @@ import torch
 
 class ResidualMLP:
     """psi(u) for u (N,2) in the skeleton frame.  Parameters are a flat list of float64 leaf tensors (TorchPhi.params)."""
-    def __init__(self, pe=5, width=32, depth=2, s_out=0.10, seed=0, zero_last=True):
+    def __init__(self, pe=5, width=32, depth=2, s_out=0.10, seed=0, zero_last=True, out="linear", a_max=0.40, b0=-4.0):
+        """out: output map of the raw last-layer value h (zero at initialisation).
+           linear  : psi = s_out h                              (unbounded; the 5-4 (d) default)
+           tanh    : psi = a_max tanh(s_out h / a_max)          (|psi| < a_max, psi = 0 and slope s_out at h = 0)
+           sigmoid : psi = a_max sigmoid(4 s_out h / a_max + b0) (0 < psi < a_max, one-sided; psi = a_max sigmoid(b0) at h = 0)"""
         g = torch.Generator().manual_seed(seed)
-        self.pe, self.width, self.depth, self.s_out = pe, width, depth, s_out
+        self.pe, self.width, self.depth, self.s_out = pe, width, depth, s_out; self.out, self.a_max, self.b0 = out, a_max, b0
         d0 = 2 + 4*pe; dims = [d0] + [width]*depth + [1]; self.params = []
         for i in range(len(dims) - 1):
             fan_in = dims[i]
@@ -44,7 +48,10 @@ class ResidualMLP:
             W, b = self.params[2*i], self.params[2*i + 1]
             h = h @ W.T + b
             if i < L - 1: h = torch.tanh(h)
-        return self.s_out*h.squeeze(-1)
+        h = self.s_out*h.squeeze(-1)
+        if self.out == "tanh": return self.a_max*torch.tanh(h/self.a_max)
+        if self.out == "sigmoid": return self.a_max*torch.sigmoid(4.0*h/self.a_max + self.b0)
+        return h
 
     def prior(self, u, std):
         """Gaussian prior sum psi(u_j)^2 / (2 std^2) on skeleton points u_j (N,2) -> scalar tensor"""
