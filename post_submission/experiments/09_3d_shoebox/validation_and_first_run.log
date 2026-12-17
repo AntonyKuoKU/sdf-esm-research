@@ -1,0 +1,28 @@
+[100 Hz] h 0.125 vs h 0.1: total field -81.2 dB (grid) -80.6 dB (mic candidates), reflected part -80.8 dB
+[200 Hz] h 0.125 vs h 0.1: total field -60.1 dB (grid) -60.3 dB (mic candidates), reflected part -58.6 dB
+[300 Hz] h 0.125 vs h 0.1: total field -46.1 dB (grid) -47.2 dB (mic candidates), reflected part -44.4 dB
+[100 Hz, lambda/6 : lambda/8 : 0.2 lambda] N_s 592: total field NMSE -46.1 dB (grid) -45.7 dB (mic candidates), reflected part -45.7 dB | ignoring the walls -0.4 dB | 0.6 s
+[100 Hz, lambda/8 : lambda/10 : 0.15 lambda] N_s 900: total field NMSE -51.9 dB (grid) -52.0 dB (mic candidates), reflected part -51.5 dB | ignoring the walls -0.4 dB | 0.1 s
+[100 Hz, lambda/12 : lambda/15 : 0.1 lambda] N_s 1642: total field NMSE -61.4 dB (grid) -61.7 dB (mic candidates), reflected part -61.0 dB | ignoring the walls -0.4 dB | 0.4 s
+[200 Hz, lambda/6 : lambda/8 : 0.2 lambda] N_s 1642: total field NMSE -60.5 dB (grid) -60.7 dB (mic candidates), reflected part -59.1 dB | ignoring the walls -1.5 dB | 0.4 s
+[200 Hz, lambda/8 : lambda/10 : 0.15 lambda] N_s 2776: total field NMSE -53.9 dB (grid) -54.0 dB (mic candidates), reflected part -52.4 dB | ignoring the walls -1.5 dB | 1.5 s
+[200 Hz, lambda/12 : lambda/15 : 0.1 lambda] N_s 5668: total field NMSE -57.9 dB (grid) -57.9 dB (mic candidates), reflected part -56.4 dB | ignoring the walls -1.5 dB | 12.0 s
+[300 Hz, lambda/6 : lambda/8 : 0.2 lambda] N_s 3406: total field NMSE -50.2 dB (grid) -50.3 dB (mic candidates), reflected part -48.5 dB | ignoring the walls -1.8 dB | 2.8 s
+[300 Hz, lambda/8 : lambda/10 : 0.15 lambda] N_s 5668: total field NMSE -49.8 dB (grid) -49.9 dB (mic candidates), reflected part -48.1 dB | ignoring the walls -1.8 dB | 12.0 s
+[300 Hz, lambda/12 : lambda/15 : 0.1 lambda] N_s 11750: total field NMSE -50.1 dB (grid) -50.2 dB (mic candidates), reflected part -48.3 dB | ignoring the walls -1.8 dB | 104.4 s
+[     0s] device cuda, M 10, seed 0, stages [[100.0, 200.0], [300.0]], sampling 8:10:0.15, start wall errors [mm] [ 84.  76. -73.  75. -66.  59.]
+[     6s] stage 0 [100.0, 200.0] it   0 obj   -10.705 | walls err mm [ 74.2  66.2 -63.2  65.4 -56.2  48.6] | max |beta err| 0.085
+[    46s] stage 0 [100.0, 200.0] it  20 obj   -87.488 | walls err mm [  5.6  -3.9 -13.7  22.4   4.1  15.5] | max |beta err| 0.043
+[    87s] stage 0 [100.0, 200.0] it  40 obj   -91.012 | walls err mm [  3.1 -15.8  -4.7  28.2 -11.4  10.2] | max |beta err| 0.051
+[   127s] stage 0 [100.0, 200.0] it  60 obj   -91.501 | walls err mm [  1.3 -13.9  -4.   25.9 -16.    7.2] | max |beta err| 0.056
+[   168s] stage 0 [100.0, 200.0] it  80 obj   -91.575 | walls err mm [  1.3 -13.5  -4.   25.7 -15.7   6.9] | max |beta err| 0.055
+[   206s] stage 0 [100.0, 200.0] it  99 obj   -91.581 | walls err mm [  1.4 -13.5  -3.9  25.4 -15.5   6.8] | max |beta err| 0.055
+[   224s] stage 1 [100.0, 200.0, 300.0] it   0 obj  -108.750 | walls err mm [11.4 -3.5  6.1 15.4 -5.5 -3.2] | max |beta err| 0.066
+[   591s] stage 1 [100.0, 200.0, 300.0] it  20 obj  -122.936 | walls err mm [ 9.7 10.4  5.2 17.8  3.4 -2.1] | max |beta err| 0.047
+[   959s] stage 1 [100.0, 200.0, 300.0] it  40 obj  -128.053 | walls err mm [ 8.3 10.6  1.5 16.2  2.1  0.1] | max |beta err| 0.048
+[  1327s] stage 1 [100.0, 200.0, 300.0] it  60 obj  -128.197 | walls err mm [ 8.  10.1  0.9 16.8  1.7 -0.8] | max |beta err| 0.046
+[  1695s] stage 1 [100.0, 200.0, 300.0] it  80 obj  -128.208 | walls err mm [ 7.9  9.7  0.8 17.1  1.6 -0.8] | max |beta err| 0.046
+[  2045s] stage 1 [100.0, 200.0, 300.0] it  99 obj  -128.209 | walls err mm [ 7.9  9.6  0.7 17.   1.6 -0.8] | max |beta err| 0.046
+[  2086s] FINAL walls rms 8.7 mm (start 73), max |beta err| 0.046 | recon NMSE dB at [100.0, 200.0, 300.0]: est [-21.7 -22.5 -20.3] start [-10.9  -5.6  -2.4] true [-23.3 -32.2 -34.9]
+[  2086s] IDENT BOX3D DONE -> ident_box3d_M10_s0.json
+PIPE1_DONE

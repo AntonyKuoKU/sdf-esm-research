@@ -1,0 +1,21 @@
+[     2s] device cuda, M 10, seed 0, stages [[100.0, 200.0], [300.0], [500.0]], sampling 6:8:0.2, FEM ['0.1', '0.1', '0.0625', '0.0625'], start wall errors [mm] [ 71.  90. -77.  51.  51.  70.]
+[     4s] stage 0 [100.0, 200.0] it   0 obj   -10.404 | walls err mm [ 61.4  79.5 -66.6  40.7  41.   59.5] | max |beta err| 0.072
+[    14s] stage 0 [100.0, 200.0] it  20 obj   -86.230 | walls err mm [14.7 11.  -6.4 16.1  2.4 15. ] | max |beta err| 0.040
+[    24s] stage 0 [100.0, 200.0] it  40 obj   -93.713 | walls err mm [  5.7 -11.   -0.4  20.9 -15.2   5.5] | max |beta err| 0.044
+[    33s] stage 0 [100.0, 200.0] it  60 obj   -93.990 | walls err mm [  4.4 -13.   -1.6  22.  -15.7   4.2] | max |beta err| 0.048
+[    43s] stage 0 [100.0, 200.0] it  80 obj   -94.024 | walls err mm [  4.1 -13.   -1.8  21.7 -15.2   4.6] | max |beta err| 0.047
+[    52s] stage 0 [100.0, 200.0] it  99 obj   -94.030 | walls err mm [  4.  -13.3  -1.9  21.2 -15.3   4.7] | max |beta err| 0.046
+[    56s] stage 1 [100.0, 200.0, 300.0] it   0 obj  -116.886 | walls err mm [14.  -3.3  8.1 31.2 -5.3 -5.3] | max |beta err| 0.039
+[   141s] stage 1 [100.0, 200.0, 300.0] it  20 obj  -127.845 | walls err mm [10.8  5.5  1.6 14.5  3.1  2.1] | max |beta err| 0.045
+[   225s] stage 1 [100.0, 200.0, 300.0] it  40 obj  -130.703 | walls err mm [ 8.1  7.8  1.6 16.8 -0.5  1.4] | max |beta err| 0.041
+[   309s] stage 1 [100.0, 200.0, 300.0] it  60 obj  -130.967 | walls err mm [ 7.6  7.5  2.6 16.8  0.3  0.4] | max |beta err| 0.040
+[   394s] stage 1 [100.0, 200.0, 300.0] it  80 obj  -131.013 | walls err mm [ 7.7  7.   2.2 16.7  0.4  0.5] | max |beta err| 0.040
+[   474s] stage 1 [100.0, 200.0, 300.0] it  99 obj  -131.015 | walls err mm [ 7.7  7.1  2.2 16.8  0.3  0.5] | max |beta err| 0.040
+[   540s] stage 2 [100.0, 200.0, 300.0, 500.0] it   0 obj  -162.144 | walls err mm [-2.3 -2.9 12.2  6.8 10.3 -9.5] | max |beta err| 0.044
+[  1842s] stage 2 [100.0, 200.0, 300.0, 500.0] it  20 obj  -165.068 | walls err mm [ 1.8  7.4 -0.4  8.8  5.8 -2.8] | max |beta err| 0.025
+[  3147s] stage 2 [100.0, 200.0, 300.0, 500.0] it  40 obj  -166.293 | walls err mm [ 2.7  3.   0.6  8.9  4.7 -1.5] | max |beta err| 0.029
+[  4449s] stage 2 [100.0, 200.0, 300.0, 500.0] it  60 obj  -166.466 | walls err mm [ 2.4  3.9  0.4  9.   5.  -1.4] | max |beta err| 0.027
+[  5754s] stage 2 [100.0, 200.0, 300.0, 500.0] it  80 obj  -166.505 | walls err mm [ 2.5  4.1  0.3  8.8  4.8 -1.3] | max |beta err| 0.028
+[  6993s] stage 2 [100.0, 200.0, 300.0, 500.0] it  99 obj  -166.508 | walls err mm [ 2.5  4.2  0.2  8.9  4.9 -1.3] | max |beta err| 0.027
+[  7133s] FINAL walls rms 4.6 mm (start 69), max |beta err| 0.027 | recon NMSE dB at [100.0, 200.0, 300.0, 500.0]: est [-23.1 -24.6 -23.9 -25.9] start [-11.7  -5.   -3.2  -2.2] true [-24.5 -32.4 -35.1 -37.8]
+[  7133s] IDENT BOX3D DONE -> ident_box3d_M10_s0_f500.json

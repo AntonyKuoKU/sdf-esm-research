@@ -1,0 +1,4 @@
+mesh h 0.0625: 1474560 tets, 2014593 dofs; assembly 44 s, probes (200 mic candidates, 7493 evaluation points) 181 s
+[300 Hz] mumps: solved in 754 s, residual 1.6e-13, |p_refl| rms at mics 5.357e-02 -> fem_box_f300_h0.0625.npz
+[500 Hz] mumps: solved in 750 s, residual 9.2e-14, |p_refl| rms at mics 5.084e-02 -> fem_box_f500_h0.0625.npz
+FEM500_DONE
