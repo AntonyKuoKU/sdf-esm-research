@@ -1,0 +1,5 @@
+[     2s] objective on [100.0, 200.0]: truth -78.33 | true box and beta, feature ignored -58.03 | start -14.98
+[     3s] objective on [100.0, 200.0, 300.0]: truth -102.87 | true box and beta, feature ignored -59.37 | start -13.89
+[     2s] objective on [100.0, 200.0]: truth -354.26 | true box and beta, feature ignored -272.68 | start -101.81
+[     3s] objective on [100.0, 200.0, 300.0]: truth -486.63 | true box and beta, feature ignored -308.17 | start -77.44
+G_TESTS_DONE

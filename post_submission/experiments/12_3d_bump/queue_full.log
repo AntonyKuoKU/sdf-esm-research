@@ -1,0 +1,15 @@
+started lane on GPU 0: G_M40_dsig_s0 --name f0c2.2-1.4W0.7a+30 --M 40 --out dsig G_M10_dsig_s0 --name f0c2.2-1.4W0.7a+30 --M 10 --out dsig G_M40_dsig_s1 --name f0c2.2-1.4W0.7a+30 --M 40 --out dsig --seed 1
+started lane on GPU 1: G_M20_dsig_s0 --name f0c2.2-1.4W0.7a+30 --M 20 --out dsig G_M40_l1_s0 --name f0c2.2-1.4W0.7a+30 --M 40 --prior_l1 0.02 G_M40_dsig_s2 --name f0c2.2-1.4W0.7a+30 --M 40 --out dsig --seed 2
+started lane on GPU 5: G_M40_rect_s0 --name f0c2.2-1.4W0.7a+30 --M 40 --model rect
+started lane on GPU 6: G_M10_rect_s0 --name f0c2.2-1.4W0.7a+30 --M 10 --model rect
+started lane on GPU 7: G_M20_rect_s0 --name f0c2.2-1.4W0.7a+30 --M 20 --model rect
+started lane on GPU 4: A_M40_dsig_s0 --name f2c2.6-1.4W0.5a+20 --M 40 --out dsig A_M40_rect_s0 --name f2c2.6-1.4W0.5a+20 --M 40 --model rect
+LANE_1 DONE
+LANE_0 DONE
+LANE2_1 DONE
+LANE2_0 DONE
+FULL_ALL_DONE
+started lane on GPU 0: G_M40_dsigl1_s1 --name f0c2.2-1.4W0.7a+30 --M 40 --out dsig --prior_l1 0.02 --seed 1 G_M20_dsigl1_s0 --name f0c2.2-1.4W0.7a+30 --M 20 --out dsig --prior_l1 0.02 A_M40_dsigl1_s0 --name f2c2.6-1.4W0.5a+20 --M 40 --out dsig --prior_l1 0.02
+started lane on GPU 1: G_M40_dsigl1_s2 --name f0c2.2-1.4W0.7a+30 --M 40 --out dsig --prior_l1 0.02 --seed 2 G_M10_dsigl1_s0 --name f0c2.2-1.4W0.7a+30 --M 10 --out dsig --prior_l1 0.02 G_M20_dsigl1_s1 --name f0c2.2-1.4W0.7a+30 --M 20 --out dsig --prior_l1 0.02 --seed 1
+LANE3_1 DONE
+LANE3_0 DONE

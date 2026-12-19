@@ -1,0 +1,11 @@
+mesh h 0.125, features f0c2.2-1.4W0.7a+30: 184320 tets, 257985 dofs; assembly 13 s, probes (200 mic candidates, 7473 evaluation points) 0 s; volume 59.81360 (box 60), face areas [12.2488 12.     15.     15.     20.     20.    ]; probe check 4.0e-03
+[100 Hz] mumps: solved in 160 s, residual 1.4e-13, |p_refl| rms at mics 4.987e-02 -> fem_bump_f0c2.2-1.4W0.7a+30_f100_h0.125.npz
+[200 Hz] mumps: solved in 187 s, residual 8.2e-14, |p_refl| rms at mics 5.121e-02 -> fem_bump_f0c2.2-1.4W0.7a+30_f200_h0.125.npz
+[300 Hz] mumps: solved in 226 s, residual 5.5e-14, |p_refl| rms at mics 5.172e-02 -> fem_bump_f0c2.2-1.4W0.7a+30_f300_h0.125.npz
+mesh h 0.1, features f0c2.2-1.4W0.7a+30: 360000 tets, 499041 dofs; assembly 42 s, probes (200 mic candidates, 7473 evaluation points) 0 s; volume 59.81356 (box 60), face areas [12.2487 12.     15.     15.     20.     20.    ]; probe check 2.8e-03
+[100 Hz] mumps: solved in 616 s, residual 2.0e-13, |p_refl| rms at mics 4.987e-02 -> fem_bump_f0c2.2-1.4W0.7a+30_f100_h0.1.npz
+[200 Hz] mumps: solved in 615 s, residual 1.2e-13, |p_refl| rms at mics 5.122e-02 -> fem_bump_f0c2.2-1.4W0.7a+30_f200_h0.1.npz
+mesh h 0.0625, features f0c2.2-1.4W0.7a+30: 1474560 tets, 2014593 dofs; assembly 116 s, probes (200 mic candidates, 7473 evaluation points) 0 s; volume 59.81359 (box 60), face areas [12.2492 12.     15.     15.     20.     20.    ]; probe check 3.6e-04
+[300 Hz] mumps: solved in 4407 s, residual 1.5e-13, |p_refl| rms at mics 5.175e-02 -> fem_bump_f0c2.2-1.4W0.7a+30_f300_h0.0625.npz
+[500 Hz] mumps: solved in 1372 s, residual 9.0e-14, |p_refl| rms at mics 5.022e-02 -> fem_bump_f0c2.2-1.4W0.7a+30_f500_h0.0625.npz
+FEMG_DONE

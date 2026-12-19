@@ -1,0 +1,21 @@
+[     1s] device cuda, features f0c2.2-1.4W0.7a+30, model rect, M 40, seed 0, stages [[100.0, 200.0], [100.0, 200.0], [300.0]], sampling 6:8:0.2 capped at 0.16:0.12:0.2 m, FEM ['0.125', '0.125', '0.125'], start wall errors [mm] [-68. -67.  70.  91.  53. -73.]
+[     9s] stage 0 [100.0, 200.0] it   0 obj  -101.811 | walls err mm [-66.8 -65.8  69.   90.5  52.3 -71.9] | beta 0.085 | surface rms 74.4 mm, feature rms 226.6, peak -67 / 299 mm, psi in [0, 0] mm
+[    43s] stage 0 [100.0, 200.0] it  20 obj  -265.567 | walls err mm [-1.  -9.  -4.4  5.6 23.3  2. ] | beta 0.047 | surface rms 22.8 mm, feature rms 169.5, peak -1 / 299 mm, psi in [0, 0] mm
+[    78s] stage 0 [100.0, 200.0] it  40 obj  -287.107 | walls err mm [28.6  2.1 -3.1  3.9 16.2 10.3] | beta 0.026 | surface rms 21.7 mm, feature rms 146.2, peak 29 / 299 mm, psi in [0, 0] mm
+[   113s] stage 0 [100.0, 200.0] it  60 obj  -289.280 | walls err mm [36.5  7.1  2.6  3.4 13.2  2.9] | beta 0.029 | surface rms 21.8 mm, feature rms 140.4, peak 37 / 299 mm, psi in [0, 0] mm
+[   148s] stage 0 [100.0, 200.0] it  80 obj  -289.607 | walls err mm [38.   5.7  4.6  1.5 10.1  2.7] | beta 0.031 | surface rms 21.7 mm, feature rms 139.4, peak 38 / 299 mm, psi in [0, 0] mm
+[   181s] stage 0 [100.0, 200.0] it  99 obj  -289.687 | walls err mm [39.2  6.2  5.5  0.9  9.2  3.2] | beta 0.032 | surface rms 21.9 mm, feature rms 138.5, peak 39 / 299 mm, psi in [0, 0] mm
+[   183s] stage 1 [100.0, 200.0] it   0 obj  -289.689 | walls err mm [40.2  5.2  4.5 -0.1  8.2  4.2] | beta 0.032 | surface rms 21.9 mm, feature rms 137.8, peak 40 / 299 mm, psi in [0, 0] mm
+[   218s] stage 1 [100.0, 200.0] it  20 obj  -289.813 | walls err mm [43.3  6.5  9.2 -4.2  1.6  3.2] | beta 0.036 | surface rms 22.5 mm, feature rms 135.6, peak 43 / 299 mm, psi in [0, 0] mm
+[   253s] stage 1 [100.0, 200.0] it  40 obj  -289.881 | walls err mm [43.8  6.3  8.3 -4.   1.1  2.9] | beta 0.036 | surface rms 22.5 mm, feature rms 135.2, peak 44 / 299 mm, psi in [0, 0] mm
+[   288s] stage 1 [100.0, 200.0] it  60 obj  -289.884 | walls err mm [43.8  6.3  8.3 -3.9  1.   2.9] | beta 0.036 | surface rms 22.5 mm, feature rms 135.2, peak 44 / 299 mm, psi in [0, 0] mm
+[   323s] stage 1 [100.0, 200.0] it  80 obj  -289.885 | walls err mm [43.7  6.3  8.4 -4.   1.1  3. ] | beta 0.036 | surface rms 22.5 mm, feature rms 135.3, peak 44 / 299 mm, psi in [0, 0] mm
+[   356s] stage 1 [100.0, 200.0] it  99 obj  -289.885 | walls err mm [43.8  6.4  8.3 -4.   1.1  3. ] | beta 0.036 | surface rms 22.5 mm, feature rms 135.2, peak 44 / 299 mm, psi in [0, 0] mm
+[   359s] stage 2 [100.0, 200.0, 300.0] it   0 obj  -319.340 | walls err mm [42.8  5.4  9.3 -3.   0.1  2. ] | beta 0.038 | surface rms 22.3 mm, feature rms 135.9, peak 43 / 299 mm, psi in [0, 0] mm
+[   411s] stage 2 [100.0, 200.0, 300.0] it  20 obj  -323.011 | walls err mm [22.9  9.3  8.7 13.9  8.6  2.3] | beta 0.032 | surface rms 21.3 mm, feature rms 150.5, peak 23 / 299 mm, psi in [0, 0] mm
+[   464s] stage 2 [100.0, 200.0, 300.0] it  40 obj  -323.322 | walls err mm [27.1  7.1  6.8 16.2 12.9  1. ] | beta 0.035 | surface rms 21.7 mm, feature rms 147.4, peak 27 / 299 mm, psi in [0, 0] mm
+[   517s] stage 2 [100.0, 200.0, 300.0] it  60 obj  -323.341 | walls err mm [25.9  8.3  7.2 14.5 12.7  1.1] | beta 0.032 | surface rms 21.6 mm, feature rms 148.2, peak 26 / 299 mm, psi in [0, 0] mm
+[   570s] stage 2 [100.0, 200.0, 300.0] it  80 obj  -323.344 | walls err mm [26.4  8.1  7.1 14.7 12.7  1.2] | beta 0.032 | surface rms 21.6 mm, feature rms 147.9, peak 26 / 299 mm, psi in [0, 0] mm
+[   619s] stage 2 [100.0, 200.0, 300.0] it  99 obj  -323.344 | walls err mm [26.4  8.2  7.2 15.  12.4  1.2] | beta 0.033 | surface rms 21.6 mm, feature rms 147.9, peak 26 / 299 mm, psi in [0, 0] mm
+[   625s] FINAL walls rms 14.1 mm (start 71), walls err mm [26.4  8.2  7.2 15.  12.4  1.2], max |beta err| 0.033, surface rms 21.6 mm (max 273), feature rms 147.9 mm, peak 26 / 299 mm | recon NMSE dB at [100.0, 200.0, 300.0]: est [-29.1 -20.7 -10.5] start [-22.2 -11.7  -3.5] true [-46.6 -36.1 -34.9] true box without feature [-27.1 -20.  -10.2]
+[   625s] IDENT BUMP3D DONE -> ident_bump3d_f0c2.2-1.4W0.7a+30_rect_M40_s0_t_M40_rect.json
