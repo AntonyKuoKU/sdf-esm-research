@@ -1,0 +1,32 @@
+started lane a on GPU 0: esm --M 40 --data esm esm --M 10 --seed 0 --data esm esm --M 5 --data esm
+started lane b on GPU 1: esm --M 20 --data esm esm --M 10 --seed 1 --data esm esm --M 10 --seed 2 --data esm
+started lane c on GPU 0: fem_it300 --M 40 --iters_per 300
+started lane d on GPU 1: esm_it300 --M 40 --data esm --iters_per 300
+LANE_d DONE
+LANE_b DONE
+LANE_c DONE
+LANE_a DONE
+started lane e on GPU 0: esm_snr50 --M 40 --snr 50
+started lane f on GPU 0: esm_snr80 --M 40 --snr 80
+started lane g on GPU 1: esm_snr50 --M 10 --snr 50
+started lane h on GPU 1: esm_snr80 --M 10 --snr 80
+LANE2_h DONE
+LANE2_g DONE
+LANE2_f DONE
+LANE2_e DONE
+started lane i on GPU 0: w10 --M 40 --w_bc 10 w10 --M 20 --w_bc 10
+started lane j on GPU 0: w100 --M 40 --w_bc 100 w100 --M 20 --w_bc 100
+started lane k on GPU 1: w10 --M 10 --w_bc 10 w100 --M 10 --w_bc 100
+started lane l on GPU 1: esm_w100 --M 40 --w_bc 100 --data esm w1000 --M 40 --w_bc 1000
+LANE3_k DONE
+LANE3_l DONE
+LANE3_j DONE
+LANE3_i DONE
+started lane m on GPU 0: w10 --M 5 --w_bc 10 w10 --M 10 --seed 1 --w_bc 10
+started lane n on GPU 0: w100 --M 5 --w_bc 100 w100 --M 10 --seed 1 --w_bc 100
+started lane o on GPU 1: w10 --M 10 --seed 2 --w_bc 10
+started lane p on GPU 1: w100 --M 10 --seed 2 --w_bc 100
+LANE4_o DONE
+LANE4_p DONE
+LANE4_m DONE
+LANE4_n DONE

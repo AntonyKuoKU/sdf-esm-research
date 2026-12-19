@@ -22,7 +22,7 @@ ap = argparse.ArgumentParser(); ap.add_argument("--room", default="box", choices
 ap.add_argument("--box_dir", default=str(HERE.parent/"09_3d_shoebox")); ap.add_argument("--l_dir", default=str(HERE.parent/"11_3d_lroom")); ap.add_argument("--freqs", default="")
 ap.add_argument("--ident_freqs", default="100,200,300,500"); ap.add_argument("--eps_mm", default="2,5,10,20,30,50,100,200,300"); ap.add_argument("--dbeta", default="0.01,0.02,0.03,0.05,0.1")
 ap.add_argument("--M", default="5,10,20,40"); ap.add_argument("--seeds", type=int, default=3); ap.add_argument("--snr", type=float, default=30.0); ap.add_argument("--dens", default="6:8:0.2")
-ap.add_argument("--wedge", default="4,1.5"); ap.add_argument("--reg", type=float, default=1e-10); ap.add_argument("--margin", type=float, default=0.5); ap.add_argument("--tag", default="")
+ap.add_argument("--wedge", default="4,1.5"); ap.add_argument("--reg", type=float, default=1e-10); ap.add_argument("--margin", type=float, default=0.5); ap.add_argument("--tag", default=""); ap.add_argument("--ident_glob", default="", help="file pattern of the identification results to evaluate (default: the runs of 09 / 11 with boundary weight 1)")
 args = ap.parse_args(); dev = torch.device(args.device); t00 = time.time(); BOX = args.room == "box"; DATA = Path(args.box_dir if BOX else args.l_dir).expanduser()
 sys.path.insert(0, str(Path(args.box_dir).expanduser())); sys.path.insert(0, str(DATA))
 import esm3d as E
@@ -53,7 +53,7 @@ for M in MS:
             p = D[f]["p_mic"][idx]; s = np.sqrt(np.mean(np.abs(p)**2))*10**(-args.snr/20); r2 = np.random.default_rng(7000 + 1000*seed + M + int(f)); Y[f] = p + s/np.sqrt(2)*(r2.standard_normal(M) + 1j*r2.standard_normal(M))
         OBS[(M, seed)] = (idx, Y)
 RUNS = []
-for fn in sorted(DATA.glob(glob_id)):
+for fn in sorted(DATA.glob(args.ident_glob or glob_id)):
     r = json.loads(fn.read_text()); M, seed = r["args"]["M"], r["args"]["seed"]; th, b = np.array(r["theta"]), np.array(r["betas"]); db = np.hypot(*(b - B_TRUE).T)
     ok = (M, seed) in OBS and np.allclose(mic_np[OBS[(M, seed)][0]], np.array(r["mics"]))
     RUNS.append(dict(run=f"M{M}s{seed}", M=M, seed=seed, file=fn.name, theta=th.tolist(), betas=b.tolist(), theta0=r["theta0"], wall_err_mm=(1e3*(th - TH_TRUE)).tolist(), wall_rms_mm=float(1e3*np.sqrt(np.mean((th - TH_TRUE)**2))),

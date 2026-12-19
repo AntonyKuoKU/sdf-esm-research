@@ -13,6 +13,8 @@ ap = argparse.ArgumentParser(); ap.add_argument("--device", default="cpu"); ap.a
 ap.add_argument("--stages", default="100,200;300"); ap.add_argument("--cumulative", type=int, default=1); ap.add_argument("--iters_per", type=int, default=100)
 ap.add_argument("--lr_th", type=float, default=0.01); ap.add_argument("--lr_b", type=float, default=0.01); ap.add_argument("--snr", type=float, default=30.0); ap.add_argument("--start_err", type=float, default=0.10)
 ap.add_argument("--dens", default="8:10:0.15", help="sources per wavelength : collocation points per wavelength : delta / lambda"); ap.add_argument("--h", default="", help="FEM mesh size of the truth files; empty = the finest available for each frequency"); ap.add_argument("--tag", default="")
+ap.add_argument("--data", default="fem", choices=["fem", "esm"], help="esm: observations and evaluation field synthesised by the model itself (boundary-value solve with the true walls and admittances, same sampling) instead of FEM; microphones, noise draws and start point are unchanged")
+ap.add_argument("--w_bc", type=float, default=1.0, help="weight of the boundary-condition rows in the marginal likelihood (prior of the equivalent-source coefficients); larger = the boundary condition is enforced more strictly")
 ap.add_argument("--gradcheck", type=int, default=0, help="1: finite-difference check (h = 1e-4) of the objective gradient at the start point on the first stage, then exit")
 args = ap.parse_args(); dev = torch.device(args.device); HERE = Path(__file__).resolve().parent; t0 = time.time()
 STAGES = [[float(x) for x in s.split(",")] for s in args.stages.split(";")]; FREQS = sorted({f for s in STAGES for f in s}); ns, nc, fd = [float(x) for x in args.dens.split(":")]
@@ -24,17 +26,22 @@ FF = {f: fem_file(f) for f in FREQS}; D = {f: np.load(FF[f]) for f in FREQS}; d0
 TH_TRUE = np.array([0, 0, 0, *d0["L"]], float); B_TRUE = np.stack([d0["beta"].real, d0["beta"].imag], 1); src = torch.tensor(d0["src"][None], dtype=E.RD, device=dev)
 rng = np.random.default_rng(1000*args.seed + args.M); idx = rng.choice(len(d0["mics"]), args.M, replace=False); mics = torch.tensor(d0["mics"][idx], dtype=E.RD, device=dev)
 ev = torch.tensor(d0["ev"], dtype=E.RD, device=dev); K, GEO, Y, PEV = {}, {}, {}, {}
+th_t = torch.tensor(TH_TRUE, dtype=E.RD, device=dev); b_t = torch.tensor(B_TRUE, dtype=E.RD, device=dev)
 for f in FREQS:
-    d = D[f]; K[f] = complex(d["k"]); lam = E.C0/f; GEO[f] = (lam/ns, lam/nc, fd*lam); p = d["p_mic"][idx]; s = np.sqrt(np.mean(np.abs(p)**2))*10**(-args.snr/20)
-    Y[f] = torch.tensor(p + s/np.sqrt(2)*(rng.standard_normal(args.M) + 1j*rng.standard_normal(args.M)), dtype=E.CD, device=dev); PEV[f] = torch.tensor(d["p_ev"], dtype=E.CD, device=dev)
+    d = D[f]; K[f] = complex(d["k"]); lam = E.C0/f; GEO[f] = (lam/ns, lam/nc, fd*lam); p = d["p_mic"][idx]; PEV[f] = torch.tensor(d["p_ev"], dtype=E.CD, device=dev)
+    if args.data == "esm":
+        with torch.no_grad(): pm = E.bvp_field(th_t, b_t, K[f], torch.cat([mics, ev]), src, GEO[f])[0]
+        p = pm[:args.M].cpu().numpy(); PEV[f] = pm[args.M:]
+    s = np.sqrt(np.mean(np.abs(p)**2))*10**(-args.snr/20)
+    Y[f] = torch.tensor(p + s/np.sqrt(2)*(rng.standard_normal(args.M) + 1j*rng.standard_normal(args.M)), dtype=E.CD, device=dev)
 th0 = TH_TRUE + args.start_err*rng.choice([-1, 1], 6)*rng.uniform(0.5, 1.0, 6); b0 = np.tile([0.03, 0.0], (6, 1))
 theta = torch.tensor(th0, dtype=E.RD, device=dev, requires_grad=True); betas = torch.tensor(b0, dtype=E.RD, device=dev, requires_grad=True)
-log(f"device {args.device}, M {args.M}, seed {args.seed}, stages {STAGES}, sampling {args.dens}, FEM {[q.stem.split('_h')[1] for q in FF.values()]}, start wall errors [mm] {np.round(1e3*(th0 - TH_TRUE), 0)}")
+log(f"device {args.device}, data {args.data}, boundary weight {args.w_bc:g}, M {args.M}, seed {args.seed}, stages {STAGES}, sampling {args.dens}, FEM {[q.stem.split('_h')[1] for q in FF.values()]}, start wall errors [mm] {np.round(1e3*(th0 - TH_TRUE), 0)}")
 
 def objective(freqs):
     parts = []
     for f in freqs:
-        A_obs, A_bc, _ = E.blocks(theta, betas, K[f], mics, src, *GEO[f]); parts.append(E.nll_low_parts(A_obs, A_bc, Y[f], abs(K[f])))
+        A_obs, A_bc, _ = E.blocks(theta, betas, K[f], mics, src, *GEO[f]); parts.append(E.nll_low_parts(A_obs, A_bc, Y[f], abs(K[f]), w_bc=args.w_bc))
     return E.nll_low(parts)
 def summ():
     th = theta.detach().cpu().numpy(); be = betas.detach().cpu().numpy()
@@ -62,9 +69,11 @@ for si, band in enumerate(STAGES):
         s = summ(); hist.append(dict(stage=si, it=it, J=float(J.detach()), wall_rms_mm=s["wall_rms_mm"], beta_err=s["beta_err"]))
         if it % 20 == 0 or it == args.iters_per - 1: log(f"stage {si} {used} it {it:3d} obj {float(J):9.3f} | walls err mm {np.round(s['wall_err_mm'], 1)} | max |beta err| {s['beta_err']:.3f}")
     stage_out.append(dict(freqs=used, **summ()))
-th_t = torch.tensor(TH_TRUE, dtype=E.RD, device=dev); b_t = torch.tensor(B_TRUE, dtype=E.RD, device=dev)
+# objective at the estimate and at the true parameters (all frequencies): J_est < J_true means the optimiser passed the truth
+with torch.no_grad():
+    J_est = float(objective(used)); keep = (theta.detach().clone(), betas.detach().clone()); theta.copy_(th_t); betas.copy_(b_t); J_true = float(objective(used)); theta.copy_(keep[0]); betas.copy_(keep[1])
 rec = dict(est=recon(theta.detach(), betas.detach()), start=recon(torch.tensor(th0, dtype=E.RD, device=dev), torch.tensor(b0, dtype=E.RD, device=dev)), true=recon(th_t, b_t))
-s = summ(); log(f"FINAL walls rms {s['wall_rms_mm']:.1f} mm (start {1e3*np.sqrt(np.mean((th0 - TH_TRUE)**2)):.0f}), max |beta err| {s['beta_err']:.3f} | recon NMSE dB at {FREQS}: est {np.round(rec['est'], 1)} start {np.round(rec['start'], 1)} true {np.round(rec['true'], 1)}")
+s = summ(); log(f"objective at the estimate {J_est:.3f}, at the true parameters {J_true:.3f}"); log(f"FINAL walls rms {s['wall_rms_mm']:.1f} mm (start {1e3*np.sqrt(np.mean((th0 - TH_TRUE)**2)):.0f}), max |beta err| {s['beta_err']:.3f} | recon NMSE dB at {FREQS}: est {np.round(rec['est'], 1)} start {np.round(rec['start'], 1)} true {np.round(rec['true'], 1)}")
 out = HERE/f"ident_box3d_M{args.M}_s{args.seed}{args.tag}.json"
-out.write_text(json.dumps(dict(args=vars(args), theta0=th0.tolist(), theta_true=TH_TRUE.tolist(), beta_true=B_TRUE.tolist(), mics=d0["mics"][idx].tolist(), **s, stages=stage_out, hist=hist, recon_dB=rec, freqs=FREQS, t_s=time.time() - t0), indent=1) + "\n")
+out.write_text(json.dumps(dict(args=vars(args), theta0=th0.tolist(), theta_true=TH_TRUE.tolist(), beta_true=B_TRUE.tolist(), mics=d0["mics"][idx].tolist(), **s, J_est=J_est, J_true=J_true, stages=stage_out, hist=hist, recon_dB=rec, freqs=FREQS, t_s=time.time() - t0), indent=1) + "\n")
 log(f"IDENT BOX3D DONE -> {out.name}")
