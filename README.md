@@ -29,6 +29,7 @@ The detailed records (README of each folder) are written in Japanese.
 | [`11_3d_lroom`](post_submission/experiments/11_3d_lroom/) | 12-18 – 12-19 | 3-D L-shaped room: identification of the eight walls and their admittances |
 | [`12_3d_bump`](post_submission/experiments/12_3d_bump/) | 12-19 | 3-D shoebox with an unknown bump on a wall, found by a neural residual |
 | [`13_3d_closed_loop`](post_submission/experiments/13_3d_closed_loop/) | 12-19 | 3-D end-to-end evaluation: identification → reconstruction, and its prediction |
+| [`14_3d_crb`](post_submission/experiments/14_3d_crb/) | 12-19 | 3-D Cramér–Rao bounds for the walls, admittances and a wall bump |
 
 The shared library is in `post_submission/lib/`. Each experiment folder holds the scripts, results (JSON / NPZ), network weights (.pt), logs and figures; the README of each group gives the detailed results.
 
