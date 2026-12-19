@@ -1,0 +1,14 @@
+mesh h 0.125, graded to 0.0078125 at the edge: 241920 tets, 338737 dofs; assembly 9 s, probes (200 mic candidates, 6741 evaluation points) 0 s; face areas [18. 12.  9.  6.  9.  6. 18. 18.]
+[100 Hz] mumps: solved in 88 s, residual 4.2e-13, |p_refl| rms at mics 6.205e-02 -> fem_l_f100_h0.125.npz
+[200 Hz] mumps: solved in 90 s, residual 2.9e-13, |p_refl| rms at mics 6.024e-02 -> fem_l_f200_h0.125.npz
+[300 Hz] mumps: solved in 82 s, residual 2.1e-13, |p_refl| rms at mics 6.307e-02 -> fem_l_f300_h0.125.npz
+mesh h 0.1, graded to 0.00625 at the edge: 440640 tets, 611525 dofs; assembly 16 s, probes (200 mic candidates, 6741 evaluation points) 0 s; face areas [18. 12.  9.  6.  9.  6. 18. 18.]
+[100 Hz] mumps: solved in 170 s, residual 5.4e-13, |p_refl| rms at mics 6.205e-02 -> fem_l_f100_h0.1.npz
+[200 Hz] mumps: solved in 195 s, residual 3.6e-13, |p_refl| rms at mics 6.024e-02 -> fem_l_f200_h0.1.npz
+[300 Hz] mumps: solved in 174 s, residual 2.7e-13, |p_refl| rms at mics 6.311e-02 -> fem_l_f300_h0.1.npz
+mesh h 0.1, graded to 0.1 at the edge: 324000 tets, 451461 dofs; assembly 12 s, probes (200 mic candidates, 6741 evaluation points) 0 s; face areas [18. 12.  9.  6.  9.  6. 18. 18.]
+[200 Hz] mumps: solved in 138 s, residual 1.2e-13, |p_refl| rms at mics 6.024e-02 -> fem_l_f200_h0.1_g0.npz
+mesh h 0.0625, graded to 0.00390625 at the edge: 1617408 tets, 2213249 dofs; assembly 62 s, probes (200 mic candidates, 6741 evaluation points) 0 s; face areas [18. 12.  9.  6.  9.  6. 18. 18.]
+[300 Hz] mumps: solved in 1348 s, residual 4.5e-13, |p_refl| rms at mics 6.315e-02 -> fem_l_f300_h0.0625.npz
+[500 Hz] mumps: solved in 1072 s, residual 2.2e-13, |p_refl| rms at mics 4.701e-02 -> fem_l_f500_h0.0625.npz
+FEML_DONE

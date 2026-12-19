@@ -1,0 +1,15 @@
+[     1s] device cuda, M 10, seed 0, stages [[100.0, 200.0], [300.0]], sampling 6:8:0.2, wedge None, edge None, FEM ['0.1', '0.1', '0.0625'], start wall errors [mm] [ 76.  73. -75.  66. -59.  65.  82. -53.], evaluation points 2241 / 6741
+[     4s] stage 0 [100.0, 200.0] it   0 obj    19.923 | walls err mm [ 66.2  63.2 -65.4  56.2 -48.6  55.   72.4 -43.2] | max |beta err| 0.072
+[     5s] stage 0 [100.0, 200.0] it  20 obj     2.053 | walls err mm [  10.1 -108.2   78.8  -18.    99.5 -100.6  -98.4  118.2] | max |beta err| 0.220
+[     6s] stage 0 [100.0, 200.0] it  40 obj    -1.837 | walls err mm [   3.4 -209.   146.3   39.5  216.3 -124.2 -154.8  119.8] | max |beta err| 0.384
+[     7s] stage 0 [100.0, 200.0] it  60 obj    -2.654 | walls err mm [  11.7 -208.1  135.6   20.9  264.4 -127.8 -168.   114.7] | max |beta err| 0.452
+[     8s] stage 0 [100.0, 200.0] it  80 obj    -3.094 | walls err mm [  16.9 -204.3  122.7   13.   287.  -122.7 -170.6  106.7] | max |beta err| 0.484
+[     9s] stage 0 [100.0, 200.0] it  99 obj    -3.365 | walls err mm [  21.2 -201.   115.5    8.1  300.5 -118.  -170.7  101.1] | max |beta err| 0.503
+[    10s] stage 1 [100.0, 200.0, 300.0] it   0 obj     4.887 | walls err mm [  31.2 -191.   125.5   18.1  290.5 -108.  -160.7   91.1] | max |beta err| 0.517
+[    14s] stage 1 [100.0, 200.0, 300.0] it  20 obj     2.231 | walls err mm [  84.8 -143.2  127.3  -39.5  406.1  -17.7 -123.5   40.8] | max |beta err| 0.743
+[    19s] stage 1 [100.0, 200.0, 300.0] it  40 obj     1.658 | walls err mm [  79.9 -165.3  146.4  -28.9  443.3   -0.  -134.8    4.5] | max |beta err| 0.816
+[    23s] stage 1 [100.0, 200.0, 300.0] it  60 obj     1.553 | walls err mm [  75.7 -176.   148.6   -9.   449.4    4.5 -139.1   -2.7] | max |beta err| 0.818
+[    28s] stage 1 [100.0, 200.0, 300.0] it  80 obj     1.515 | walls err mm [  74.8 -178.3  147.9   -1.6  452.2    6.3 -140.2   -4.7] | max |beta err| 0.820
+[    32s] stage 1 [100.0, 200.0, 300.0] it  99 obj     1.498 | walls err mm [  74.7 -179.3  147.8    2.8  453.8    8.4 -140.    -5.8] | max |beta err| 0.821
+[    33s] FINAL walls rms 188.8 mm (start 69), edge 453.8 mm, walls err mm [  74.7 -179.3  147.8    2.8  453.8    8.4 -140.    -5.8], |beta err| [0.175 0.502 0.235 0.301 0.821 0.125 0.039 0.082] | objective est 1.50 / true 24.22 | recon NMSE dB at [100.0, 200.0, 300.0]: est [-4.8 -5.4 -2.6] start [-2.9 -3.9 -0.8] true [-3.9 -7.1 -7.3]
+[    33s] IDENT L3D DONE -> ident_l3d_M10_s0_nowedge.json
