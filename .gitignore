@@ -23,3 +23,5 @@ pre_submission_icassp2027/*.pdf
 **/mtg_*
 **/roadmap_*
 **/plan_*
+# Chinese working copy; the published version is formulation_ja_2026-12-02.md
+post_submission/docs/formulation_2026-12-02.md

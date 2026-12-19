@@ -68,7 +68,7 @@ for s in SEEDS:
     ax2.plot(xs, [max(runs[(e, s)]["beta_err"]) for e in xs], "^--", color=SC[s % len(SC)], ms=5, lw=1.0, mfc="none")
 ax.set_xscale("log"); ax.set_xticks(ERRS); ax.set_xticklabels([str(e) for e in ERRS]); ax.xaxis.set_minor_formatter(NullFormatter()); ax.set_ylim(0, max(12, 1.1*max(r["wall_rms_mm"] for r in runs.values())))
 ax.set_xlabel("物体中心の開始ずれ [cm]"); ax.set_ylabel("壁位置 RMS 誤差 [mm]（●）"); ax2.set_ylabel("max |Δβ|（△）"); ax2.set_ylim(0, max(0.05, 1.1*max(max(r["beta_err"]) for r in runs.values())))
-ax.set_title("(b) 壁と導納（壁の開始 ±5〜10 cm）", fontsize=11); ax.grid(alpha=0.3)
+ax.set_title("(b) 壁とアドミタンス（壁の開始 ±5〜10 cm）", fontsize=11); ax.grid(alpha=0.3)
 ax = axes[2]; LAB = dict(est="推定した部屋", start="開始の部屋", flat_trueobj="平らな矩形 ＋ 真の物体・β", true="真値（起伏込み）"); LS = dict(est="-", start=":", flat_trueobj="--", true="-.")
 for name in ("true", "flat_trueobj", "est", "start"):
     for s in SEEDS:

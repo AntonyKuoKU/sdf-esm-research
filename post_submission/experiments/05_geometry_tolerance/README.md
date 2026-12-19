@@ -1,10 +1,10 @@
-> 第 4 章：音場重建的幾何容許度（現實房間）
+> 第 4 章：音場再構成の幾何の許容誤差（現実的な部屋）
 >
-> | 資料夾 | 實驗 |
+> | フォルダ | 実験 |
 > |---|---|
-> | `./` | 全部放在同一資料夾：`run_tolerance.py`、`run_missed_object.py`、ε/λ 圖、範例圖、`check_robin.py`、`build_fem_refs.py` |
+> | `./` | すべて同じフォルダに置く：`run_tolerance.py`，`run_missed_object.py`，ε/λ の図，例の図，`check_robin.py`，`build_fem_refs.py` |
 >
-> 檔名以外的路徑都相對於 `post_submission/`。共用程式在 `post_submission/lib/`。
+> ファイル名以外のパスはすべて `post_submission/` からの相対パス。共通のプログラムは `post_submission/lib/` にある。
 
 # 第 4 章：音場再構成の幾何容許度（現実的な部屋）　2026-11-12〜
 

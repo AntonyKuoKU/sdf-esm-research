@@ -55,6 +55,6 @@ for key, lab, col, ls, mk in (("true", "真の部屋", "#333", "-", "o"), ("est"
     v = np.median([r["recon_dB"][key] for r in S["runs"]], 0); ax.plot(F, v, ls, color=col, marker=mk, lw=1.6, ms=6, label=lab)
 v = np.nanmedian(np.array([r["recon_dB"]["est"] for r in F6["runs"]], float), 0); ax.plot(F, v, "--", color="#e34948", marker="s", lw=1.2, ms=5, alpha=0.8, label="推定した部屋（一度に，発散）")
 ax.set_xscale("log"); ax.set_xticks(F); ax.set_xticklabels([str(int(f)) for f in F]); ax.set_xlabel("周波数 (Hz)"); ax.set_ylabel("再構成 NMSE (dB)，中央値")
-ax.set_ylim(-45, 18); ax.set_title("(c) 閉ループ再構成（留一法，M = 10）", loc="left", fontsize=11); ax.legend(fontsize=8, frameon=False, loc="upper left", ncol=2, columnspacing=0.8)
-fig.suptitle("5-3 (a)：周波数の粗→細の段階化による同定（擬真矩形，物体なし，SNR 30 dB，複素残差，seed 3）", fontsize=12.5, y=0.97)
+ax.set_ylim(-45, 18); ax.set_title("(c) 閉ループ再構成（leave-one-out，M = 10）", loc="left", fontsize=11); ax.legend(fontsize=8, frameon=False, loc="upper left", ncol=2, columnspacing=0.8)
+fig.suptitle("5-3 (a)：周波数の粗→細の段階化による同定（現実的な矩形，物体なし，SNR 30 dB，複素残差，seed 3）", fontsize=12.5, y=0.97)
 fig.savefig(HERE/"fig_ident_staged.png", dpi=150); print("saved", HERE/"fig_ident_staged.png")

@@ -36,11 +36,11 @@ for i, (o, lab) in enumerate(rows):
         ax.plot(bt[wv, 0], bt[wv, 1], "*", color=COL[wv], ms=14, mec="k", label="真値（色 = 壁）" if wv == 0 else None)
         for r in runs: be = np.array(r["betas"]); ax.plot(be[wv, 0], be[wv, 1], "o", color=COL[wv], ms=6, alpha=0.7)
     ax.plot([], [], "o", color="#777", label="推定（seed 別）"); ax.plot(0.03, 0.0, "k+", ms=10, label="開始値 0.03")
-    ax.set_xlabel("Re β"); ax.set_ylabel("Im β"); ax.set_title(f"({'cg'[i]}) 壁ごとの導納：真値 (★) と推定 (●)", loc="left", fontsize=10.5); ax.legend(fontsize=8.5, frameon=False)
+    ax.set_xlabel("Re β"); ax.set_ylabel("Im β"); ax.set_title(f"({'cg'[i]}) 壁ごとのアドミタンス：真値 (★) と推定 (●)", loc="left", fontsize=10.5); ax.legend(fontsize=8.5, frameon=False)
     ax = axs[i, 3]
     for name, lab2, c, ls in (("true", "真の部屋（上限）", "k", "-"), ("est", "推定した部屋", "#2a78d6", "-"), ("start", "開始値（巻尺 ±3 cm，β 一様）", "#2a78d6", ":"), ("tape", "巻尺（真の寸法・剛壁）", "#e3a008", "-")):
         Y = np.array([r["recon_dB"][name] for r in runs]); ax.plot(freqs, np.median(Y, 0), ls, color=c, marker="o", ms=4, lw=1.5, label=lab2)
     ax.set_xscale("log"); ax.set_xticks(freqs); ax.set_xticklabels([f"{f:.0f}" for f in freqs]); ax.minorticks_off(); ax.set_xlabel("Hz"); ax.set_ylabel("再構成 NMSE (dB)")
     ax.set_title(f"({'dh'[i]}) 閉ループ：推定した幾何で再構成（M = 10，中央値）", loc="left", fontsize=10.5); ax.legend(fontsize=8.5, frameon=False)
-fig.suptitle("第 5 章 最初の同定：現実的な矩形（起伏 ±1 cm，壁ごとの β）に，清潔な矩形 4 辺 ＋ 壁ごとの複素導納 4 個を伴随勾配で当てはめる（マイク 10 本，200〜1000 Hz の 5 周波数，SNR 30 dB）", x=0.045, ha="left", fontsize=12.5)
+fig.suptitle("第 5 章 最初の同定：現実的な矩形（起伏 ±1 cm，壁ごとの β）に，起伏のない矩形 4 辺 ＋ 壁ごとの複素アドミタンス 4 個を伴随勾配で当てはめる（マイク 10 本，200〜1000 Hz の 5 周波数，SNR 30 dB）", x=0.045, ha="left", fontsize=12.5)
 fig.savefig(HERE/"fig_ident_rect.png", dpi=150, facecolor=BG); print("saved")

@@ -2,6 +2,7 @@
 # (d) convergence of the wall rms error for complex / |p| loss from 3 cm and 10 cm start errors; (e) final wall and beta errors;
 # (f) closed-loop reconstruction with the estimated rooms.  Reads landscape.json, ident_rect_obj0{,_mag3,_mag10,_cpx10}.json -> fig_ident_mag.png
 import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(next(p for p in _pl.Path(__file__).resolve().parents if (p / "lib").is_dir()) / "lib"))  # shared library: post_submission/lib
+from paths import find  # results of other experiments
 import json
 from pathlib import Path
 import numpy as np
@@ -32,7 +33,7 @@ for row, fn, Mlab, abc in ((0, "landscape.json", "M = 10", "abc"), (1, "landscap
 runs = {}
 for tag, lab, col, ls in (("", "複素 M10，開始 ±3 cm（5-1）", "#2a78d6", "-"), ("_cpx10", "複素 M10，開始 ±10 cm", "#2a78d6", "--"), ("_cpx10_M40", "複素 M40，開始 ±10 cm", "#7fb3e6", "--"),
                           ("_mag3", "|p| M10，開始 ±3 cm", "#e34948", "-"), ("_mag10", "|p| M10，開始 ±10 cm", "#e34948", "--"), ("_mag3_M40", "|p| M40，開始 ±3 cm", "#f0a3a2", "-"), ("_mag10_M40", "|p| M40，開始 ±10 cm", "#f0a3a2", "--")):
-    p = HERE/f"ident_rect_obj0{tag}.json"
+    p = find(f"ident_rect_obj0{tag}.json", HERE)   # the +-3 cm reference run is stored in 5-1
     if p.exists(): runs[tag] = (lab, col, ls, json.loads(p.read_text())["runs"])
 ax = axs[2, 0]
 for tag, (lab, col, ls, rs) in runs.items():
@@ -56,6 +57,6 @@ if runs:
     rs = list(runs.values())[0][3]; fr = [200, 300, 500, 700, 1000]
     ax.plot(fr, np.median([r["recon_dB"]["true"] for r in rs], 0), "-", color="k", lw=1.2, label="真の部屋"); ax.plot(fr, np.median([r["recon_dB"]["tape"] for r in rs], 0), ":", color="#777", lw=1.5, label="巻尺（平ら・剛・無物体）")
 ax.set_xscale("log"); ax.set_xticks(fr); ax.set_xticklabels([str(f) for f in fr]); ax.minorticks_off(); ax.set_xlabel("周波数 (Hz)"); ax.set_ylabel("閉ループ再構成 NMSE (dB)")
-ax.set_title("(i) 推定した部屋で再構成（複素データ，留一法，同定と同じ M）", loc="left", fontsize=10.5); ax.legend(fontsize=7, frameon=False, ncol=2, loc="lower left")
-fig.suptitle("5-3 脱位相の同定：|p| だけの損失は残差地形を滑らかにするか，遠い開始値から壁と β に収束するか（擬真矩形・物体なし・M = 10 / 40・SNR 30 dB）", x=0.05, ha="left", fontsize=12.5)
+ax.set_title("(i) 推定した部屋で再構成（複素データ，leave-one-out）", loc="left", fontsize=10.5); ax.legend(fontsize=7, frameon=False, ncol=2, loc="lower left")
+fig.suptitle("5-3 脱位相の同定：|p| だけの損失は残差地形を滑らかにするか，遠い開始値から壁と β に収束するか（現実的な矩形・物体なし・M = 10 / 40・SNR 30 dB）", x=0.05, ha="left", fontsize=12.5)
 fig.savefig(HERE/"fig_ident_mag.png", dpi=150, facecolor=BG); print("saved", list(runs))

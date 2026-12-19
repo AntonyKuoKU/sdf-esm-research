@@ -3,7 +3,7 @@ import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(next(p for p in _pl.
 import json, sys
 from pathlib import Path
 R = json.loads((Path(__file__).resolve().parent/"stage1_results.json").read_text())
-print("| 房間 | 擬合 | 寬度 | 零水平集 RMS / max (mm) | 法線 RMS (°) | 偏移面 RMS (mm) | 偵測角 (位置誤差 mm, 開角°) | BVP (dB) | 推定中位數 (dB) | +真實角 BVP (dB) |")
+print("| 部屋 | 学習 | 幅 | 零等値面 RMS / 最大 (mm) | 法線 RMS (°) | オフセット面 RMS (mm) | 検出した角 (位置誤差 mm, 内角°) | BVP (dB) | 推定の中央値 (dB) | ＋真の角 BVP (dB) |")
 print("|---|---|---|---|---|---|---|---|---|---|")
 for room, d in R.items():
     a = d["analytic"]; name = "L 形" if room == "lroom" else "柱"

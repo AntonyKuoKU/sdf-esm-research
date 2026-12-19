@@ -23,7 +23,7 @@ fig, ax = plt.subplots(2, 3, figsize=(16, 9))
 # (a) coherent marginal likelihood, wall axis, M 10
 a = ax[0, 0]
 for bk, lab in BL.items(): a.plot(dx, ser("wall", 10, f"low_{bk}", dx, fx), color=COL[bk], lw=2 if bk == "100_300" else 1.2, label=lab)
-a.plot(dx, ser("wall", 10, "ls_100_300", dx, fx, db=True), "k:", label="従来：擬合型の残差（100〜300 Hz）[dB]")
+a.plot(dx, ser("wall", 10, "ls_100_300", dx, fx, db=True), "k:", label="従来：当てはめ型の残差（100〜300 Hz）[dB]")
 a.set_xlabel("右壁 x₁ のずれ [cm]"); a.set_ylabel("最小値からの差 [nat]（点線は dB）"); a.set_title("(a) 低周波モデル：周辺化した複素尤度，M = 10"); a.grid(alpha=.3); a.legend(fontsize=8); a.set_ylim(-5, 320)
 # (b) dephased band-energy likelihood, wall axis, M 10 and 40
 a = ax[0, 1]
@@ -42,13 +42,13 @@ a = ax[1, 0]
 for bk in ("100_300", "1k_400"):
     a.plot(rb, ser("beta", 10, f"low_{bk}", rb, fb), color=COL[bk], lw=2, label=f"周辺化した複素尤度，{BL[bk]}")
     a.plot(rb, ser("beta", 10, f"highk_band_{bk}", rb, fb), color=COL[bk], lw=1.2, ls="--", label=f"脱位相の帯域エネルギー尤度（音源既知），{BL[bk]}")
-a.plot(rb, ser("beta", 10, "ls_100_300", rb, fb, db=True), "k:", label="従来：擬合型の残差（100〜300 Hz）[dB]")
+a.plot(rb, ser("beta", 10, "ls_100_300", rb, fb, db=True), "k:", label="従来：当てはめ型の残差（100〜300 Hz）[dB]")
 a.axvline(0.10, color="gray", lw=.8); a.set_xlabel("壁 2 の Re β（真値 0.10）"); a.set_ylabel("最小値からの差 [nat]（点線は dB）"); a.set_title("(d) β の地形，M = 10"); a.grid(alpha=.3); a.legend(fontsize=7); a.set_ylim(-2, 60)
 # (e) staging with the likelihood vs least squares: wall rms vs iteration
 a = ax[1, 1]
 L = json.loads((HERE/"ident_lik_low.json").read_text()); S = json.loads((EXP/"06_identification"/"5-3a_freq_staging"/"ident_staged_st3.json").read_text())
 for r in S["runs"]:
-    h = r["hist"]; a.plot(range(len(h)), [np.sqrt(np.mean(np.square(x["wall_err_mm"]))) for x in h], color="gray", lw=1, label="従来：擬合型の残差で段階化（5-3 (a)）" if r["seed"] == 0 else None)
+    h = r["hist"]; a.plot(range(len(h)), [np.sqrt(np.mean(np.square(x["wall_err_mm"]))) for x in h], color="gray", lw=1, label="従来：当てはめ型の残差で段階化（5-3 (a)）" if r["seed"] == 0 else None)
 for r in L["runs"]:
     h = r["hist"]; a.plot(range(len(h)), [np.sqrt(np.mean(np.square(x["wall_err_mm"]))) for x in h], color="tab:blue", lw=1.5, label="周辺化した尤度で段階化" if r["seed"] == 0 else None)
 for b_ in (100, 200): a.axvline(b_, color="k", lw=.5, ls=":")
@@ -57,7 +57,7 @@ a.set_yscale("log"); a.set_ylim(1, 150); a.set_xlabel("反復（段階 0: 100,20
 a = ax[1, 2]; w = 0.35
 ls_ = np.array([[s["wall_rms_mm"] for s in r["stages"]] for r in S["runs"]]); lk = np.array([[s["wall_rms_mm"] for s in r["stages"]] for r in L["runs"]])
 x = np.arange(3)
-a.bar(x - w/2, ls_.mean(0), w, yerr=[ls_.mean(0) - ls_.min(0), ls_.max(0) - ls_.mean(0)], color="gray", capsize=3, label="従来（擬合型の残差）")
+a.bar(x - w/2, ls_.mean(0), w, yerr=[ls_.mean(0) - ls_.min(0), ls_.max(0) - ls_.mean(0)], color="gray", capsize=3, label="従来（当てはめ型の残差）")
 a.bar(x + w/2, lk.mean(0), w, yerr=[lk.mean(0) - lk.min(0), lk.max(0) - lk.mean(0)], color="tab:blue", capsize=3, label="周辺化した尤度")
 a.set_xticks(x); a.set_xticklabels(["段階 0\n100,200 Hz", "段階 1\n+300,500 Hz", "段階 2\n+700,1000 Hz"]); a.set_ylabel("段階終了時の壁 rms 誤差 [mm]（平均と範囲）"); a.set_title("(f) 段階ごとの壁誤差"); a.grid(alpha=.3, axis="y"); a.legend(fontsize=8)
 fig.suptitle("5-3 (d) 尤度による同定：地形（真の矩形・物体なし，seed 0，SNR 30 dB）と段階化の結果", fontsize=12)

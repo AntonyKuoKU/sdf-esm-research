@@ -78,6 +78,6 @@ if D["_c0_lo200"] is not None:
 if D["_c0_lo200_g"] is not None:
     v = np.nanmedian(np.array([r["recon_dB"]["est"] for r in D["_c0_lo200_g"]["runs"]], float), 0); ax.plot(F, v, "-", color="#b08968", marker="s", lw=1.2, ms=5, alpha=0.8, label="推定した部屋（従来の勾配＋単調保護）")
 ax.set_xscale("log"); ax.set_xticks(F); ax.set_xticklabels([str(int(f)) for f in F]); ax.set_xlabel("周波数 (Hz)"); ax.set_ylabel("再構成 NMSE (dB)，中央値"); ax.xaxis.set_minor_formatter(matplotlib.ticker.NullFormatter())
-ax.set_ylim(-50, 20); ax.set_title("(d) 閉ループ再構成（留一法，M = 10）", loc="left", fontsize=11); ax.legend(fontsize=8, frameon=False, loc="upper left", ncol=2, columnspacing=0.8)
+ax.set_ylim(-50, 20); ax.set_title("(d) 閉ループ再構成（leave-one-out，M = 10）", loc="left", fontsize=11); ax.legend(fontsize=8, frameon=False, loc="upper left", ncol=2, columnspacing=0.8)
 fig.suptitle("5-3 (c)：物体込み（未知数 19）の周波数段階化 — 壁 ±10 cm，物体 20 cm ずれ，M = 10，SNR 30 dB，seed 3（11-26 更新：正確な勾配）", fontsize=12.5, y=0.965)
 fig.savefig(HERE/"fig_ident_staged_objs.png", dpi=150); print("saved", HERE/"fig_ident_staged_objs.png")

@@ -45,7 +45,7 @@ for wv in range(4):
     ax.plot(bt[wv, 0], bt[wv, 1], "*", color=COL[wv], ms=14, mec="k", label="真値（色 = 壁）" if wv == 0 else None)
     for r in runs: be = np.array(r["betas"]); ax.plot(be[wv, 0], be[wv, 1], "o", color=COL[wv], ms=6, alpha=0.7)
 ax.plot([], [], "o", color="#777", label="推定（seed 別）"); ax.plot(0.03, 0.0, "k+", ms=10, label="開始値 0.03"); ax.set_xlabel("Re β"); ax.set_ylabel("Im β"); ax.legend(fontsize=8.5, frameon=False)
-ax.set_title("(c) 壁ごとの導納", loc="left", fontsize=10.5)
+ax.set_title("(c) 壁ごとのアドミタンス", loc="left", fontsize=10.5)
 # (d) closed loop
 ax = axs[0][3]
 for name, lab, c, ls in (("true", "真の部屋（上限）", "k", "-"), ("flat_trueobj", "平らな壁＋真の物体（到達可能な上限）", "#777", "--"), ("est", "推定した部屋", "#2a78d6", "-"), ("start", "開始値", "#2a78d6", ":"), ("tape", "巻尺（物体なし・剛壁）", "#e3a008", "-")):
@@ -65,6 +65,6 @@ for j, r in enumerate(runs[:3]):
     h = r["hist"][-1]; ax.set_title(f"({'efg'[j]}) seed {r['seed']}：壁 max {max(np.abs(r['wall_err_mm'])):.0f} mm，円柱 {h['disc_c_mm']:.0f} mm，箱 {h['rbox_c_mm']:.0f} mm", loc="left", fontsize=10)
     if j == 0: ax.legend(fontsize=8.5, frameon=False, loc="lower left")
 ax = axs[1][3]; ax.axis("off")
-ax.text(0, 0.95, "設定\n真値：現実的な矩形（起伏 ±1 cm，壁ごとの β，\n　円柱 r 30 cm ＋ 角丸の箱 35×25 cm）\n未知数：壁 4 ＋ 複素導納 4 ＋ 円柱 (中心, 半径)\n　＋ 箱 (中心, 半幅, 半高) ＝ 19 実数\n既知：物体の種類と個数，音源位置\n開始値：巻尺 ±2〜3 cm，β 一様 0.03，\n　物体の中心 20〜25 cm ずれ，寸法 5 cm ずれ\nマイク 10 本，SNR 30 dB，200〜1000 Hz 5 周波数\n段階 1：物体の中心のみ，200・300 Hz\n段階 2：物体 ＋ β，全周波数\n段階 3：全部同時．Adam 150 反復", va="top", fontsize=10, transform=ax.transAxes)
-fig.suptitle("第 5 章 物体込みの同定：壁 ＋ 壁ごとの導納 ＋ 2 個の物体を同時に推定（物体の種類・個数は既知，位置は 20〜25 cm ずれから）", x=0.045, ha="left", fontsize=12.5)
+ax.text(0, 0.95, "設定\n真値：現実的な矩形（起伏 ±1 cm，壁ごとの β，\n　円柱 r 30 cm ＋ 角丸の箱 35×25 cm）\n未知数：壁 4 ＋ 複素アドミタンス 4 ＋ 円柱 (中心, 半径)\n　＋ 箱 (中心, 半幅, 半高) ＝ 19 実数\n既知：物体の種類と個数，音源位置\n開始値：巻尺 ±2〜3 cm，β 一様 0.03，\n　物体の中心 20〜25 cm ずれ，寸法 5 cm ずれ\nマイク 10 本，SNR 30 dB，200〜1000 Hz 5 周波数\n段階 1：物体の中心のみ，200・300 Hz\n段階 2：物体 ＋ β，全周波数\n段階 3：全部同時．Adam 150 反復", va="top", fontsize=10, transform=ax.transAxes)
+fig.suptitle("第 5 章 物体込みの同定：壁 ＋ 壁ごとのアドミタンス ＋ 2 個の物体を同時に推定（物体の種類・個数は既知，位置は 20〜25 cm ずれから）", x=0.045, ha="left", fontsize=12.5)
 fig.savefig(HERE/"fig_ident_rect_objs.png", dpi=150, facecolor=BG); print("saved")

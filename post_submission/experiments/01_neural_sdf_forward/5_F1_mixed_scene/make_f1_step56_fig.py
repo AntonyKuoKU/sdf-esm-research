@@ -63,8 +63,8 @@ degr(fig.add_subplot(gs[0, 2]), lambda k, r: r["normal_rms_deg"], "法線の RMS
 ZN = [("walls", "壁"), ("bump", "凸部"), ("dent", "凹み"), ("disc_r30", "円柱 r30"), ("disc_r22", "円柱 r22"), ("rbox", "角丸箱"), ("rbox_corners", "箱の角")]
 ax = fig.add_subplot(gs[1, 0]); ax.set_facecolor(BG); ax.grid(True, axis="y", color=GRID, which="both"); ax.set_axisbelow(True)
 VAR = [("igr_w128_pe0", R1["igr_w128_pe0"]["checkpoints"][-1]["zones"], C_E, "純 IGR 幅 128（1 段）"),
-       ("twostage", R6["twostage"]["checkpoints"][-1]["zones"], C_U, "2 段：凍結 + PE4 残差（法線射線監督）"),
-       ("twostage_noband", R6["twostage_noband"]["checkpoints"][-1]["zones"], C_P, "2 段：射線監督なし"),
+       ("twostage", R6["twostage"]["checkpoints"][-1]["zones"], C_U, "2 段：凍結 + PE4 残差（法線レイ教師）"),
+       ("twostage_noband", R6["twostage_noband"]["checkpoints"][-1]["zones"], C_P, "2 段：レイ教師なし"),
        ("igr_pe4_rep1", R6["igr_pe4_rep1"]["checkpoints"][-1]["zones"], "#8e6bbf", "1 段 PE4，排斥 ×10"),
        ("hybrid_w128_pe4", R1["hybrid_w128_pe4"]["checkpoints"][-1]["zones"], C_T, "混合（骨格あり，参考）")]
 x = np.arange(len(ZN)); w = 0.16
@@ -77,12 +77,12 @@ ax.set_title(f"(d) 細部誤差の対策：部品ごとの零等値面 RMS（排
 ax = fig.add_subplot(gs[1, 1]); ax.set_facecolor(BG); ax.grid(True, color=GRID); ax.set_axisbelow(True); xx = np.arange(len(FREQS))
 ax.plot(xx, [R4["true"][f]["auto"]["bvp_refl_dB"] for f in FREQS], color=C_T, marker="o", ms=4, lw=2, label="真の形状")
 ax.plot(xx, [R4["igr_w128_pe0"][f]["auto"]["bvp_refl_dB"] for f in FREQS], color=C_E, marker="o", ms=4, lw=1.5, label="純 IGR 幅 128（1 段）")
-for v, c, lab in (("twostage", C_U, "2 段（射線監督）"), ("twostage_noband", C_P, "2 段（射線監督なし）")):
+for v, c, lab in (("twostage", C_U, "2 段（レイ教師）"), ("twostage_noband", C_P, "2 段（レイ教師なし）")):
     if R6[v]["forward"]: ax.plot(xx, [R6[v]["forward"][f]["bvp_refl_dB"] for f in FREQS], color=c, marker="o", ms=4, lw=1.5, ls="--", label=lab)
 ax.plot(xx, [R4["hybrid_w128_pe4"][f]["auto"]["bvp_refl_dB"] for f in FREQS], color=C_T, marker="s", ms=4, lw=1, ls=":", label="混合（参考）")
 ax.set_xticks(xx); ax.set_xticklabels([f + " Hz" for f in FREQS]); ax.set_ylabel("BVP NMSE (dB)"); ax.legend(fontsize=8.5, frameon=False); ax.set_title("(e) 順問題（BVP，自動 δ）vs 周波数（排斥×10 は 0 dB 付近，省略）", loc="left", fontsize=10.5)
 # (e,f) zooms
-geos = [("真", SDFGeometryProj(scene_sdf(TRUE), bbox), C_T, 2.5, "-"), ("純 IGR 1 段", load("igr_w128_pe0"), C_E, 1.3, "--"), ("2 段（射線監督）", load("twostage"), C_U, 1.3, "--"), ("2 段（監督なし）", load("twostage_noband"), C_P, 1.0, ":")]
+geos = [("真", SDFGeometryProj(scene_sdf(TRUE), bbox), C_T, 2.5, "-"), ("純 IGR 1 段", load("igr_w128_pe0"), C_E, 1.3, "--"), ("2 段（レイ教師）", load("twostage"), C_U, 1.3, "--"), ("2 段（監督なし）", load("twostage_noband"), C_P, 1.0, ":")]
 for j, (ttl, xr_, yr_) in enumerate((("(f) 凹み付近：零等値面（太）と δ = 6.9 cm 等値面（細）", (3.3, 4.5), (3.80, 4.15)),)):
     ax = fig.add_subplot(gs[1, 2]); ax.set_facecolor(BG); ax.set_aspect("equal")
     for lab, geo, c, lw, ls in geos:
@@ -90,5 +90,5 @@ for j, (ttl, xr_, yr_) in enumerate((("(f) 凹み付近：零等値面（太）�
         for i, L in enumerate(geo.oriented_loops(0.069)): ax.plot(*np.vstack([L, L[:1]]).T, color=c, lw=lw*0.7, ls=ls, alpha=0.6)
     ax.set_xlim(*xr_); ax.set_ylim(*yr_); ax.set_xlabel("x (m)"); ax.set_ylabel("y (m)"); ax.set_title(ttl, loc="left", fontsize=10.5)
     if j == 0: ax.legend(fontsize=8.5, frameon=False, loc="upper left", bbox_to_anchor=(0, -0.42), ncol=2)
-fig.suptitle("F1（5〜6）：幾何誤差の増幅則（RMS 変位ではなく法線誤差が効く）と，純 IGR の細部誤差の対策（2 段学習 ＋ 法線射線監督）", x=0.01, ha="left", fontsize=13, fontweight="bold")
+fig.suptitle("F1（5〜6）：幾何誤差の増幅則（RMS 変位ではなく法線誤差が効く）と，純 IGR の細部誤差の対策（2 段学習 ＋ 法線レイ教師）", x=0.01, ha="left", fontsize=13, fontweight="bold")
 fig.savefig(HERE/"fig_f1_step56.png", dpi=150, bbox_inches="tight", facecolor=BG); print("saved fig_f1_step56.png")

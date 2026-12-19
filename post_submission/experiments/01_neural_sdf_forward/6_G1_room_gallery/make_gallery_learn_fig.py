@@ -52,5 +52,5 @@ for k in order:
     y = [(fr[f].get("fine+wedge", fr[f]["fine"])["est_median_dB"] - fr[f]["true_est"]) if f in fr else np.nan for f in freqs]
     ax.plot(xf, y, LS[k], color=GC[GROUP[k]], marker="o", ms=4, lw=1.4)
 ax.axhline(0, color=INK2, lw=0.8); ax.set_xticks(xf); ax.set_xticklabels([f + " Hz" for f in freqs]); ax.set_ylabel("ΔNMSE (dB)"); ax.set_title("(i) 2 段：推定モード（M = 10）の差", loc="left", fontsize=10.5)
-fig.suptitle("空の部屋 10 形状を点雲だけから neural SDF で学習：幾何誤差と，真の SDF の上限との差", x=0.05, y=0.985, ha="left", fontsize=13)
+fig.suptitle("空の部屋 10 形状を点群だけから neural SDF で学習：幾何誤差と，真の SDF の上限との差", x=0.05, y=0.985, ha="left", fontsize=13)
 fig.savefig(HERE/f"fig_gallery_learn{tag}.png", dpi=150, facecolor=BG); print("saved")

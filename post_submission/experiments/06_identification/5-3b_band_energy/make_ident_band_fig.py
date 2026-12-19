@@ -53,7 +53,7 @@ L40 = load_land("landscape_band_M40.json"); L10 = load_land("landscape_band.json
 LABB = dict(complex="複素（予測型 BVP）", mag="|p|（予測型 BVP）", energy="帯域エネルギー（予測型 BVP）")
 def draw_land(ax, L, B, name):
     for k in ("complex", "mag", "energy"):
-        y = 10*np.log10(L["curves"][name][k]); ax.plot(L["dx"], y - y[np.argmin(np.abs(L["dx"]))], "-" if k != "mag" else "--", color=COL[k], lw=1.8, label=LAB[k] + "，擬合型")
+        y = 10*np.log10(L["curves"][name][k]); ax.plot(L["dx"], y - y[np.argmin(np.abs(L["dx"]))], "-" if k != "mag" else "--", color=COL[k], lw=1.8, label=LAB[k] + "，当てはめ型")
     if B is not None:
         for k in ("complex", "energy"):
             y = 10*np.log10(B["curves"][name][k]); ax.plot(B["dx"], y - y[np.argmin(np.abs(B["dx"]))], ":", color=COL[k], lw=1.6, alpha=0.9, label=LABB[k])
@@ -75,8 +75,8 @@ ax = axs[1, 1]
 for L, B, Mlab, mk, ls in ((L40, B40, "M 40", "o", "-"), (L10, B10, "M 10", "s", "--")):
     if L is None: continue
     names = sorted(L["bands"], key=lambda s: int(s)); dfs = np.array([int(n) for n in names]); x = np.where(dfs == 0, 100, dfs)
-    for k, lab in (("complex", LAB["complex"] + "，擬合型"), ("mag", LAB["mag"] + "，擬合型")):
-        ax.plot(x, [side_lift(L["dx"], L["curves"][n][k]) for n in names], ls, marker=mk, color=COL[k], lw=1.4, ms=6, label=f"{lab.split('（')[0]}（擬合型），{Mlab}")
+    for k, lab in (("complex", LAB["complex"] + "，当てはめ型"), ("mag", LAB["mag"] + "，当てはめ型")):
+        ax.plot(x, [side_lift(L["dx"], L["curves"][n][k]) for n in names], ls, marker=mk, color=COL[k], lw=1.4, ms=6, label=f"{lab.split('（')[0]}（当てはめ型），{Mlab}")
     if B is not None:
         for k in ("complex", "energy"):
             ax.plot(x, [side_lift(B["dx"], B["curves"][n][k]) for n in names], ls, marker=mk, mfc="none", color=COL[k], lw=1.2, ms=6, alpha=0.9, label=f"{LABB[k]}，{Mlab}")
@@ -108,5 +108,5 @@ for i, (lab, col, mk, st) in enumerate(series):
 for s, fmax in enumerate((200, 500, 1000)): ax.hlines(C/fmax/30*1e3, s - 0.35, s + 0.35, color="#555", ls=":", lw=1.1)
 ax.set_xticks(xs); ax.set_xticklabels(labs); ax.set_yscale("log"); ax.set_ylabel("段階終了時の壁位置の誤差 rms (mm)"); ax.set_title("(h) 各段階の終わりの誤差（点線 = 帯域上端の λ/30）", loc="left", fontsize=10.5)
 ax.legend(fontsize=7.5, frameon=False, loc="upper right")
-fig.suptitle("5-3 (b)：帯域エネルギー（周波数平均・脱位相）の残差地形と，それを粗い段階に使った同定（擬真矩形，物体なし，SNR 30 dB）", fontsize=12.5, y=0.965)
+fig.suptitle("5-3 (b)：帯域エネルギー（周波数平均・脱位相）の残差地形と，それを粗い段階に使った同定（現実的な矩形，物体なし，SNR 30 dB）", fontsize=12.5, y=0.965)
 fig.savefig(HERE/"fig_ident_band.png", dpi=150); print("saved", HERE/"fig_ident_band.png")

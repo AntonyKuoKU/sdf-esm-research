@@ -6,7 +6,7 @@ import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib import font_manager
 from matplotlib.lines import Line2D
-for f in ("PingFang TC", "Heiti TC", "Hiragino Sans", "Arial Unicode MS"):
+for f in ("Hiragino Sans", "Hiragino Kaku Gothic ProN", "Arial Unicode MS"):
     if any(f == x.name for x in font_manager.fontManager.ttflist): plt.rcParams["font.family"] = f; break
 HERE = Path(__file__).resolve().parent; R = json.loads((HERE/"stage1_results.json").read_text())
 BLUE, ORANGE, AQUA, INK, INK2, GRID = "#2a78d6", "#eb6834", "#1baf7a", "#0b0b0b", "#52514e", "#e6e5e1"
@@ -17,7 +17,7 @@ fig, axes = plt.subplots(2, len(rooms), figsize=(6.2*len(rooms), 8.6), facecolor
 mode_col = {"sdf": BLUE, "igr": ORANGE}; wmark = {256: "o", 128: "s", 64: "^", 32: "v"}
 for j, room in enumerate(rooms):
     base = R[room]["analytic"]
-    for i, (key, lab) in enumerate((("bvp_refl_dB", "BVP 反射場 NMSE (dB)"), ("est_median_dB", "推定模式 全場 NMSE 中位數 (dB, M=10, 5 seeds)"))):
+    for i, (key, lab) in enumerate((("bvp_refl_dB", "BVP 反射場 NMSE (dB)"), ("est_median_dB", "推定モード 全音場 NMSE 中央値 (dB，M=10，5 seeds)"))):
         ax = axes[i, j]; ax.set_facecolor("#fcfcfb"); ax.grid(True, color=GRID, lw=0.8); ax.set_axisbelow(True); ax.set_xscale("log")
         ax.axhline(base[key], color=AQUA, lw=2, zorder=2); ax.annotate(f"解析 SDF {base[key]:.1f}", (1.05, base[key]), xytext=(0, 4), textcoords="offset points", fontsize=8.5, color=AQUA, transform=ax.get_yaxis_transform(), annotation_clip=False, ha="right")
         for k, run in R[room].items():
@@ -39,13 +39,13 @@ for j, room in enumerate(rooms):
         if len(xs_) > 3:
             a_, b_ = np.polyfit(xs_, ys_, 1); xx = np.logspace(np.log10(0.15), np.log10(20), 20)
             ax.plot(xx, a_*np.log10(xx) + b_, "--", color=INK2, lw=1, zorder=2)
-            ax.text(0.02, 0.96, f"虛線：擬合斜率 {a_:.1f} dB / 十倍誤差（< 20 mm 的點）", transform=ax.transAxes, ha="left", va="top", fontsize=8.5, color=INK2)
-        ax.axvline(10, color=INK2, lw=0.8, ls=":"); ax.text(10.5, ax.get_ylim()[1] - 1, "EXP9: 1 cm 位移 ≈ −12.7 dB", fontsize=7.5, color=INK2, va="top")
-        ax.set_xlabel("配點零水平集偏差 RMS (mm)（neural SDF 的牆面誤差）"); ax.set_ylabel(lab)
-        ax.set_title(f"({'ab'[i]}{j+1}) {'L 形' if room=='lroom' else '柱'}房間", loc="left", fontsize=11)
-h = [Line2D([], [], color=BLUE, marker="o", ls="", label="mesh 監督回歸 (sdf)"), Line2D([], [], color=ORANGE, marker="o", ls="", label="點雲 IGR 式 (igr)"),
-     Line2D([], [], color=INK2, marker="o", ls="", mfc="#fcfcfb", label="空心 = 牆面 neural、楔基底用真實角"), Line2D([], [], color=AQUA, lw=2, label="解析 SDF 基線")]
-h += [Line2D([], [], color=INK2, marker=m, ls="", label=f"寬度 {w}") for w, m in wmark.items()]
+            ax.text(0.02, 0.96, f"破線：傾き {a_:.1f} dB / 誤差 10 倍（< 20 mm の点）", transform=ax.transAxes, ha="left", va="top", fontsize=8.5, color=INK2)
+        ax.axvline(10, color=INK2, lw=0.8, ls=":"); ax.text(10.5, ax.get_ylim()[1] - 1, "EXP9：1 cm の変位 ≈ −12.7 dB", fontsize=7.5, color=INK2, va="top")
+        ax.set_xlabel("配置点の零等値面からのずれ RMS (mm)（neural SDF の壁面誤差）"); ax.set_ylabel(lab)
+        ax.set_title(f"({'ab'[i]}{j+1}) {'L 形の部屋' if room=='lroom' else '柱のある部屋'}", loc="left", fontsize=11)
+h = [Line2D([], [], color=BLUE, marker="o", ls="", label="メッシュ教師あり回帰 (sdf)"), Line2D([], [], color=ORANGE, marker="o", ls="", label="点群のみ，IGR 式 (igr)"),
+     Line2D([], [], color=INK2, marker="o", ls="", mfc="#fcfcfb", label="白抜き = 壁面は neural，楔基底は真の角"), Line2D([], [], color=AQUA, lw=2, label="解析 SDF（基準）")]
+h += [Line2D([], [], color=INK2, marker=m, ls="", label=f"幅 {w}") for w, m in wmark.items()]
 fig.legend(handles=h, loc="lower center", ncol=4, fontsize=8.5, frameon=False, bbox_to_anchor=(0.5, 0.0))
-fig.suptitle("階段 1：neural SDF 牆面誤差 → 音場誤差\n同一求解器與幾何層；每條線 = 一次訓練的 checkpoint 100…8000", x=0.01, ha="left", fontsize=11, fontweight="bold")
+fig.suptitle("第 1 段階：neural SDF の壁面誤差 → 音場誤差\n同じソルバと幾何層；各線 = 1 回の学習の checkpoint 100…8000", x=0.01, ha="left", fontsize=11, fontweight="bold")
 fig.tight_layout(rect=(0, 0.06, 1, 0.93)); fig.savefig(HERE/"fig_stage1_amplification.png", dpi=170); print("saved")
