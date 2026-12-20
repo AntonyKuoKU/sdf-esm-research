@@ -29,6 +29,7 @@ ap.add_argument("--stages", default="100,200;300;500;700,1000"); ap.add_argument
 ap.add_argument("--lr_th", type=float, default=0.01); ap.add_argument("--lr_b", type=float, default=0.01); ap.add_argument("--lr_obj", type=float, default=0.01)
 ap.add_argument("--start_err", type=float, default=0.10); ap.add_argument("--obj_err", type=float, default=0.20)
 ap.add_argument("--gradcheck", type=int, default=0, help="1: FD check of the gradient at the start (200 Hz) and exit"); ap.add_argument("--gc_h", type=float, default=1e-4); ap.add_argument("--z_split", type=int, default=1, help="1: split/snap the charge layer at its corners too (the offset curve has a 90-deg kink outside the re-entrant corner; unsnapped, the analytic sampler gets d/dcy wrong by ~20 %)"); ap.add_argument("--wedges", type=int, default=1, help="1: wedge basis at the re-entrant corner in the identification model (gradient = FD of the samples incl. the wedge columns); 0: analytic sampler without wedge -> the missing corner singularity biases cy by ~25 mm and Im beta of the notch wall by 0.1-0.2 (M = 10)"); ap.add_argument("--tag", default="")
+ap.add_argument("--w_bc", type=float, default=1.0, help="weight of the boundary-condition rows in the marginal likelihood, identification only (the reconstruction keeps its leave-one-out weight); see 09_3d_shoebox/README.md, addendum of 12/20")
 args = ap.parse_args(); t00 = time.time(); log = lambda s: print(f"[{time.time()-t00:6.0f}s] {s}", flush=True)
 HERE = Path(__file__).resolve().parent; JF = HERE/f"ident_lroom{args.tag}.json"
 STAGES = [[float(x) for x in s.split(",")] for s in args.stages.split(";")]
@@ -39,6 +40,7 @@ TH_TRUE = np.array([0, 0, 4, 6, 2, 3], float); B_TRUE = np.array([[bb.real, bb.i
 OBJS_TRUE = T["objs"]                                    # [["disc", [cx, cy, r]], ["rbox", [cx, cy, hw, hh]]] or []
 NAMES_TH = ["x0 left", "y0 bottom", "x1 right", "y1 top", "cx notch", "cy notch"]
 cfgs = [dataclasses.replace(scene_cfgs([f], M=args.M, src=T["src"])[0], snr_db=args.snr, known_strength=False) for f in FREQS]
+cfgs_id = [dataclasses.replace(c, w_bc=args.w_bc) for c in cfgs]   # identification only
 fems = [get_fem_room(T["name"], T, c.k) for c in cfgs]; ev = [fidx[f] for f in EVAL]; ctxs = [Context(sdf_t, geo_t, cfgs[i], fems[i]) for i in ev]
 log(f"truth {T['name']} objs {OBJS_TRUE}, stages {STAGES}, M {args.M}, FEM ready")
 
@@ -129,7 +131,7 @@ if args.gradcheck:
 # ---------------------------------------------------------------- staged optimisation
 hist, stage_out = [], []; t0 = time.time(); used = []
 for s, band in enumerate(STAGES):
-    used = sorted(set(used) | set(band)); sel = [fidx[f] for f in used]; c_s = [cfgs[i] for i in sel]; p_s = [p_obs[i] for i in sel]
+    used = sorted(set(used) | set(band)); sel = [fidx[f] for f in used]; c_s = [cfgs_id[i] for i in sel]; p_s = [p_obs[i] for i in sel]
     phi.frozen = {}
     groups = [dict(params=[theta], lr=args.lr_th), dict(params=[betas], lr=args.lr_b)] + ([dict(params=[objc], lr=args.lr_obj)] if OBJS_TRUE else [])
     opt = torch.optim.Adam(groups); sched = torch.optim.lr_scheduler.StepLR(opt, step_size=max(1, args.iters_per//3), gamma=0.3)

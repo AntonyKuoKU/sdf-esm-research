@@ -34,6 +34,7 @@ ap.add_argument("--start_err", type=float, default=0.10); ap.add_argument("--tag
 ap.add_argument("--obj", default="low", choices=["low", "lowk", "mix", "ls", "high"]); ap.add_argument("--split", type=float, default=600.0)
 ap.add_argument("--objs", default="", help="';'-separated objective per stage (overrides --obj), e.g. 'high;low' = dephased band energy first, then coherent")
 ap.add_argument("--fd_h", type=float, default=1e-5); ap.add_argument("--grad", default="torch", choices=["torch", "fd"], help="torch: autograd (likelihood_torch.value_and_grad, samples by FD); fd: forward differences of the objective in every parameter"); ap.add_argument("--guard", type=int, default=0, help="1: reject steps that raise the objective and halve the lr")
+ap.add_argument("--w_bc", type=float, default=1.0, help="weight of the boundary-condition rows in the marginal likelihood, identification only (the reconstruction keeps its leave-one-out weight); see 09_3d_shoebox/README.md, addendum of 12/20")
 args = ap.parse_args(); t00 = time.time(); log = lambda s: print(f"[{time.time()-t00:6.0f}s] {s}", flush=True)
 HERE = Path(__file__).resolve().parent; JF = HERE/f"ident_lik{args.tag}.json"
 STAGES = [[float(x) for x in s.split(",")] for s in args.stages.split(";")]
@@ -42,6 +43,7 @@ FREQS = sorted({f for s in STAGES for f in s} | set(EVAL)); fidx = {f: i for i, 
 T = make_rect(objs=False); sdf_t = T["sdf"](); geo_t = SDFGeometryProj(sdf_t, T["bbox"]); src = np.array([T["src"]])
 TH_TRUE = np.array([0, 0, 5, 4], float); B_TRUE = np.array([[bb.real, bb.imag] for bb in BETA_SET[:4]])
 cfgs = [dataclasses.replace(scene_cfgs([f], M=args.M, src=T["src"])[0], snr_db=args.snr, known_strength=False) for f in FREQS]
+cfgs_id = [dataclasses.replace(c, w_bc=args.w_bc) for c in cfgs]   # identification only
 fems = [get_fem_room(T["name"], T, c.k) for c in cfgs]; ev = [fidx[f] for f in EVAL]; ctxs = [Context(sdf_t, geo_t, cfgs[i], fems[i]) for i in ev]
 log(f"truth {T['name']}, obj {args.obj} / {args.objs}, stages {STAGES}, freqs {FREQS}, FEM ready")
 
@@ -97,7 +99,7 @@ for seed in range(args.first_seed, args.seeds):
     hist = []; stage_out = []; t0 = time.time(); used = []
     for s, band in enumerate(STAGES):
         used = sorted(set(used) | set(band)) if args.cumulative else list(band)
-        sel = [fidx[f] for f in used]; c_s = [cfgs[i] for i in sel]; p_s = [p_obs[i] for i in sel]
+        sel = [fidx[f] for f in used]; c_s = [cfgs_id[i] for i in sel]; p_s = [p_obs[i] for i in sel]
         phi.frozen = {}
         opt = torch.optim.Adam([dict(params=[theta], lr=args.lr_th), dict(params=[betas], lr=args.lr_b)])
         sched = torch.optim.lr_scheduler.StepLR(opt, step_size=max(1, args.iters_per//3), gamma=0.3); n_rej = 0
