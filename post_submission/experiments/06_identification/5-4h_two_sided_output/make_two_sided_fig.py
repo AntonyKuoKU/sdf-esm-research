@@ -88,3 +88,40 @@ for ax, (k, ylab, ttl) in zip(axS, (("corner", "真の外周までの距離の R
 H, L = axS[0].get_legend_handles_labels(); figS.legend(H, L, loc="upper center", bbox_to_anchor=(0.5, 0.93), ncol=3, fontsize=10, frameon=False)
 figS.suptitle("角に接する凸 20 cm の同定を 3 試行（壁の起伏・マイク位置・雑音・初期値・ネットワークの初期値を変更，M = 10）", fontsize=12.5)
 figS.tight_layout(rect=(0, 0, 1, 0.88)); figS.savefig(HERE/"fig_seeds.png", dpi=110); print("saved fig_seeds.png")
+
+# ---------------------------------------------------------------- 3 trials x 4 truths: conventional (unbounded + gate) vs two-sided (bump - dent) without gate (queue3.sh)
+print("\n3 trials x 4 truths:  truth | setting | seed | peak | feature | corner 0-10 cm | whole | NMSE 1 kHz | max wall err mm")
+SEED0 = {("lin_gate", "c20"): G/"ident_feat_lin_gate_c20.json", ("lin_gate", "a30"): F/"ident_feat_lin_cap_a30.json", ("lin_gate", "dent10"): E/"ident_feat_dent10.json"}
+TCFG = ("lin_gate", "dsig_nogate"); T = {}
+for key, title, rng, _ in CASES:
+    for cfg in TCFG:
+        for s in SEEDS:
+            r = load(SEED0.get((cfg, key), HERE/f"ident_feat_{cfg}_{key}.json") if s == 0 else HERE/f"ident_feat_{cfg}_{key}_s{s}.json")
+            if r is None: print(f"{title} | {CFG[cfg][0]} | {s} | no result"); continue
+            d = T[(key, cfg, s)] = metrics(r, rng); d["wmax"] = float(np.abs(r["wall_err_mm"]).max())
+            print(f"{title} | {CFG[cfg][0]} | {s} | {d['peak']:+.1f} | {d['feat']:.1f} | {d['corner']:.1f} | {d['all']:.1f} | {d['nmse']:.1f} | {d['wmax']:.0f}")
+print("\nmedian / mean over the 3 trials:  truth | setting | feature | corner | whole | NMSE 1 kHz")
+for key, title, rng, _ in CASES:
+    for cfg in TCFG:
+        v = {k: [T[(key, cfg, s)][k] for s in SEEDS if (key, cfg, s) in T] for k in ("feat", "corner", "all", "nmse")}
+        print(f"{title} | {CFG[cfg][0]} | " + " | ".join(f"{np.median(v[k]):.1f} / {np.mean(v[k]):.1f}" for k in v))
+figT, axT = plt.subplots(1, 4, figsize=(21, 5.4)); xb = np.arange(len(CASES)); wb = 0.36
+YMAX = dict(feat=40.0, corner=25.0, all=20.0)
+for ax, (k, ylab, ttl) in zip(axT, (("feat", "真の外周までの距離の RMS [mm]", "凹凸の区間での外周の誤差"), ("corner", "真の外周までの距離の RMS [mm]", "角から 10 cm 以内での外周の誤差\n（角に接する場合は左下の角，壁中央の場合は 4 つの角）"),
+                                    ("all", "真の外周までの距離の RMS [mm]", "外周全体の誤差"), ("nmse", "NMSE [dB]", "非観測点での音場の再構成誤差（1 kHz，低いほど良い）"))):
+    for i, cfg in enumerate(TCFG):
+        lab, col, ls = CFG[cfg]
+        for c, (key, *_r) in enumerate(CASES):
+            v = [T[(key, cfg, s)][k] for s in SEEDS if (key, cfg, s) in T]; x0 = c + (i - 0.5)*wb
+            ax.bar(x0, np.median(v), wb*0.92, color=col if ls == "-" else "white", edgecolor=col, hatch=None if ls == "-" else "///", alpha=0.85, label=lab if c == 0 else None)
+            top = YMAX.get(k)                                  # a trial beyond the axis range is drawn at the top edge with its value
+            for xx, vv in zip(x0 + np.linspace(-0.09, 0.09, len(v)), v):
+                if top is not None and vv > top:
+                    ax.plot(xx, top*0.965, "^", color="crimson", ms=8, zorder=4); ax.annotate(f"{vv:.0f}", (xx, top*0.965), xytext=(7, -4), textcoords="offset points", color="crimson", fontsize=10.5)
+                else: ax.plot(xx, vv, "o", color="k", ms=5.5, mfc="white", mew=1.3, zorder=3)
+    ax.plot([], [], "o", color="k", ms=5.5, mfc="white", mew=1.3, label="各試行"); ax.plot([], [], "^", color="crimson", ms=8, label="軸の範囲外の試行（数値を併記）")
+    if k in YMAX: ax.set_ylim(0, YMAX[k])
+    ax.set_xticks(xb); ax.set_xticklabels([t.replace("凸", "\n凸").replace("凹", "\n凹") for _, t, *_ in CASES], fontsize=10); ax.set_ylabel(ylab); ax.set_title(ttl, fontsize=12); ax.grid(alpha=0.25, axis="y")
+H, L = axT[0].get_legend_handles_labels(); figT.legend(H, L, loc="upper center", bbox_to_anchor=(0.5, 0.905), ncol=4, fontsize=11, frameon=False)
+figT.suptitle("従来（制限なし ＋ ゲートあり）と 両側出力（凸用 − 凹用）＋ ゲートなし の比較：4 種類の真値 × 3 試行（M = 10，棒 = 3 試行の中央値）", fontsize=13)
+figT.tight_layout(rect=(0, 0, 1, 0.86)); figT.savefig(HERE/"fig_trials.png", dpi=110); print("saved fig_trials.png")

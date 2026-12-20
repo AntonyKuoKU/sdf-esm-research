@@ -30,3 +30,28 @@
 [04:07] end sig_nogate_c20_s2.log 1
 [04:07] QUEUE DONE
 [04:37] QUEUE2 DONE dsig_nogate_c20_s3.log:1 lin_gate_c20_s3.log:1 sig_nogate_c20_s3.log:1 
+[01:55] start lin_gate_a30_s2.log
+[01:55] start dsig_nogate_a30_s2.log
+[01:55] start lin_gate_dent10_s2.log
+[02:17] end lin_gate_dent10_s2.log 1
+[02:18] end dsig_nogate_a30_s2.log 1
+[02:23] end lin_gate_a30_s2.log 1
+[02:23] start dsig_nogate_dent10_s2.log
+[02:23] start lin_gate_cdent10_s2.log
+[02:23] start dsig_nogate_cdent10_s2.log
+[02:45] end lin_gate_cdent10_s2.log 1
+[02:45] end dsig_nogate_dent10_s2.log 1
+[02:46] end dsig_nogate_cdent10_s2.log 1
+[02:46] start lin_gate_a30_s3.log
+[02:46] start dsig_nogate_a30_s3.log
+[02:46] start lin_gate_dent10_s3.log
+[03:08] end lin_gate_dent10_s3.log 1
+[03:09] end dsig_nogate_a30_s3.log 1
+[03:09] end lin_gate_a30_s3.log 1
+[03:09] start dsig_nogate_dent10_s3.log
+[03:09] start lin_gate_cdent10_s3.log
+[03:09] start dsig_nogate_cdent10_s3.log
+[03:31] end lin_gate_cdent10_s3.log 1
+[03:32] end dsig_nogate_dent10_s3.log 1
+[03:32] end dsig_nogate_cdent10_s3.log 1
+[03:32] QUEUE3 DONE

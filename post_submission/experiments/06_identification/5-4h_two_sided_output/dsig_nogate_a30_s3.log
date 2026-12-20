@@ -1,0 +1,46 @@
+[    33s] truth real_rect_feat feats [(0, 2.6, 0.5, 0.3)], model res, stages [[100.0, 200.0], [100.0, 200.0], [300.0], [500.0], [700.0, 1000.0]], M 10, FEM ready
+[    33s] neural residual: 10178 weights (pe 6 octaves -> finest wavelength 0.156 m on the long wall, width 64, depth 3, s_out 0.1 m), gate r0 0.02 m (dead zone 0.0 m), output prior std 0.1 m on 122 skeleton points
+[    37s] stage 0 [100.0, 200.0] it   0 obj      -9.33 | walls err mm [-96.2 -78.4 -60.8 -62.9] | beta 0.031-0.001j 0.031-0.001j 0.031+0.001j 0.031+0.001j | max|psi| 0.4 cm (4s)
+[    58s] stage 0 [100.0, 200.0] it  20 obj     -47.39 | walls err mm [-36.9  62.3 -26.9  34.4] | beta 0.013-0.148j 0.022-0.016j 0.129+0.094j 0.026+0.048j | max|psi| 0.4 cm (25s)
+[    79s] stage 0 [100.0, 200.0] it  40 obj     -52.07 | walls err mm [-18.4  38.6   0.3   1.5] | beta 0.007-0.130j 0.030+0.026j 0.105+0.047j 0.021+0.034j | max|psi| 0.4 cm (45s)
+[   100s] stage 0 [100.0, 200.0] it  60 obj     -52.72 | walls err mm [-9.7 47.1  6.4  5.9] | beta 0.006-0.141j 0.029+0.040j 0.114+0.051j 0.020+0.025j | max|psi| 0.4 cm (67s)
+[   121s] stage 0 [100.0, 200.0] it  80 obj     -52.99 | walls err mm [-7.5 45.1  7.1  2.8] | beta 0.006-0.143j 0.030+0.048j 0.110+0.047j 0.020+0.018j | max|psi| 0.4 cm (88s)
+[   141s] stage 0 [100.0, 200.0] it  99 obj     -53.07 | walls err mm [-5.4 45.6  8.4  1.5] | beta 0.007-0.143j 0.029+0.050j 0.112+0.045j 0.020+0.015j | max|psi| 0.4 cm (108s)
+[   141s] stage 0 END: wall rms 23.3 mm, |beta err| [0.143 0.02  0.012 0.005], wall 0 peak +0.0 / +30 cm rms 155.0 mm, outline rms 47.2 / flat 22.2 mm
+[   143s] stage 1 [100.0, 200.0] it   0 obj     -53.02 | walls err mm [-4.4 46.6  9.4  0.5] | beta 0.008-0.144j 0.028+0.051j 0.111+0.044j 0.021+0.014j | max|psi| 0.4 cm (110s)
+[   172s] stage 1 [100.0, 200.0] it  20 obj     -68.99 | walls err mm [ 15.3  55.2  15.9 -24. ] | beta 0.009-0.155j 0.030+0.048j 0.107+0.036j 0.021-0.012j | max|psi| 3.6 cm (139s)
+[   200s] stage 1 [100.0, 200.0] it  40 obj     -81.63 | walls err mm [ -2.7  64.3  12.5 -18.5] | beta 0.007-0.134j 0.035+0.051j 0.101+0.046j 0.017+0.018j | max|psi| 9.2 cm (167s)
+post_submission/lib/geometry_sdf_proj.py:182: RuntimeWarning: invalid value encountered in divide
+  d1 /= np.linalg.norm(d1); d2 /= np.linalg.norm(d2)
+.venv/lib/python3.12/site-packages/numpy/linalg/_linalg.py:2406: RuntimeWarning: invalid value encountered in det
+  r = _umath_linalg.det(a, signature=signature)
+[   227s] stage 1 [100.0, 200.0] it  60 obj     -83.36 | walls err mm [-11.6  65.5  10.5  -5.4] | beta 0.009-0.117j 0.034+0.039j 0.099+0.060j 0.017+0.024j | max|psi| 8.6 cm (193s)
+[   254s] stage 1 [100.0, 200.0] it  80 obj     -91.62 | walls err mm [-9.9 73.4 10.8 -2.8] | beta 0.014-0.108j 0.031+0.037j 0.104+0.074j 0.011+0.027j | max|psi| 10.9 cm (221s)
+[   281s] stage 1 [100.0, 200.0] it  99 obj     -91.43 | walls err mm [-12.5  70.5  12.2   7.9] | beta 0.011-0.099j 0.034+0.029j 0.107+0.084j 0.014+0.024j | max|psi| 10.7 cm (248s)
+[   281s] stage 1 END: wall rms 36.6 mm, |beta err| [0.099 0.004 0.035 0.015], wall 0 peak +13.6 / +30 cm rms 73.3 mm, outline rms 34.7 / flat 29.5 mm, step cap hit 35/100
+[   284s] stage 2 [100.0, 200.0, 300.0] it   0 obj     -76.34 | walls err mm [-11.5  69.5  11.2   6.9] | beta 0.010-0.100j 0.033+0.030j 0.106+0.085j 0.013+0.025j | max|psi| 10.9 cm (251s)
+[   324s] stage 2 [100.0, 200.0, 300.0] it  20 obj    -110.75 | walls err mm [ -2.4  35.4  15.6 -11.9] | beta 0.008-0.075j 0.039+0.051j 0.090+0.058j 0.016+0.013j | max|psi| 12.4 cm (291s)
+[   364s] stage 2 [100.0, 200.0, 300.0] it  40 obj    -126.86 | walls err mm [-5.1 34.6 11.1 -6.9] | beta 0.006-0.059j 0.038+0.050j 0.092+0.064j 0.021+0.011j | max|psi| 15.7 cm (331s)
+[   403s] stage 2 [100.0, 200.0, 300.0] it  60 obj    -126.97 | walls err mm [ -7.1  32.3  11.  -11.1] | beta 0.005-0.041j 0.037+0.039j 0.096+0.063j 0.022+0.011j | max|psi| 16.0 cm (370s)
+[   442s] stage 2 [100.0, 200.0, 300.0] it  80 obj    -133.61 | walls err mm [ -7.2  34.1  10.4 -10.7] | beta 0.005-0.042j 0.038+0.043j 0.095+0.062j 0.022+0.014j | max|psi| 20.1 cm (409s)
+[   478s] stage 2 [100.0, 200.0, 300.0] it  99 obj    -139.30 | walls err mm [ -9.3  36.6  13.1 -13.2] | beta 0.005-0.039j 0.039+0.041j 0.095+0.062j 0.021+0.015j | max|psi| 20.7 cm (445s)
+[   478s] stage 2 END: wall rms 21.0 mm, |beta err| [0.039 0.014 0.013 0.005], wall 0 peak +24.2 / +30 cm rms 43.2 mm, outline rms 16.3 / flat 11.8 mm, step cap hit 70/100
+[   483s] stage 3 [100.0, 200.0, 300.0, 500.0] it   0 obj    -119.97 | walls err mm [ -8.3  35.6  12.1 -14.2] | beta 0.004-0.038j 0.040+0.042j 0.096+0.063j 0.020+0.016j | max|psi| 21.1 cm (449s)
+[   537s] stage 3 [100.0, 200.0, 300.0, 500.0] it  20 obj    -170.08 | walls err mm [ -2.5  28.5  -0.9 -22.1] | beta 0.004-0.025j 0.039+0.015j 0.101+0.046j 0.017+0.007j | max|psi| 22.2 cm (503s)
+[   591s] stage 3 [100.0, 200.0, 300.0, 500.0] it  40 obj    -177.72 | walls err mm [ -3.   26.5   3.  -21.1] | beta 0.004-0.020j 0.040+0.021j 0.103+0.053j 0.019+0.003j | max|psi| 22.1 cm (557s)
+[   645s] stage 3 [100.0, 200.0, 300.0, 500.0] it  60 obj    -177.42 | walls err mm [ -2.5  31.9   3.9 -23.6] | beta 0.004-0.016j 0.039+0.017j 0.101+0.050j 0.020+0.002j | max|psi| 20.8 cm (612s)
+[   699s] stage 3 [100.0, 200.0, 300.0, 500.0] it  80 obj    -189.63 | walls err mm [ -1.4  33.4   4.8 -23.4] | beta 0.003-0.014j 0.039+0.014j 0.101+0.050j 0.019+0.002j | max|psi| 20.6 cm (666s)
+[   750s] stage 3 [100.0, 200.0, 300.0, 500.0] it  99 obj    -195.65 | walls err mm [ -1.9  33.9   5.7 -23.3] | beta 0.003-0.013j 0.040+0.013j 0.100+0.051j 0.020+0.002j | max|psi| 20.5 cm (717s)
+[   751s] stage 3 END: wall rms 20.8 mm, |beta err| [0.015 0.02  0.001 0.008], wall 0 peak +26.0 / +30 cm rms 30.2 mm, outline rms 14.7 / flat 12.6 mm, step cap hit 62/100
+[   758s] stage 4 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it   0 obj    -145.15 | walls err mm [ -2.9  32.9   6.7 -22.3] | beta 0.004-0.014j 0.041+0.012j 0.101+0.050j 0.021+0.001j | max|psi| 20.9 cm (725s)
+[   858s] stage 4 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  20 obj    -233.81 | walls err mm [-7.5 14.5  0.4 -9.5] | beta 0.008+0.004j 0.039+0.028j 0.106+0.059j 0.019+0.004j | max|psi| 25.3 cm (825s)
+post_submission/lib/geometry_sdf_proj.py:165: RuntimeWarning: invalid value encountered in divide
+  ti /= np.linalg.norm(ti, axis=1, keepdims=True); to /= np.linalg.norm(to, axis=1, keepdims=True)
+[   956s] stage 4 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  40 obj    -253.50 | walls err mm [-4.2  7.8  5.3 -6.1] | beta 0.007-0.008j 0.038+0.029j 0.103+0.068j 0.019+0.008j | max|psi| 27.1 cm (923s)
+[  1056s] stage 4 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  60 obj    -266.82 | walls err mm [-2.  10.6  7.3 -6.9] | beta 0.008-0.003j 0.041+0.026j 0.103+0.066j 0.017+0.005j | max|psi| 26.5 cm (1023s)
+[  1153s] stage 4 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  80 obj    -278.66 | walls err mm [-2.1 10.7  7.  -7.5] | beta 0.007-0.002j 0.041+0.025j 0.102+0.065j 0.018+0.005j | max|psi| 26.7 cm (1120s)
+[  1244s] stage 4 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  99 obj    -280.37 | walls err mm [-2.2 11.1  6.4 -7.8] | beta 0.006+0.000j 0.041+0.025j 0.102+0.064j 0.017+0.005j | max|psi| 26.8 cm (1210s)
+[  1244s] stage 4 END: wall rms 7.6 mm, |beta err| [0.004 0.012 0.014 0.006], wall 0 peak +29.2 / +30 cm rms 7.9 mm, outline rms 6.5 / flat 6.4 mm, step cap hit 68/100
+[  1380s] DONE: wall err mm [-2.2 11.1  6.4 -7.8] (start [-97. -79. -62. -62.]), |beta err| [0.004 0.012 0.014 0.006]; recon dB per f: est [-32.5 -28.8 -28.  -24.3 -19.9 -19.5] nobump [-20.3 -18.8 -16.2  -5.3  -9.  -13.6] start [-15.8  -9.3  -5.7  -1.8  -0.5  -0.6] true [-42.4 -58.3 -36.2 -32.6 -37.7 -48. ]
+[  1380s] final: wall 0 peak +29.2 / +30 cm rms 7.9 mm, outline rms 6.5 mm, flat 6.4 mm
+[  1380s] IDENT FEAT NN DONE
