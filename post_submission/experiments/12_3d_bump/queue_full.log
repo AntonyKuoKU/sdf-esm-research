@@ -13,3 +13,8 @@ started lane on GPU 0: G_M40_dsigl1_s1 --name f0c2.2-1.4W0.7a+30 --M 40 --out ds
 started lane on GPU 1: G_M40_dsigl1_s2 --name f0c2.2-1.4W0.7a+30 --M 40 --out dsig --prior_l1 0.02 --seed 2 G_M10_dsigl1_s0 --name f0c2.2-1.4W0.7a+30 --M 10 --out dsig --prior_l1 0.02 G_M20_dsigl1_s1 --name f0c2.2-1.4W0.7a+30 --M 20 --out dsig --prior_l1 0.02 --seed 1
 LANE3_1 DONE
 LANE3_0 DONE
+started the weight-10 list on GPU 0
+queued the second weight-10 list on GPU 0
+BC10 DONE
+BC10B DONE
+W1_M10 DONE

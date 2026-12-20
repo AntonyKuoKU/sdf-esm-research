@@ -16,6 +16,7 @@ ap.add_argument("--stages", default="100,200;300;500"); ap.add_argument("--cumul
 ap.add_argument("--lr_th", type=float, default=0.01); ap.add_argument("--lr_b", type=float, default=0.01); ap.add_argument("--snr", type=float, default=30.0); ap.add_argument("--start_err", type=float, default=0.10)
 ap.add_argument("--dens", default="6:8:0.2"); ap.add_argument("--wedge", default="2,1.5"); ap.add_argument("--edge", default="0"); ap.add_argument("--margin", type=float, default=0.5)
 ap.add_argument("--h", default="", help="FEM mesh size of the truth files; empty = the finest available for each frequency"); ap.add_argument("--tag", default="")
+ap.add_argument("--w_bc", type=float, default=1.0, help="weight of the boundary-condition rows in the marginal likelihood (see 09_3d_shoebox/README.md, addendum of 12/20); 1 = the setting of the first runs")
 ap.add_argument("--gradcheck", type=int, default=0, help="1: finite-difference check (h = 1e-4) of the objective gradient at the start point on the first stage, then exit")
 args = ap.parse_args(); dev = torch.device(args.device); HERE = Path(__file__).resolve().parent; t0 = time.time()
 STAGES = [[float(x) for x in s.split(",")] for s in args.stages.split(";")]; FREQS = sorted({f for s in STAGES for f in s}); ns, nc, fd = [float(x) for x in args.dens.split(":")]
@@ -40,7 +41,7 @@ log(f"device {args.device}, M {args.M}, seed {args.seed}, stages {STAGES}, sampl
 def objective(freqs):
     parts = []
     for f in freqs:
-        A_obs, A_bc, _ = EL.blocks(theta, betas, K[f], mics, src, *GEO[f], edge=EDGE, wedge=WEDGE); parts.append(E.nll_low_parts(A_obs, A_bc, Y[f], abs(K[f])))
+        A_obs, A_bc, _ = EL.blocks(theta, betas, K[f], mics, src, *GEO[f], edge=EDGE, wedge=WEDGE); parts.append(E.nll_low_parts(A_obs, A_bc, Y[f], abs(K[f]), w_bc=args.w_bc))
     return E.nll_low(parts)
 def summ():
     th = theta.detach().cpu().numpy(); be = betas.detach().cpu().numpy(); e = th - TH_TRUE

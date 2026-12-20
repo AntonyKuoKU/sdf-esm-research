@@ -24,6 +24,7 @@ ap.add_argument("--prior_grad", type=float, default=0.0, help="std of a Gaussian
 ap.add_argument("--spacing", type=float, default=0.15, help="spacing of the face points for the prior, the trust region and the surface error (m)"); ap.add_argument("--psi_cap", type=float, default=0.005)
 ap.add_argument("--snr", type=float, default=30.0); ap.add_argument("--start_err", type=float, default=0.10); ap.add_argument("--dens", default="6:8:0.2"); ap.add_argument("--margin", type=float, default=0.5)
 ap.add_argument("--cap", default="0.16:0.12:0.2", help="upper bounds [m] of source spacing : collocation spacing : delta.  The sources must stay closer to the wall than the scale of the features, whatever the wavelength (check_forward_bump.py)")
+ap.add_argument("--w_bc", type=float, default=1.0, help="weight of the boundary-condition rows in the marginal likelihood (see 09_3d_shoebox/README.md, addendum of 12/20)")
 ap.add_argument("--model", default="res", choices=["res", "rect"]); ap.add_argument("--h", default=""); ap.add_argument("--tag", default=""); ap.add_argument("--gradcheck", type=int, default=0)
 args = ap.parse_args(); dev = torch.device(args.device); HERE = Path(__file__).resolve().parent; t0 = time.time()
 STAGES = [[float(x) for x in s.split(",")] for s in args.stages.split(";")]; FREQS = sorted({f for s in STAGES for f in s}); ns, nc, fd = [float(x) for x in args.dens.split(":")]
@@ -49,7 +50,7 @@ log(f"device {args.device}, features {args.name}, model {args.model}" + (f" (pe 
 def objective(freqs):
     parts = []
     for f in freqs:
-        A_obs, A_bc, _ = ER.blocks(theta, betas, K[f], mics, src, *GEO[f], psi_fn=PSI, gate_r=GATE); parts.append(E.nll_low_parts(A_obs, A_bc, Y[f], abs(K[f])))
+        A_obs, A_bc, _ = ER.blocks(theta, betas, K[f], mics, src, *GEO[f], psi_fn=PSI, gate_r=GATE); parts.append(E.nll_low_parts(A_obs, A_bc, Y[f], abs(K[f]), w_bc=args.w_bc))
     return E.nll_low(parts)
 def psi_ref(th=None):
     """gated residual on the reference grid of the faces (prior, trust region); -> heights, base points, face index"""
@@ -86,7 +87,7 @@ if args.gradcheck == 2:                                         # objective at t
             def Jof(th, be, psi, gr):
                 parts = []
                 for f in fr:
-                    A_obs, A_bc, _ = ER.blocks(th, be, K[f], mics, src, *GEO[f], psi_fn=psi, gate_r=gr, create_graph=False); parts.append(E.nll_low_parts(A_obs, A_bc, Y[f], abs(K[f])))
+                    A_obs, A_bc, _ = ER.blocks(th, be, K[f], mics, src, *GEO[f], psi_fn=psi, gate_r=gr, create_graph=False); parts.append(E.nll_low_parts(A_obs, A_bc, Y[f], abs(K[f]), w_bc=args.w_bc))
                 return float(E.nll_low(parts))
             log(f"objective on {fr}: truth {Jof(th_t, b_t, PSI_TRUE, None):.2f} | true box and beta, feature ignored {Jof(th_t, b_t, None, None):.2f} | start {Jof(theta, betas, None, None):.2f}")
     raise SystemExit

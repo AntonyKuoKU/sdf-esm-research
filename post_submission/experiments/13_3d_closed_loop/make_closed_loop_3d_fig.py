@@ -17,8 +17,8 @@ def line_fit(x, y):
     A = np.vstack([np.ones(len(x)), np.log10(x)]).T; a = np.linalg.lstsq(A, y, rcond=None)[0]; return a, float(np.sqrt(np.mean((y - A @ a)**2)))
 
 
-def analyse(room):
-    J = json.loads((HERE/f"closed_loop_3d_{room}.json").read_text()); rows, F, MS = J["rows"], J["freqs"], sorted({r["M"] for r in J["rows"]}); out = dict(room=room, freqs=F, laws={}, runs=[], pts={})
+def analyse(room, tag=""):
+    J = json.loads((HERE/f"closed_loop_3d_{room}{tag}.json").read_text()); rows, F, MS = J["rows"], J["freqs"], sorted({r["M"] for r in J["rows"]}); out = dict(room=room, freqs=F, laws={}, runs=[], pts={})
     for M in MS:
         g = {}
         for r in rows:
@@ -55,7 +55,19 @@ for room, ja in ROOMS:
     print(f"  同定に使ったマイク {np.mean([R['ident'] for R in ok]):.1f} dB，同じ本数の別のマイク配置 {np.mean([R['ident_other'] for R in ok]):.1f} dB（差 {st(T('ident', 'ident_other'))}）；壁だけ {np.mean([R['walls'] for R in ok]):.1f}，beta だけ {np.mean([R['beta'] for R in ok]):.1f}，真 {np.mean([R['exact'] for R in ok]):.1f}，初期値 {np.mean([R['start'] for R in ok]):.1f}")
     if room == "box":
         idf = [i for i, f in enumerate(A["freqs"]) if f in (100, 200, 300, 500)]; new = [i for i in range(len(A["freqs"])) if i not in idf]; I = np.array([R["ident"] for R in ok]); print(f"  同定に使った周波数 {I[:, idf].mean():.1f} dB（{I[:, idf].max():.1f}〜{I[:, idf].min():.1f}），使っていない 150・250・400 Hz {I[:, new].mean():.1f} dB（{I[:, new].max():.1f}〜{I[:, new].min():.1f}）")
-(HERE/"closed_loop_3d_summary.json").write_text(json.dumps({room: dict(freqs=A["freqs"], laws=A["laws"], runs=A["runs"]) for room, A in res.items()}, indent=1) + "\n")
+# the same comparison for the models identified with the boundary weight 10 (09_3d_shoebox/README.md, addendum of 12/20); the laws are the same
+res10 = {room: analyse(room, "_w10") for room, _ in ROOMS if (HERE/f"closed_loop_3d_{room}_w10.json").exists()}
+for room, ja in ROOMS:
+    if room not in res10: continue
+    print(f"\n===== {ja}，同定の境界条件の重み 10")
+    same = {R["run"] for R in res[room]["runs"] if R["wall_rms_mm"] < 20}   # the runs that had converged with weight 1, for a like-for-like comparison
+    for tag, A in (("重み  1", res[room]), ("重み 10", res10[room])):
+        ok = [R for R in A["runs"] if R["run"] in same]; D = lambda b: np.concatenate([np.array(R["ident"]) - np.array(R[b]) for R in ok]); d, dw, db = D("pred"), D("pred_walls_floor"), D("pred_beta_floor")
+        print(f"  {tag}：収束した {len(ok)} 試行 実測 {np.mean([R['ident'] for R in ok]):.1f} dB（壁だけ同定値 {np.mean([R['walls'] for R in ok]):.1f}，beta だけ同定値 {np.mean([R['beta'] for R in ok]):.1f}，真 {np.mean([R['exact'] for R in ok]):.1f}）| 実測 − 予測 {d.min():+.1f}〜{d.max():+.1f}，平均絶対 {np.abs(d).mean():.1f}，偏り {d.mean():+.1f}"
+              f" | 壁 + 床だけ 平均絶対 {np.abs(dw).mean():.1f}，偏り {dw.mean():+.1f} | beta + 床だけ 平均絶対 {np.abs(db).mean():.1f}，偏り {db.mean():+.1f} | 別のマイク配置 {np.mean([R['ident_other'] for R in ok]):.1f}")
+    for R in res10[room]["runs"]:
+        d = np.array(R["ident"]) - np.array(R["pred"]); print(f"    {R['run']:6s} 壁 {R['wall_rms_mm']:5.1f} mm，dbeta {R['dbeta_rms']:.3f} | 実測 {f1(R['ident'])} | 予測 {f1(R['pred'])} | 差の平均絶対 {np.abs(d).mean():.1f}，偏り {d.mean():+.1f}")
+(HERE/"closed_loop_3d_summary.json").write_text(json.dumps({**{room: dict(freqs=A["freqs"], laws=A["laws"], runs=A["runs"]) for room, A in res.items()}, **{room + "_w10": dict(freqs=A["freqs"], laws=A["laws"], runs=A["runs"]) for room, A in res10.items()}}, indent=1) + "\n")
 
 fig, axs = plt.subplots(2, 4, figsize=(23, 11))
 for i, (room, ja) in enumerate(ROOMS):
