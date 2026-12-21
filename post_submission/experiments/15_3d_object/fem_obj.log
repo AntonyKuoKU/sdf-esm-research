@@ -1,0 +1,11 @@
+Transforming over 1000 vertices to C_CONTIGUOUS.
+Transforming over 1000 elements to C_CONTIGUOUS.
+mesh h 0.1, object c3.3-2.5-1.4R0.4: 244151 tets, 346382 dofs; assembly 12 s, probes (200 mic candidates, 7444 evaluation points) 31 s; face areas [12.     12.     15.     15.     20.     20.      2.0043] (sphere exact 2.0106)
+[100 Hz] mumps: solved in 32 s, residual 2.0e-13, |p_refl| rms at mics 5.245e-02 -> fem_obj_c3.3-2.5-1.4R0.4_f100_h0.1.npz
+[200 Hz] mumps: solved in 32 s, residual 1.2e-13, |p_refl| rms at mics 5.115e-02 -> fem_obj_c3.3-2.5-1.4R0.4_f200_h0.1.npz
+[300 Hz] mumps: solved in 32 s, residual 8.3e-14, |p_refl| rms at mics 5.384e-02 -> fem_obj_c3.3-2.5-1.4R0.4_f300_h0.1.npz
+Transforming over 1000 vertices to C_CONTIGUOUS.
+Transforming over 1000 elements to C_CONTIGUOUS.
+mesh h 0.0625, object c3.3-2.5-1.4R0.4: 983016 tets, 1358456 dofs; assembly 56 s, probes (200 mic candidates, 7444 evaluation points) 145 s; face areas [12.     12.     15.     15.     20.     20.      2.0081] (sphere exact 2.0106)
+[300 Hz] mumps: solved in 390 s, residual 1.7e-13, |p_refl| rms at mics 5.385e-02 -> fem_obj_c3.3-2.5-1.4R0.4_f300_h0.0625.npz
+[500 Hz] mumps: solved in 401 s, residual 9.4e-14, |p_refl| rms at mics 5.089e-02 -> fem_obj_c3.3-2.5-1.4R0.4_f500_h0.0625.npz

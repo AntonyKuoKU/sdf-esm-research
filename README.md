@@ -30,6 +30,7 @@ The detailed records (README of each folder) are written in Japanese.
 | [`12_3d_bump`](post_submission/experiments/12_3d_bump/) | 12-19 | 3-D shoebox with an unknown bump on a wall, found by a neural residual |
 | [`13_3d_closed_loop`](post_submission/experiments/13_3d_closed_loop/) | 12-19 | 3-D end-to-end evaluation: identification → reconstruction, and its prediction |
 | [`14_3d_crb`](post_submission/experiments/14_3d_crb/) | 12-19 | 3-D Cramér–Rao bounds for the walls, admittances and a wall bump |
+| [`15_3d_object`](post_submission/experiments/15_3d_object/) | 12-21 | 3-D identification with one rigid sphere: walls, admittances, centre and radius of the object |
 
 The shared library is in `post_submission/lib/`. Each experiment folder holds the scripts, results (JSON / NPZ), network weights (.pt), logs and figures; the README of each group gives the detailed results.
 

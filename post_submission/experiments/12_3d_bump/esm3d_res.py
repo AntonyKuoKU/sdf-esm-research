@@ -55,9 +55,19 @@ def surface_points(theta, spacing, psi_fn, gate_r=None, create_graph=True):
     return P - psi[:, None]*n, nn/torch.linalg.norm(nn, dim=1, keepdim=True), fid, psi, P
 
 
+SRC_FOLLOW = False       # True: the equivalent sources move outward with a dent (see blocks); set by the callers (--src_follow 1)
+
+
 def blocks(theta, betas, k, mics, src, sp_s, sp_c, delta, psi_fn=None, gate_r=None, create_graph=True):
-    """A_obs (M, N_s + 1), A_bc (N_c, N_s + 1), unscaled; last column = the real source.  -> A_obs, A_bc, (Z, collocation points, psi)"""
-    Z, _, _ = E.face_points(theta, sp_s, offset=delta); col, n, fid, psi, _ = surface_points(theta, sp_c, psi_fn, gate_r, create_graph); bt = torch.complex(betas[fid, 0], betas[fid, 1])
+    """A_obs (M, N_s + 1), A_bc (N_c, N_s + 1), unscaled; last column = the real source.  -> A_obs, A_bc, (Z, collocation points, psi)
+    The equivalent sources lie on the box inflated by delta.  With SRC_FOLLOW, a source behind a dent (psi < 0 at its foot point on the wall)
+    is moved outward by -psi, so that it stays delta behind the wall; otherwise a dent deeper than delta would contain sources."""
+    Z, nz, fz = E.face_points(theta, sp_s, offset=delta)
+    if SRC_FOLLOW and psi_fn is not None:
+        foot = Z - delta*nz; pz = psi_fn(foot, fz, theta)
+        if gate_r is not None: pz = pz*gate(edge_distance(foot, fz, theta), *gate_r)
+        Z = Z + torch.relu(-pz)[:, None]*nz
+    col, n, fid, psi, _ = surface_points(theta, sp_c, psi_fn, gate_r, create_graph); bt = torch.complex(betas[fid, 0], betas[fid, 1])
     return torch.cat([E.G(mics, Z, k), E.G(mics, src, k)], 1), torch.cat([E.bc_rows(col, n, Z, k, bt), E.bc_rows(col, n, src, k, bt)], 1), (Z, col, psi)
 
 

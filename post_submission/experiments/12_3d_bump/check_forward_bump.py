@@ -11,7 +11,8 @@ import esm3d as E, esm3d_res as ER
 ap = argparse.ArgumentParser(); ap.add_argument("--device", default="cpu"); ap.add_argument("--freqs", default="100,200,300"); ap.add_argument("--h", default="0.1")
 ap.add_argument("--name", default="f2c2.6-1.4W0.5a+20"); ap.add_argument("--dens", default="6:8:0.20,8:10:0.15,12:15:0.10"); ap.add_argument("--out", default="")
 ap.add_argument("--cap", default="", help="upper bounds in metres, sp_s:sp_c:delta[,sp_s:sp_c:delta...]: the sampling is min(wavelength rule, bound); one row per bound")
-args = ap.parse_args(); dev = torch.device(args.device); HERE = Path(__file__).resolve().parent; rows = []
+ap.add_argument("--src_follow", type=int, default=0, help="1: equivalent sources move outward with a dent (esm3d_res.SRC_FOLLOW)")
+args = ap.parse_args(); ER.SRC_FOLLOW = bool(args.src_follow); dev = torch.device(args.device); HERE = Path(__file__).resolve().parent; rows = []
 for f in [float(x) for x in args.freqs.split(",")]:
     d = np.load(HERE/f"fem_bump_{args.name}_f{f:.0f}_h{args.h}.npz"); k = complex(d["k"]); lam = E.C0/f; feats = [tuple(r) for r in d["feats"]]
     th = torch.tensor([0, 0, 0, *d["L"]], dtype=E.RD, device=dev); bt = torch.tensor(np.stack([d["beta"].real, d["beta"].imag], 1), dtype=E.RD, device=dev)

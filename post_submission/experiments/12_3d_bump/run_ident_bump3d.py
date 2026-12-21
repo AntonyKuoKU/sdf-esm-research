@@ -25,8 +25,9 @@ ap.add_argument("--spacing", type=float, default=0.15, help="spacing of the face
 ap.add_argument("--snr", type=float, default=30.0); ap.add_argument("--start_err", type=float, default=0.10); ap.add_argument("--dens", default="6:8:0.2"); ap.add_argument("--margin", type=float, default=0.5)
 ap.add_argument("--cap", default="0.16:0.12:0.2", help="upper bounds [m] of source spacing : collocation spacing : delta.  The sources must stay closer to the wall than the scale of the features, whatever the wavelength (check_forward_bump.py)")
 ap.add_argument("--w_bc", type=float, default=1.0, help="weight of the boundary-condition rows in the marginal likelihood (see 09_3d_shoebox/README.md, addendum of 12/20)")
+ap.add_argument("--src_follow", type=int, default=0, help="1: equivalent sources move outward with a dent (esm3d_res.SRC_FOLLOW)")
 ap.add_argument("--model", default="res", choices=["res", "rect"]); ap.add_argument("--h", default=""); ap.add_argument("--tag", default=""); ap.add_argument("--gradcheck", type=int, default=0)
-args = ap.parse_args(); dev = torch.device(args.device); HERE = Path(__file__).resolve().parent; t0 = time.time()
+args = ap.parse_args(); ER.SRC_FOLLOW = bool(args.src_follow); dev = torch.device(args.device); HERE = Path(__file__).resolve().parent; t0 = time.time()
 STAGES = [[float(x) for x in s.split(",")] for s in args.stages.split(";")]; FREQS = sorted({f for s in STAGES for f in s}); ns, nc, fd = [float(x) for x in args.dens.split(":")]
 CAP = [float(x) for x in args.cap.split(":")]
 def log(s): print(f"[{time.time() - t0:6.0f}s] {s}", flush=True)
@@ -65,10 +66,15 @@ def surface_error():
         if net:
             Pe = P.clone(); Pe[torch.arange(len(P)), ax] = torch.where(side == 0, th[ax], th[ax + 3]); h_est = PSI(Pe, fid, th)*ER.gate(ER.edge_distance(Pe, fid, th), *GATE)
         else: h_est = torch.zeros_like(h_true)
-        e = wall_in + h_est - h_true; foot = h_true.abs() > 1e-4; out = dict(surf_rms_mm=float(1e3*e.pow(2).mean().sqrt()), surf_max_mm=float(1e3*e.abs().max()),
+        e = wall_in + h_est - h_true; foot = h_true.abs() > 1e-4; each = []
+        for f_, c1, c2, W, a in FEATS:                           # every true feature separately: rms on its footprint, estimated extreme with the sign of the truth
+            i, j = [q for q in range(3) if q != int(f_)//2]; m = (fid == int(f_)) & (ER.bump_profile(torch.sqrt((P[:, i] - c1)**2 + (P[:, j] - c2)**2 + 1e-30), W, 1.0) > 1e-4/abs(a)); v = (wall_in + h_est)[m]
+            each.append(dict(face=int(f_), a_true_mm=1e3*a, rms_mm=float(1e3*e[m].pow(2).mean().sqrt()), peak_est_mm=float(1e3*(v.max() if a > 0 else v.min()))))
+        out = dict(feat_each=each, surf_rms_mm=float(1e3*e.pow(2).mean().sqrt()), surf_max_mm=float(1e3*e.abs().max()),
             surf_rms_face_mm=[float(1e3*e[fid == j].pow(2).mean().sqrt()) for j in range(6)], feat_rms_mm=float(1e3*e[foot].pow(2).mean().sqrt()) if foot.any() else 0.0,
             feat_peak_true_mm=float(1e3*h_true[foot].abs().max()) if foot.any() else 0.0, feat_peak_est_mm=float(1e3*(wall_in + h_est)[foot].max()) if foot.any() else 0.0, psi_max_mm=float(1e3*h_est.max()), psi_min_mm=float(1e3*h_est.min()))
     return out
+def peaks(s): return ", ".join(f"face {q['face']} {q['peak_est_mm']:+.0f} / {q['a_true_mm']:+.0f} mm (rms {q['rms_mm']:.1f})" for q in s["feat_each"])
 def summ():
     th = theta.detach().cpu().numpy(); be = betas.detach().cpu().numpy()
     return dict(theta=th.tolist(), wall_err_mm=(1e3*(th - TH_TRUE)).tolist(), wall_rms_mm=float(1e3*np.sqrt(np.mean((th - TH_TRUE)**2))), betas=be.tolist(),
@@ -121,12 +127,12 @@ for si, band in enumerate(STAGES):
         s = summ(); hist.append(dict(stage=si, it=it, J=float(J.detach()), wall_rms_mm=s["wall_rms_mm"], beta_err=s["beta_err"], surf_rms_mm=s["surf_rms_mm"], feat_rms_mm=s["feat_rms_mm"], feat_peak_est_mm=s["feat_peak_est_mm"]))
         if it % 20 == 0 or it == args.iters_per - 1:
             log(f"stage {si} {used} it {it:3d} obj {float(J.detach()):9.3f} | walls err mm {np.round(s['wall_err_mm'], 1)} | beta {s['beta_err']:.3f} | surface rms {s['surf_rms_mm']:.1f} mm, feature rms {s['feat_rms_mm']:.1f}, "
-                f"peak {s['feat_peak_est_mm']:.0f} / {s['feat_peak_true_mm']:.0f} mm, psi in [{s['psi_min_mm']:.0f}, {s['psi_max_mm']:.0f}] mm" + (f", capped {cap.n_capped}/{cap.n}" if cap else ""))
+                f"peak {peaks(s)}, psi in [{s['psi_min_mm']:.0f}, {s['psi_max_mm']:.0f}] mm" + (f", capped {cap.n_capped}/{cap.n}" if cap else ""))
     stage_out.append(dict(freqs=used, **summ()))
 rec = dict(est=recon(theta.detach(), betas.detach(), PSI, GATE), start=recon(torch.tensor(th0, dtype=E.RD, device=dev), torch.tensor(b0, dtype=E.RD, device=dev), None, None),
            true=recon(th_t, b_t, PSI_TRUE, None), true_box_only=recon(th_t, b_t, None, None))
 s = summ(); log(f"FINAL walls rms {s['wall_rms_mm']:.1f} mm (start {1e3*np.sqrt(np.mean((th0 - TH_TRUE)**2)):.0f}), walls err mm {np.round(s['wall_err_mm'], 1)}, max |beta err| {s['beta_err']:.3f}, surface rms {s['surf_rms_mm']:.1f} mm (max {s['surf_max_mm']:.0f}), "
-               f"feature rms {s['feat_rms_mm']:.1f} mm, peak {s['feat_peak_est_mm']:.0f} / {s['feat_peak_true_mm']:.0f} mm | recon NMSE dB at {FREQS}: est {np.round(rec['est']['inner'], 1)} start {np.round(rec['start']['inner'], 1)} "
+               f"feature rms {s['feat_rms_mm']:.1f} mm, peak {peaks(s)} | recon NMSE dB at {FREQS}: est {np.round(rec['est']['inner'], 1)} start {np.round(rec['start']['inner'], 1)} "
                f"true {np.round(rec['true']['inner'], 1)} true box without feature {np.round(rec['true_box_only']['inner'], 1)}")
 # estimated and true surface of every face on a grid, for the figures
 with torch.no_grad():

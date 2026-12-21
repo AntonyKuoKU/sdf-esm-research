@@ -1,0 +1,22 @@
+[     1s] device cuda, object c3.3-2.5-1.4R0.4, model obj, boundary weight 10, M 40, seed 1, stages [[100.0, 200.0], [300.0], [500.0]], walls 6:8:0.2, object 0.08:0.06:0.25 (224 sources, 707 points), FEM ['0.1', '0.1', '0.0625', '0.0625'], start wall errors [mm] [ 65. -63. -90.  81.  97. -51.], object centre [-187.  -60.   37.], radius +50
+[     4s] stage 0 [100.0, 200.0] it   0 obj   -56.254 | walls err mm [ 75.2 -52.8 -79.5  70.9  86.7 -61.1] | beta 0.072 | object centre 186 mm [-177.  -50.   27.], radius +40 mm
+[    21s] stage 0 [100.0, 200.0] it  20 obj  -409.191 | walls err mm [ 7.4  2.8 -1.6 -0.5 11.8 -6.6] | beta 0.019 | object centre 48 mm [ 12. -35. -31.], radius +12 mm
+[    37s] stage 0 [100.0, 200.0] it  40 obj  -440.570 | walls err mm [ 0.4 -3.   1.8 -9.7 -5.7 -4.1] | beta 0.009 | object centre 34 mm [ 30. -16.  -3.], radius -7 mm
+[    53s] stage 0 [100.0, 200.0] it  60 obj  -444.112 | walls err mm [ 5.  -2.8  1.  -4.  -0.5 -3. ] | beta 0.009 | object centre 30 mm [ 22. -17. -10.], radius -6 mm
+[    70s] stage 0 [100.0, 200.0] it  80 obj  -444.425 | walls err mm [ 4.5 -2.   1.1 -4.7 -1.1 -3.1] | beta 0.008 | object centre 32 mm [ 26. -17.  -9.], radius -5 mm
+[    85s] stage 0 [100.0, 200.0] it  99 obj  -444.510 | walls err mm [ 4.  -2.4  1.3 -5.1 -1.8 -3. ] | beta 0.008 | object centre 32 mm [ 26. -17.  -9.], radius -5 mm
+[    91s] stage 1 [100.0, 200.0, 300.0] it   0 obj  -624.286 | walls err mm [-6.   7.6 -8.7  4.9  8.2  7. ] | beta 0.021 | object centre 18 mm [16. -7.  1.], radius +5 mm
+[   203s] stage 1 [100.0, 200.0, 300.0] it  20 obj  -621.303 | walls err mm [ 0.1 -0.4  2.6  0.9  0.7 -1.5] | beta 0.007 | object centre 11 mm [  4.   2. -10.], radius +8 mm
+[   315s] stage 1 [100.0, 200.0, 300.0] it  40 obj  -650.004 | walls err mm [ 2.3  2.7  0.2 -0.   0.7  0.3] | beta 0.007 | object centre 10 mm [ 1. -4. -8.], radius +5 mm
+[   427s] stage 1 [100.0, 200.0, 300.0] it  60 obj  -652.792 | walls err mm [1.8 2.6 0.4 0.2 0.7 0.3] | beta 0.007 | object centre 11 mm [  3.  -4. -10.], radius +5 mm
+[   539s] stage 1 [100.0, 200.0, 300.0] it  80 obj  -653.138 | walls err mm [ 1.7  2.5  0.6  0.4  0.9 -0.1] | beta 0.006 | object centre 10 mm [ 3. -3. -9.], radius +5 mm
+[   645s] stage 1 [100.0, 200.0, 300.0] it  99 obj  -653.146 | walls err mm [ 1.8  2.5  0.6  0.4  0.9 -0. ] | beta 0.006 | object centre 10 mm [ 3. -3. -9.], radius +5 mm
+[   718s] stage 2 [100.0, 200.0, 300.0, 500.0] it   0 obj  -866.770 | walls err mm [-8.2 -7.5 -9.4 10.4 10.9 10. ] | beta 0.020 | object centre 15 mm [13.  7.  1.], radius -5 mm
+[  2175s] stage 2 [100.0, 200.0, 300.0, 500.0] it  20 obj  -848.482 | walls err mm [ 1.9  1.4  1.5 -2.1  1.7  0.8] | beta 0.007 | object centre 5 mm [2. 4. 2.], radius +6 mm
+[  3631s] stage 2 [100.0, 200.0, 300.0, 500.0] it  40 obj  -871.325 | walls err mm [ 1.2  2.5  0.9 -0.7  1.8  0.9] | beta 0.006 | object centre 7 mm [ 6. -0. -2.], radius +1 mm
+[  5088s] stage 2 [100.0, 200.0, 300.0, 500.0] it  60 obj  -872.872 | walls err mm [ 0.8  2.3  0.7 -0.3  2.   1.1] | beta 0.006 | object centre 6 mm [ 6.  0. -2.], radius +1 mm
+[  6545s] stage 2 [100.0, 200.0, 300.0, 500.0] it  80 obj  -873.052 | walls err mm [ 0.8  2.4  0.8 -0.4  2.   1. ] | beta 0.006 | object centre 6 mm [ 6.  1. -3.], radius +1 mm
+[  7929s] stage 2 [100.0, 200.0, 300.0, 500.0] it  99 obj  -873.059 | walls err mm [ 0.8  2.4  0.8 -0.4  1.9  1. ] | beta 0.006 | object centre 6 mm [ 6.  1. -3.], radius +1 mm
+[  8085s] objective at the estimate -873.059, at the truth -858.732, at the true box without the object -466.205
+[  8085s] FINAL walls rms 1.4 mm (start 76), max |beta err| 0.006 | object centre 6 mm [ 6.  1. -3.], radius +1 mm | recon NMSE dB at [100.0, 200.0, 300.0, 500.0]: est [-36.  -37.7 -36.7 -35.4] start [-15.3  -7.5  -4.1  -1.3] true [-37.8 -47.  -46.7 -41.7] true box without object [-30.3 -18.7 -17.9 -16.1] | near the object: est [-37.4 -35.3 -36.7 -33.6] true [-38.3 -46.2 -46.9 -40.6] without object [-22.3 -14.  -12.2 -10.2]
+[  8085s] IDENT OBJ3D DONE -> ident_obj3d_c3.3-2.5-1.4R0.4_obj_M40_s1.json
