@@ -71,7 +71,7 @@ for s in range(3):
     if ("D", 10, s) in R: a.plot(u, wall_map(R[("D", 10, s)], 0)[3][:, j], color=CM[10], lw=1.2, alpha=1 - 0.25*s, label="10 本（3 試行）" if s == 0 else None)
     if ("D", 40, s) in FOL: a.plot(u, wall_map(FOL[("D", 40, s)], 0)[3][:, j], color="#2e8b57", lw=1.5, ls="--", alpha=1 - 0.25*s, label="40 本，音源を凹部に追従" if s == 0 else None)
 a.axhline(-200, color="crimson", lw=1, ls=":"); a.text(0.05, -196, "等価音源の位置（壁の外側 20 cm）", color="crimson", fontsize=9, va="bottom")
-a.set_xlabel("y [m]"); a.set_ylabel("室内側への変位 [mm]"); a.set_xlim(0, 4); a.grid(alpha=0.3); a.legend(fontsize=9, loc="lower right"); a.set_title(f"(f) 凹 1 つ：凹部の中心を通る断面\n（z = {v[j]:.2f} m）", fontsize=11.5)
+a.set_xlabel("y [m]"); a.set_ylabel("室内側への変位 [mm]"); a.set_xlim(0, 4); a.grid(alpha=0.3); a.legend(fontsize=9, loc="lower left"); a.set_title(f"(f) 凹 1 つ：凹部の中心を通る断面\n（z = {v[j]:.2f} m）", fontsize=11.5)
 
 # (g) reconstruction
 a = fig.add_subplot(gs[1, 2]); cs = ["G", "D", "BB", "BD"]
