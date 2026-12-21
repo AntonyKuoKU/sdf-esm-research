@@ -1,0 +1,22 @@
+[     0s] device cuda, object c3.3-2.5-1.4R0.4, model obj, boundary weight 10, M 10, seed 2, stages [[100.0, 200.0], [300.0], [500.0]], walls 6:8:0.2, object 0.08:0.06:0.25 (224 sources, 707 points), FEM ['0.1', '0.1', '0.0625', '0.0625'], start wall errors [mm] [-97. -60. -54.  66. -53. -79.], object centre [202. 121. 186.], radius +50
+[     2s] stage 0 [100.0, 200.0] it   0 obj    21.910 | walls err mm [-86.9 -49.6 -44.2  55.7 -42.7 -68.6] | beta 0.072 | object centre 292 mm [192. 131. 176.], radius +40 mm
+[     3s] stage 0 [100.0, 200.0] it  20 obj   -82.908 | walls err mm [-16.    1.8 -12.6  23.4   9.9 -12.2] | beta 0.035 | object centre 106 mm [17. 84. 62.], radius +37 mm
+[     4s] stage 0 [100.0, 200.0] it  40 obj  -103.320 | walls err mm [-5.5  2.1 -8.9 14.4  2.  -2.4] | beta 0.015 | object centre 56 mm [-37.  -2.  42.], radius -14 mm
+[     6s] stage 0 [100.0, 200.0] it  60 obj  -110.322 | walls err mm [-6.   4.5 -7.   9.3  1.9 -3.6] | beta 0.016 | object centre 48 mm [-21.  29.  32.], radius -2 mm
+[     7s] stage 0 [100.0, 200.0] it  80 obj  -111.173 | walls err mm [-5.3  5.  -5.9  7.   0.9 -3.6] | beta 0.014 | object centre 42 mm [-17.  23.  30.], radius -3 mm
+[     8s] stage 0 [100.0, 200.0] it  99 obj  -111.404 | walls err mm [-4.6  5.3 -5.3  6.3  0.8 -3.5] | beta 0.013 | object centre 38 mm [-17.  20.  28.], radius -3 mm
+[     8s] stage 1 [100.0, 200.0, 300.0] it   0 obj  -145.080 | walls err mm [ 5.4 -4.7  4.7 -3.7 -9.2  6.5] | beta 0.017 | object centre 22 mm [-7. 10. 18.], radius -13 mm
+[    13s] stage 1 [100.0, 200.0, 300.0] it  20 obj  -153.580 | walls err mm [-3.   3.7 -2.1 -2.7 -0.6 -3.6] | beta 0.019 | object centre 17 mm [ 3. 17. -0.], radius -15 mm
+[    19s] stage 1 [100.0, 200.0, 300.0] it  40 obj  -164.540 | walls err mm [-2.   4.6 -1.9 -3.5 -0.7 -1.9] | beta 0.014 | object centre 17 mm [-6. 15.  5.], radius -13 mm
+[    24s] stage 1 [100.0, 200.0, 300.0] it  60 obj  -165.486 | walls err mm [-2.1  4.6 -1.8 -4.  -1.  -1.6] | beta 0.015 | object centre 15 mm [-3. 14.  5.], radius -12 mm
+[    29s] stage 1 [100.0, 200.0, 300.0] it  80 obj  -165.664 | walls err mm [-2.3  4.6 -1.9 -3.9 -0.8 -1.7] | beta 0.015 | object centre 15 mm [-3. 14.  5.], radius -13 mm
+[    34s] stage 1 [100.0, 200.0, 300.0] it  99 obj  -165.679 | walls err mm [-2.3  4.6 -1.9 -3.9 -0.8 -1.7] | beta 0.015 | object centre 15 mm [-3. 14.  5.], radius -13 mm
+[    37s] stage 2 [100.0, 200.0, 300.0, 500.0] it   0 obj  -209.004 | walls err mm [  7.7  -5.4   8.1 -13.9   9.2 -11.7] | beta 0.020 | object centre 21 mm [-13.   4.  15.], radius -3 mm
+[    94s] stage 2 [100.0, 200.0, 300.0, 500.0] it  20 obj  -194.405 | walls err mm [ 0.4 -1.7 -1.  -2.1  2.1 -3.4] | beta 0.015 | object centre 19 mm [-17.   2.   8.], radius +2 mm
+[   152s] stage 2 [100.0, 200.0, 300.0, 500.0] it  40 obj  -216.469 | walls err mm [-0.5  1.4 -2.2 -1.7  0.7 -2. ] | beta 0.015 | object centre 9 mm [-7. -1.  5.], radius -4 mm
+[   210s] stage 2 [100.0, 200.0, 300.0, 500.0] it  60 obj  -217.522 | walls err mm [-0.4  0.6 -2.  -1.7  0.8 -2. ] | beta 0.016 | object centre 11 mm [-9. -1.  6.], radius -3 mm
+[   267s] stage 2 [100.0, 200.0, 300.0, 500.0] it  80 obj  -217.739 | walls err mm [-0.3  0.8 -2.  -1.8  0.7 -2. ] | beta 0.016 | object centre 11 mm [-9. -1.  6.], radius -3 mm
+[   322s] stage 2 [100.0, 200.0, 300.0, 500.0] it  99 obj  -217.759 | walls err mm [-0.4  0.8 -2.  -1.8  0.8 -2. ] | beta 0.016 | object centre 11 mm [-9. -1.  5.], radius -2 mm
+[   330s] objective at the estimate -217.759, at the truth -197.889, at the true box without the object -58.903
+[   330s] FINAL walls rms 1.4 mm (start 70), max |beta err| 0.016 | object centre 11 mm [-9. -1.  5.], radius -2 mm | recon NMSE dB at [100.0, 200.0, 300.0, 500.0]: est [-30.3 -29.5 -30.2 -31. ] start [-3.8 -5.9 -3.5 -2. ] true [-32.3 -36.3 -33.8 -37.8] true box without object [-25.9 -17.1 -17.1 -16.1] | near the object: est [-31.4 -29.2 -31.1 -28.9] true [-33.6 -36.2 -32.9 -37.7] without object [-20.  -14.2 -11.6  -9.7]
+[   330s] IDENT OBJ3D DONE -> ident_obj3d_c3.3-2.5-1.4R0.4_obj_M10_s2_os0.3.json

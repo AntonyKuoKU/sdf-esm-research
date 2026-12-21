@@ -14,6 +14,7 @@ ap.add_argument("--stages", default="100,200;300"); ap.add_argument("--cumulativ
 ap.add_argument("--lr_th", type=float, default=0.01); ap.add_argument("--lr_b", type=float, default=0.01); ap.add_argument("--snr", type=float, default=30.0); ap.add_argument("--start_err", type=float, default=0.10)
 ap.add_argument("--dens", default="8:10:0.15", help="sources per wavelength : collocation points per wavelength : delta / lambda"); ap.add_argument("--h", default="", help="FEM mesh size of the truth files; empty = the finest available for each frequency"); ap.add_argument("--tag", default="")
 ap.add_argument("--data", default="fem", choices=["fem", "esm"], help="esm: observations and evaluation field synthesised by the model itself (boundary-value solve with the true walls and admittances, same sampling) instead of FEM; microphones, noise draws and start point are unchanged")
+ap.add_argument("--c_bias", type=float, default=0.0, help="relative error of the sound speed assumed by the model: c_model = c0 (1 + c_bias); the data stay at c0 (FEM)")
 ap.add_argument("--w_bc", type=float, default=1.0, help="weight of the boundary-condition rows in the marginal likelihood (prior of the equivalent-source coefficients); larger = the boundary condition is enforced more strictly")
 ap.add_argument("--gradcheck", type=int, default=0, help="1: finite-difference check (h = 1e-4) of the objective gradient at the start point on the first stage, then exit")
 args = ap.parse_args(); dev = torch.device(args.device); HERE = Path(__file__).resolve().parent; t0 = time.time()
@@ -28,7 +29,7 @@ rng = np.random.default_rng(1000*args.seed + args.M); idx = rng.choice(len(d0["m
 ev = torch.tensor(d0["ev"], dtype=E.RD, device=dev); K, GEO, Y, PEV = {}, {}, {}, {}
 th_t = torch.tensor(TH_TRUE, dtype=E.RD, device=dev); b_t = torch.tensor(B_TRUE, dtype=E.RD, device=dev)
 for f in FREQS:
-    d = D[f]; K[f] = complex(d["k"]); lam = E.C0/f; GEO[f] = (lam/ns, lam/nc, fd*lam); p = d["p_mic"][idx]; PEV[f] = torch.tensor(d["p_ev"], dtype=E.CD, device=dev)
+    d = D[f]; K[f] = complex(d["k"])/(1 + args.c_bias); lam = E.C0*(1 + args.c_bias)/f; GEO[f] = (lam/ns, lam/nc, fd*lam); p = d["p_mic"][idx]; PEV[f] = torch.tensor(d["p_ev"], dtype=E.CD, device=dev)
     if args.data == "esm":
         with torch.no_grad(): pm = E.bvp_field(th_t, b_t, K[f], torch.cat([mics, ev]), src, GEO[f])[0]
         p = pm[:args.M].cpu().numpy(); PEV[f] = pm[args.M:]
@@ -36,7 +37,7 @@ for f in FREQS:
     Y[f] = torch.tensor(p + s/np.sqrt(2)*(rng.standard_normal(args.M) + 1j*rng.standard_normal(args.M)), dtype=E.CD, device=dev)
 th0 = TH_TRUE + args.start_err*rng.choice([-1, 1], 6)*rng.uniform(0.5, 1.0, 6); b0 = np.tile([0.03, 0.0], (6, 1))
 theta = torch.tensor(th0, dtype=E.RD, device=dev, requires_grad=True); betas = torch.tensor(b0, dtype=E.RD, device=dev, requires_grad=True)
-log(f"device {args.device}, data {args.data}, boundary weight {args.w_bc:g}, M {args.M}, seed {args.seed}, stages {STAGES}, sampling {args.dens}, FEM {[q.stem.split('_h')[1] for q in FF.values()]}, start wall errors [mm] {np.round(1e3*(th0 - TH_TRUE), 0)}")
+log(f"device {args.device}, data {args.data}, sound-speed error of the model {100*args.c_bias:+g} %, boundary weight {args.w_bc:g}, M {args.M}, seed {args.seed}, stages {STAGES}, sampling {args.dens}, FEM {[q.stem.split('_h')[1] for q in FF.values()]}, start wall errors [mm] {np.round(1e3*(th0 - TH_TRUE), 0)}")
 
 def objective(freqs):
     parts = []

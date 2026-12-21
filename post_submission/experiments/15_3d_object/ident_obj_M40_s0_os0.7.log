@@ -1,0 +1,22 @@
+[     0s] device cuda, object c3.3-2.5-1.4R0.4, model obj, boundary weight 10, M 40, seed 0, stages [[100.0, 200.0], [300.0], [500.0]], walls 6:8:0.2, object 0.08:0.06:0.25 (224 sources, 707 points), FEM ['0.1', '0.1', '0.0625', '0.0625'], start wall errors [mm] [-71. -74.  61. -92.  52.  69.], object centre [-121.  382.  574.], radius +50
+[     2s] stage 0 [100.0, 200.0] it   0 obj   -57.234 | walls err mm [-60.6 -64.   51.1 -82.3  41.9  58.9] | beta 0.072 | object centre 699 mm [-131.  392.  564.], radius +40 mm
+[     5s] stage 0 [100.0, 200.0] it  20 obj  -253.327 | walls err mm [  1.6  -9.2 -10.3   5.4 -12.1  18.3] | beta 0.031 | object centre 765 mm [-103.  438.  619.], radius -112 mm
+[     8s] stage 0 [100.0, 200.0] it  40 obj  -275.131 | walls err mm [  8.1   2.9 -19.2  35.5 -18.   13.1] | beta 0.043 | object centre 802 mm [-46. 428. 676.], radius -219 mm
+[    10s] stage 0 [100.0, 200.0] it  60 obj  -277.396 | walls err mm [  2.    7.1 -16.2  34.1 -10.5  15.2] | beta 0.042 | object centre 811 mm [-30. 427. 688.], radius -244 mm
+[    13s] stage 0 [100.0, 200.0] it  80 obj  -277.927 | walls err mm [  0.8   8.4 -16.3  32.5  -7.4  15.5] | beta 0.042 | object centre 813 mm [-23. 427. 692.], radius -255 mm
+[    16s] stage 0 [100.0, 200.0] it  99 obj  -278.134 | walls err mm [  0.7   8.  -16.5  32.1  -6.7  15.4] | beta 0.041 | object centre 816 mm [-19. 427. 695.], radius -261 mm
+[    16s] stage 1 [100.0, 200.0, 300.0] it   0 obj  -344.353 | walls err mm [10.7 -2.  -6.5 22.1  3.3  5.4] | beta 0.053 | object centre 830 mm [-29. 437. 705.], radius -271 mm
+[    28s] stage 1 [100.0, 200.0, 300.0] it  20 obj  -384.582 | walls err mm [-1.  -0.5 -0.1 -3.9 -2.3  9.2] | beta 0.018 | object centre 981 mm [-50. 554. 808.], radius -307 mm
+[    41s] stage 1 [100.0, 200.0, 300.0] it  40 obj  -387.078 | walls err mm [ 0.7  0.7 -2.3 -0.1 -1.2  8.2] | beta 0.020 | object centre 1020 mm [-56. 582. 836.], radius -299 mm
+[    53s] stage 1 [100.0, 200.0, 300.0] it  60 obj  -387.486 | walls err mm [ 0.3  1.1 -1.5  0.4 -1.1  8.2] | beta 0.020 | object centre 1025 mm [-57. 581. 843.], radius -280 mm
+[    65s] stage 1 [100.0, 200.0, 300.0] it  80 obj  -387.774 | walls err mm [ 0.4  0.9 -1.7  0.2 -1.3  8.4] | beta 0.021 | object centre 1029 mm [-58. 580. 848.], radius -268 mm
+[    77s] stage 1 [100.0, 200.0, 300.0] it  99 obj  -387.940 | walls err mm [ 0.5  0.9 -1.7  0.3 -1.2  8.3] | beta 0.021 | object centre 1032 mm [-59. 581. 851.], radius -260 mm
+[    83s] stage 2 [100.0, 200.0, 300.0, 500.0] it   0 obj  -465.173 | walls err mm [ 10.5  -9.1   8.3  10.3 -11.2  -1.7] | beta 0.030 | object centre 1035 mm [-69. 571. 861.], radius -270 mm
+[   218s] stage 2 [100.0, 200.0, 300.0, 500.0] it  20 obj  -473.143 | walls err mm [ 2.9 -3.5  1.3  1.3 -1.8  1.4] | beta 0.028 | object centre 1085 mm [-116.  477.  967.], radius -280 mm
+[   345s] stage 2 [100.0, 200.0, 300.0, 500.0] it  40 obj  -478.277 | walls err mm [ 2.2 -4.1  0.1  4.8 -3.7  3.2] | beta 0.025 | object centre 1082 mm [-120.  492.  956.], radius -271 mm
+[   461s] stage 2 [100.0, 200.0, 300.0, 500.0] it  60 obj  -478.922 | walls err mm [ 3.4 -3.9 -0.7  4.5 -4.2  3.3] | beta 0.024 | object centre 1088 mm [-118.  495.  962.], radius -268 mm
+[   585s] stage 2 [100.0, 200.0, 300.0, 500.0] it  80 obj  -478.984 | walls err mm [ 3.1 -4.2 -0.3  4.6 -4.4  3.4] | beta 0.024 | object centre 1088 mm [-118.  498.  961.], radius -269 mm
+[   704s] stage 2 [100.0, 200.0, 300.0, 500.0] it  99 obj  -478.988 | walls err mm [ 3.1 -4.2 -0.3  4.5 -4.3  3.3] | beta 0.024 | object centre 1089 mm [-118.  499.  961.], radius -269 mm
+[   722s] objective at the estimate -478.988, at the truth -839.199, at the true box without the object -461.630
+[   722s] FINAL walls rms 3.6 mm (start 71), max |beta err| 0.024 | object centre 1089 mm [-118.  499.  961.], radius -269 mm | recon NMSE dB at [100.0, 200.0, 300.0, 500.0]: est [-27.6 -17.3 -18.1 -15.6] start [-14.2  -8.7  -4.3  -2.4] true [-45.6 -41.4 -43.6 -46.6] true box without object [-30.  -17.3 -17.6 -15.8] | near the object: est [-19.4 -11.5 -12.3 -10. ] true [-45.1 -41.8 -43.4 -46.1] without object [-21.2 -11.4 -11.7 -10.1]
+[   723s] IDENT OBJ3D DONE -> ident_obj3d_c3.3-2.5-1.4R0.4_obj_M40_s0_os0.7.json
