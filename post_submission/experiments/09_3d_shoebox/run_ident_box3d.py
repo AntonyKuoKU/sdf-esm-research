@@ -5,7 +5,7 @@
 # Evaluation: wall errors, admittance errors, reconstruction NMSE on the FEM evaluation grid (never observed) with the identified / start /
 # true model in estimation mode (coefficients refitted from the same M observations).
 #   python run_ident_box3d.py --device cuda --M 10 --seed 0
-import argparse, json, math, time
+import argparse, json, math, re, time
 from pathlib import Path
 import numpy as np, torch
 import esm3d as E
@@ -15,14 +15,16 @@ ap.add_argument("--lr_th", type=float, default=0.01); ap.add_argument("--lr_b", 
 ap.add_argument("--dens", default="8:10:0.15", help="sources per wavelength : collocation points per wavelength : delta / lambda"); ap.add_argument("--h", default="", help="FEM mesh size of the truth files; empty = the finest available for each frequency"); ap.add_argument("--tag", default="")
 ap.add_argument("--data", default="fem", choices=["fem", "esm"], help="esm: observations and evaluation field synthesised by the model itself (boundary-value solve with the true walls and admittances, same sampling) instead of FEM; microphones, noise draws and start point are unchanged")
 ap.add_argument("--c_bias", type=float, default=0.0, help="relative error of the sound speed assumed by the model: c_model = c0 (1 + c_bias); the data stay at c0 (FEM)")
+ap.add_argument("--fem_tag", default="", help="suffix of the FEM truth files, e.g. _wob10s0 (walls with a +-1 cm wobble, fem3d.py --wobble)")
 ap.add_argument("--w_bc", type=float, default=1.0, help="weight of the boundary-condition rows in the marginal likelihood (prior of the equivalent-source coefficients); larger = the boundary condition is enforced more strictly")
 ap.add_argument("--gradcheck", type=int, default=0, help="1: finite-difference check (h = 1e-4) of the objective gradient at the start point on the first stage, then exit")
 args = ap.parse_args(); dev = torch.device(args.device); HERE = Path(__file__).resolve().parent; t0 = time.time()
 STAGES = [[float(x) for x in s.split(",")] for s in args.stages.split(";")]; FREQS = sorted({f for s in STAGES for f in s}); ns, nc, fd = [float(x) for x in args.dens.split(":")]
 def log(s): print(f"[{time.time() - t0:6.0f}s] {s}", flush=True)
 def fem_file(f):
-    if args.h: return HERE/f"fem_box_f{f:.0f}_h{args.h}.npz"
-    return min(HERE.glob(f"fem_box_f{f:.0f}_h*.npz"), key=lambda q: float(q.stem.split("_h")[1]))
+    if args.h: return HERE/f"fem_box_f{f:.0f}_h{args.h}{args.fem_tag}.npz"
+    c = [q for q in HERE.glob(f"fem_box_f{f:.0f}_h*{args.fem_tag}.npz") if re.fullmatch(r"fem_box_f\d+_h[\d.]+" + re.escape(args.fem_tag), q.stem)]
+    return min(c, key=lambda q: float(q.stem.split("_h")[1][:len(q.stem.split("_h")[1]) - len(args.fem_tag)]))
 FF = {f: fem_file(f) for f in FREQS}; D = {f: np.load(FF[f]) for f in FREQS}; d0 = D[FREQS[0]]
 TH_TRUE = np.array([0, 0, 0, *d0["L"]], float); B_TRUE = np.stack([d0["beta"].real, d0["beta"].imag], 1); src = torch.tensor(d0["src"][None], dtype=E.RD, device=dev)
 rng = np.random.default_rng(1000*args.seed + args.M); idx = rng.choice(len(d0["mics"]), args.M, replace=False); mics = torch.tensor(d0["mics"][idx], dtype=E.RD, device=dev)

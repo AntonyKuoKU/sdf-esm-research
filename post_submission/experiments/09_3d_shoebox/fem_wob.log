@@ -1,0 +1,8 @@
+wall wobble +-10 mm (seed 0): mean inward displacement per face [mm] [ 0.09  0.09  0.7  -0.42  0.88  0.71], rms [3.05 2.56 2.51 2.53 2.9  2.72]; tet volume ratio 0.991..1.008
+mesh h 0.1: 360000 tets, 499041 dofs; assembly 18 s, probes (200 mic candidates, 7493 evaluation points) 3 s
+[100 Hz] mumps: solved in 63 s, residual 2.0e-13, |p_refl| rms at mics 5.061e-02 -> fem_box_f100_h0.1_wob10s0.npz
+[200 Hz] mumps: solved in 66 s, residual 1.2e-13, |p_refl| rms at mics 5.243e-02 -> fem_box_f200_h0.1_wob10s0.npz
+wall wobble +-10 mm (seed 0): mean inward displacement per face [mm] [ 0.09  0.09  0.7  -0.42  0.88  0.71], rms [3.05 2.56 2.51 2.53 2.9  2.72]; tet volume ratio 0.991..1.008
+mesh h 0.0625: 1474560 tets, 2014593 dofs; assembly 49 s, probes (200 mic candidates, 7493 evaluation points) 313 s
+[300 Hz] mumps: solved in 383 s, residual 1.6e-13, |p_refl| rms at mics 5.380e-02 -> fem_box_f300_h0.0625_wob10s0.npz
+[500 Hz] mumps: solved in 487 s, residual 9.0e-14, |p_refl| rms at mics 5.092e-02 -> fem_box_f500_h0.0625_wob10s0.npz
