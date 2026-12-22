@@ -35,17 +35,18 @@ ap.add_argument("--obj", default="low", choices=["low", "lowk", "mix", "ls", "hi
 ap.add_argument("--objs", default="", help="';'-separated objective per stage (overrides --obj), e.g. 'high;low' = dephased band energy first, then coherent")
 ap.add_argument("--fd_h", type=float, default=1e-5); ap.add_argument("--grad", default="torch", choices=["torch", "fd"], help="torch: autograd (likelihood_torch.value_and_grad, samples by FD); fd: forward differences of the objective in every parameter"); ap.add_argument("--guard", type=int, default=0, help="1: reject steps that raise the objective and halve the lr")
 ap.add_argument("--w_bc", type=float, default=1.0, help="weight of the boundary-condition rows in the marginal likelihood, identification only (the reconstruction keeps its leave-one-out weight); see 09_3d_shoebox/README.md, addendum of 12/20")
+ap.add_argument("--amp", type=float, default=0.01, help="wobble of the TRUE walls [m], max |displacement| (0 = straight walls); microphones, noise and start values stay those of the wobbling room")
 args = ap.parse_args(); t00 = time.time(); log = lambda s: print(f"[{time.time()-t00:6.0f}s] {s}", flush=True)
 HERE = Path(__file__).resolve().parent; JF = HERE/f"ident_lik{args.tag}.json"
 STAGES = [[float(x) for x in s.split(",")] for s in args.stages.split(";")]
 EVAL = [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0]
 FREQS = sorted({f for s in STAGES for f in s} | set(EVAL)); fidx = {f: i for i, f in enumerate(FREQS)}
-T = make_rect(objs=False); sdf_t = T["sdf"](); geo_t = SDFGeometryProj(sdf_t, T["bbox"]); src = np.array([T["src"]])
+T = make_rect(amp=args.amp, objs=False); sdf_t = T["sdf"](); geo_t = SDFGeometryProj(sdf_t, T["bbox"]); TW = make_rect(objs=False); geo_mic = SDFGeometryProj(TW["sdf"](), TW["bbox"]); src = np.array([T["src"]])
 TH_TRUE = np.array([0, 0, 5, 4], float); B_TRUE = np.array([[bb.real, bb.imag] for bb in BETA_SET[:4]])
 cfgs = [dataclasses.replace(scene_cfgs([f], M=args.M, src=T["src"])[0], snr_db=args.snr, known_strength=False) for f in FREQS]
 cfgs_id = [dataclasses.replace(c, w_bc=args.w_bc) for c in cfgs]   # identification only
 fems = [get_fem_room(T["name"], T, c.k) for c in cfgs]; ev = [fidx[f] for f in EVAL]; ctxs = [Context(sdf_t, geo_t, cfgs[i], fems[i]) for i in ev]
-log(f"truth {T['name']}, obj {args.obj} / {args.objs}, stages {STAGES}, freqs {FREQS}, FEM ready")
+log(f"truth {T['name']}, wall wobble +-{1e3*args.amp:g} mm, w_bc {args.w_bc:g}, M {args.M}, obj {args.obj} / {args.objs}, stages {STAGES}, freqs {FREQS}, FEM ready")
 
 def est_room(theta, betas):
     x0, y0, x1, y1 = theta; V = [[x0, y0], [x1, y0], [x1, y1], [x0, y1]]
@@ -87,7 +88,7 @@ done = {r["seed"] for r in res["runs"]}
 for seed in range(args.first_seed, args.seeds):
     if seed in done: continue
     rng = np.random.default_rng(1000*seed + args.M)
-    mics = geo_t.sample_interior(args.M, rng, margin=cfgs[0].mic_margin, avoid=src[0], avoid_r=cfgs[0].mic_margin)
+    mics = geo_mic.sample_interior(args.M, rng, margin=cfgs[0].mic_margin, avoid=src[0], avoid_r=cfgs[0].mic_margin)
     p_obs = [None]*len(FREQS)
     for f in EVAL + [f for f in FREQS if f not in EVAL]:                    # same noise draws as run_ident_staged for the union [100..1000]
         i = fidx[f]; cfg, fem = cfgs[i], fems[i]

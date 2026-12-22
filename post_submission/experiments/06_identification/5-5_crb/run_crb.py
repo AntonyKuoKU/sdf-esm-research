@@ -112,7 +112,7 @@ for f in FREQS:
     sc = np.median([per[f"10_{s}"]["complex"] for s in range(SEEDS)], 0); sm = np.median([per[f"10_{s}"]["magnitude"] for s in range(SEEDS)], 0)
     log(f"        M10 CRB std  walls(mm) complex {np.round(1e3*sc[:4], 2)}  |p| {np.round(1e3*sm[:4], 2)} | Re beta complex {np.round(sc[4::2], 4)}  |p| {np.round(sm[4::2], 4)}")
 # joint bounds over frequency sets
-for tag, fs in (("ident", IDENT_FREQS), ("all", FREQS), ("low", [100, 200, 300]), ("high", [700, 1000, 1250, 1500])):
+for tag, fs in (("ident", IDENT_FREQS), ("lik", [100, 200, 300, 500, 700, 1000]), ("all", FREQS), ("low", [100, 200, 300]), ("high", [700, 1000, 1250, 1500])):
     per = {}
     for M in MS:
         for seed in range(SEEDS):

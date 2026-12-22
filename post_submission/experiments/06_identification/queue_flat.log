@@ -1,0 +1,5 @@
+[fem_cache] real_rect h=0.02 k=1.832+0.01832j: ndof=232261 solved in 9.3s -> real_rect_h0.02_k1.831832_0.018318_src1.1_1.4_rb1o0w0s0.npz
+[fem_cache] real_rect h=0.02 k=3.664+0.03664j: ndof=232261 solved in 9.1s -> real_rect_h0.02_k3.663665_0.036637_src1.1_1.4_rb1o0w0s0.npz
+[fem_cache] real_rect h=0.02 k=12.82+0.1282j: ndof=232261 solved in 8.6s -> real_rect_h0.02_k12.822827_0.128228_src1.1_1.4_rb1o0w0s0.npz
+[fem_cache] real_rect h=0.02 k=18.32+0.1832j: ndof=232261 solved in 8.6s -> real_rect_h0.02_k18.318325_0.183183_src1.1_1.4_rb1o0w0s0.npz
+QUEUE FLAT DONE Wed Dec 23 01:37:06 JST 2026
