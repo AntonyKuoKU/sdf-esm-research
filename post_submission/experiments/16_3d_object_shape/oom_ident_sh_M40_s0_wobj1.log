@@ -1,0 +1,39 @@
+[     1s] device cuda, object rb3.3-2.5-1.4_0.8x0.6x0.5r0.1z20, model sh (77 residual parameters), data fem, boundary weight 10 (object 1), M 40, seed 0, stages [[100.0, 200.0], [100.0, 200.0], [300.0], [500.0]] (residual from stage 1), object sampling 0.035:0.025:0.15 (1501 sources, 4072 points), FEM ['0.1', '0.1', '0.0625', '0.0625'], start wall errors [mm] [-71. -74.  61. -92.  52.  69.], object centre [-35. 109. 164.] mm, start radius 0.35 m
+[     3s] stage 0 [100.0, 200.0] it   0 obj   -78.536 | walls err mm [-69.6 -73.   60.1 -91.3  50.9  67.9] | beta 0.085 | object surface 128.0 mm (max 264), volume -19.5 %, centroid 199 mm
+[    17s] stage 0 [100.0, 200.0] it  20 obj  -344.788 | walls err mm [-13.1  -9.8   7.8 -17.3  -3.   12.6] | beta 0.022 | object surface 59.3 mm (max 130), volume +0.3 %, centroid 18 mm
+[    32s] stage 0 [100.0, 200.0] it  40 obj  -416.204 | walls err mm [ 7.  -1.2  2.4 14.2 -6.9  3.8] | beta 0.026 | object surface 85.0 mm (max 225), volume +25.1 %, centroid 75 mm
+[    46s] stage 0 [100.0, 200.0] it  60 obj  -422.474 | walls err mm [ 4.5  1.2  4.7 10.8 -7.3  3.1] | beta 0.016 | object surface 73.9 mm (max 195), volume +15.6 %, centroid 57 mm
+[    60s] stage 0 [100.0, 200.0] it  80 obj  -422.942 | walls err mm [ 4.3  0.1  4.4  9.5 -6.9  3.2] | beta 0.015 | object surface 75.4 mm (max 199), volume +16.9 %, centroid 60 mm
+[    74s] stage 0 [100.0, 200.0] it  99 obj  -423.082 | walls err mm [ 4.6 -0.1  4.1 10.  -6.6  3. ] | beta 0.016 | object surface 76.1 mm (max 202), volume +17.8 %, centroid 60 mm
+[    74s] stage 1 [100.0, 200.0] it   0 obj  -423.082 | walls err mm [ 5.6  0.9  5.1  9.  -5.6  4. ] | beta 0.016 | object surface 75.9 mm (max 202), volume +16.9 %, centroid 62 mm, psi in [-5, 4] mm, capped 1/1
+[    89s] stage 1 [100.0, 200.0] it  20 obj  -427.700 | walls err mm [ 3.9 -0.5  3.8  8.7 -5.3  3.7] | beta 0.015 | object surface 72.9 mm (max 194), volume +19.4 %, centroid 55 mm, psi in [-69, 96] mm, capped 21/21
+[   104s] stage 1 [100.0, 200.0] it  40 obj  -433.214 | walls err mm [ 3.1 -1.3  4.3  7.4 -3.9  2.4] | beta 0.014 | object surface 66.6 mm (max 177), volume +17.2 %, centroid 52 mm, psi in [-75, 132] mm, capped 41/41
+[   119s] stage 1 [100.0, 200.0] it  60 obj  -434.912 | walls err mm [ 3.6 -0.7  4.6  8.5 -3.6  2.3] | beta 0.014 | object surface 57.5 mm (max 131), volume +15.1 %, centroid 46 mm, psi in [-57, 114] mm, capped 55/61
+[   134s] stage 1 [100.0, 200.0] it  80 obj  -435.009 | walls err mm [ 3.8 -0.8  4.6  8.6 -3.5  2.4] | beta 0.014 | object surface 54.2 mm (max 115), volume +12.8 %, centroid 43 mm, psi in [-56, 116] mm, capped 55/81
+[   148s] stage 1 [100.0, 200.0] it  99 obj  -435.028 | walls err mm [ 3.7 -0.8  4.6  8.6 -3.5  2.4] | beta 0.014 | object surface 54.8 mm (max 118), volume +12.9 %, centroid 43 mm, psi in [-55, 116] mm, capped 55/100
+[   150s] stage 2 [100.0, 200.0, 300.0] it   0 obj  -599.309 | walls err mm [ 4.7  0.2  3.6  7.6 -4.5  1.4] | beta 0.016 | object surface 53.6 mm (max 116), volume +12.0 %, centroid 42 mm, psi in [-56, 115] mm, capped 1/1
+[   191s] stage 2 [100.0, 200.0, 300.0] it  20 obj  -621.258 | walls err mm [ 3.1  0.9  3.1  5.9 -5.1  1.8] | beta 0.013 | object surface 46.2 mm (max 126), volume +12.9 %, centroid 31 mm, psi in [-85, 112] mm, capped 21/21
+[   232s] stage 2 [100.0, 200.0, 300.0] it  40 obj  -629.888 | walls err mm [ 2.8  0.2  3.8  4.5 -4.2  1.8] | beta 0.012 | object surface 41.9 mm (max 116), volume +12.2 %, centroid 33 mm, psi in [-100, 130] mm, capped 41/41
+[   273s] stage 2 [100.0, 200.0, 300.0] it  60 obj  -630.759 | walls err mm [ 2.8  0.3  4.3  5.  -4.5  1.8] | beta 0.013 | object surface 40.4 mm (max 106), volume +11.2 %, centroid 28 mm, psi in [-89, 120] mm, capped 51/61
+[   315s] stage 2 [100.0, 200.0, 300.0] it  80 obj  -630.985 | walls err mm [ 2.9  0.3  4.2  5.1 -4.6  1.8] | beta 0.013 | object surface 41.3 mm (max 107), volume +12.1 %, centroid 28 mm, psi in [-88, 116] mm, capped 51/81
+[   355s] stage 2 [100.0, 200.0, 300.0] it  99 obj  -631.013 | walls err mm [ 2.9  0.4  4.2  5.  -4.5  1.8] | beta 0.013 | object surface 41.1 mm (max 108), volume +12.1 %, centroid 29 mm, psi in [-88, 120] mm, capped 51/100
+Traceback (most recent call last):
+  File "~/sdf-esm-3d-shape/run_ident_shape3d.py", line 129, in <module>
+    opt.zero_grad(); J = objective(used)
+                         ^^^^^^^^^^^^^^^
+  File "~/sdf-esm-3d-shape/run_ident_shape3d.py", line 69, in objective
+    A_obs, A_bc, _ = M.blocks(th, be, opts, K[f], mics, src, *GEO[f], obj_rel=OBJ_REL); parts.append(E.nll_low_parts(A_obs, A_bc, Y[f], abs(K[f]), w_bc=args.w_bc))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/sdf-esm-3d-shape/esm3d_shape.py", line 85, in blocks
+    return torch.cat([E.G(mics, Z, k), E.G(mics, src, k)], 1), w*torch.cat([E.bc_rows(col, n, Z, k, bt), E.bc_rows(col, n, src, k, bt)], 1), Z
+                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/sdf-esm-3d-shape/esm3d.py", line 39, in bc_rows
+    return ((1j*k - 1/r)*dn - 1j*k*beta[:, None])*g
+             ~~~~~^~~~~
+  File "~/miniforge3/envs/esm3d/lib/python3.12/site-packages/torch/_tensor.py", line 39, in wrapped
+    return f(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/miniforge3/envs/esm3d/lib/python3.12/site-packages/torch/_tensor.py", line 1149, in __rsub__
+    return _C._VariableFunctions.rsub(self, other)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.54 GiB. GPU 0 has a total capacity of 79.25 GiB of which 437.38 MiB is free. Process 3838471 has 55.69 GiB memory in use. Including non-PyTorch memory, this process has 23.12 GiB memory in use. Of the allocated memory 22.46 GiB is allocated by PyTorch, and 151.02 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
