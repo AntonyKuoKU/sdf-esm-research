@@ -1,0 +1,28 @@
+[     1s] device cuda, object rb3.3-2.5-1.4_0.8x0.6x0.5r0.1z20, model none, boundary weight 10, M 10, seed 0, stages [[100.0, 200.0], [100.0, 200.0], [300.0], [500.0]] (residual from stage 1), object sampling 0.035:0.025:0.15 (1501 sources, 4072 points), FEM ['0.1', '0.1', '0.0625', '0.0625'], start wall errors [mm] [ 71.  90. -77.  51.  51.  70.], object centre [ 37. 167. 103.] mm, start radius 0.35 m
+[     2s] stage 0 [100.0, 200.0] it   0 obj     7.604 | walls err mm [ 72.4  90.5 -75.6  49.7  50.   68.5] | beta 0.086
+[     3s] stage 0 [100.0, 200.0] it  20 obj   -49.755 | walls err mm [-1.1 57.8 -9.7 29.2 -4.9 37.7] | beta 0.116
+[     4s] stage 0 [100.0, 200.0] it  40 obj   -69.134 | walls err mm [ -9.2  26.7  13.9  26.1 -16.7  59.2] | beta 0.088
+[     5s] stage 0 [100.0, 200.0] it  60 obj   -71.345 | walls err mm [-15.   24.4  14.4  18.6 -16.6  57. ] | beta 0.071
+[     5s] stage 0 [100.0, 200.0] it  80 obj   -71.936 | walls err mm [-19.2  23.7  14.   15.  -15.8  55.4] | beta 0.068
+[     6s] stage 0 [100.0, 200.0] it  99 obj   -72.158 | walls err mm [-20.9  23.3  13.5  13.4 -15.3  54.8] | beta 0.067
+[     6s] stage 1 [100.0, 200.0] it   0 obj   -72.161 | walls err mm [-21.9  24.3  14.5  12.4 -16.3  53.8] | beta 0.067
+[     7s] stage 1 [100.0, 200.0] it  20 obj   -72.116 | walls err mm [-26.1  21.   13.9   5.2 -14.5  52.7] | beta 0.062
+[     8s] stage 1 [100.0, 200.0] it  40 obj   -72.645 | walls err mm [-28.1  19.2  13.6   1.9 -13.1  52.8] | beta 0.056
+[     8s] stage 1 [100.0, 200.0] it  60 obj   -72.664 | walls err mm [-28.7  18.5  13.5   0.7 -12.9  52.9] | beta 0.056
+[     9s] stage 1 [100.0, 200.0] it  80 obj   -72.688 | walls err mm [-28.8  18.3  13.6   0.  -12.9  52.8] | beta 0.057
+[    10s] stage 1 [100.0, 200.0] it  99 obj   -72.695 | walls err mm [-28.8  18.2  13.7  -0.3 -13.   52.7] | beta 0.057
+[    10s] stage 2 [100.0, 200.0, 300.0] it   0 obj   -81.955 | walls err mm [-27.8  17.2  14.7  -1.3 -14.   51.7] | beta 0.058
+[    14s] stage 2 [100.0, 200.0, 300.0] it  20 obj   -93.273 | walls err mm [ -0.6 -28.   10.8 -16.1 -36.   27.2] | beta 0.107
+[    18s] stage 2 [100.0, 200.0, 300.0] it  40 obj   -94.309 | walls err mm [ -4.  -33.9   9.5 -22.7 -29.1  28.7] | beta 0.120
+[    22s] stage 2 [100.0, 200.0, 300.0] it  60 obj   -94.497 | walls err mm [ -3.4 -29.3  10.5 -20.5 -31.2  28.1] | beta 0.114
+[    26s] stage 2 [100.0, 200.0, 300.0] it  80 obj   -94.515 | walls err mm [ -3.8 -28.2  10.4 -19.7 -31.1  28.3] | beta 0.112
+[    30s] stage 2 [100.0, 200.0, 300.0] it  99 obj   -94.517 | walls err mm [ -3.9 -28.   10.6 -19.7 -30.9  28.4] | beta 0.112
+[    33s] stage 3 [100.0, 200.0, 300.0, 500.0] it   0 obj  -108.685 | walls err mm [ -2.9 -27.   11.6 -18.7 -29.9  27.4] | beta 0.113
+[    84s] stage 3 [100.0, 200.0, 300.0, 500.0] it  20 obj  -115.682 | walls err mm [ 3.  -8.4 11.9  1.5 -7.7 30. ] | beta 0.063
+[   136s] stage 3 [100.0, 200.0, 300.0, 500.0] it  40 obj  -116.620 | walls err mm [  2.5 -12.5  13.1  -2.2 -13.8  29.3] | beta 0.073
+[   187s] stage 3 [100.0, 200.0, 300.0, 500.0] it  60 obj  -116.719 | walls err mm [  2.6 -11.4  12.7  -2.1 -11.7  28.7] | beta 0.074
+[   239s] stage 3 [100.0, 200.0, 300.0, 500.0] it  80 obj  -116.723 | walls err mm [  2.6 -11.3  12.7  -2.2 -11.8  28.7] | beta 0.074
+[   288s] stage 3 [100.0, 200.0, 300.0, 500.0] it  99 obj  -116.725 | walls err mm [  2.6 -11.4  12.8  -2.2 -12.   28.8] | beta 0.074
+[   297s] objective at the estimate -116.725, at the truth -145.162, at the true box without the object -92.595
+[   297s] FINAL walls rms 14.6 mm (start 69), max |beta err| 0.074 | recon NMSE dB at [100.0, 200.0, 300.0, 500.0]: est [-19.3 -15.8 -15.  -11.8] start [-10.7  -5.1  -3.2  -1.5] true [-34.1 -37.8 -31.5 -32.6] true box without object [-30.9 -15.1 -17.4 -13.6] | near the object: est [-15.6 -11.4 -12.5  -7. ] true [-34.  -35.6 -31.2 -31.8] without object [-21.4  -9.1 -12.2  -7.3]
+[   297s] IDENT SHAPE3D DONE -> ident_shape3d_rb3.3-2.5-1.4_0.8x0.6x0.5r0.1z20_none_M10_s0.json

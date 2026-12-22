@@ -28,7 +28,7 @@ def obj_points(obj, n_s, n_c, frac):
     dev = obj.device; us, uc = sphere_dirs(n_s, dev), sphere_dirs(n_c, dev); return obj[:3] + (1 - frac)*obj[3]*us, obj[:3] + obj[3]*uc, -uc
 def face_areas(theta, fid):
     """area per collocation point of the wall points (constant per face)"""
-    d = theta[3:] - theta[:3]; A = torch.stack([d[1]*d[2], d[1]*d[2], d[0]*d[2], d[0]*d[2], d[0]*d[1], d[0]*d[1]]); cnt = torch.bincount(fid, minlength=6).to(RD); return (A/cnt)[fid]
+    d = theta[3:] - theta[:3]; A = torch.stack([d[1]*d[2], d[1]*d[2], d[0]*d[2], d[0]*d[2], d[0]*d[1], d[0]*d[1]]); cnt = torch.zeros(6, dtype=RD, device=fid.device).index_add_(0, fid, torch.ones(len(fid), dtype=RD, device=fid.device)); return (A/cnt)[fid]
 
 def blocks(theta, betas, obj, k, mics, src, sp_s, sp_c, delta, og=None):
     """A_obs (M, N_s + 1), A_bc (N_c, N_s + 1) (rows area-weighted), sources Z; last column = the real source.  obj None / og None = no object."""

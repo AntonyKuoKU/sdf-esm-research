@@ -1,0 +1,11 @@
+Transforming over 1000 vertices to C_CONTIGUOUS.
+Transforming over 1000 elements to C_CONTIGUOUS.
+mesh h 0.1, object rb3.3-2.5-1.4_0.8x0.6x0.5r0.1z20: 245225 tets, 348034 dofs; assembly 14 s, probes (200 mic candidates, 7449 evaluation points) 33 s; face areas [12.     12.     15.     15.     20.     20.      2.0124]
+[100 Hz] mumps: solved in 30 s, residual 2.0e-13, |p_refl| rms at mics 5.257e-02 -> fem_shape_rb3.3-2.5-1.4_0.8x0.6x0.5r0.1z20_f100_h0.1.npz
+[200 Hz] mumps: solved in 31 s, residual 1.2e-13, |p_refl| rms at mics 5.148e-02 -> fem_shape_rb3.3-2.5-1.4_0.8x0.6x0.5r0.1z20_f200_h0.1.npz
+[300 Hz] mumps: solved in 30 s, residual 8.4e-14, |p_refl| rms at mics 5.436e-02 -> fem_shape_rb3.3-2.5-1.4_0.8x0.6x0.5r0.1z20_f300_h0.1.npz
+Transforming over 1000 vertices to C_CONTIGUOUS.
+Transforming over 1000 elements to C_CONTIGUOUS.
+mesh h 0.0625, object rb3.3-2.5-1.4_0.8x0.6x0.5r0.1z20: 984206 tets, 1360539 dofs; assembly 51 s, probes (200 mic candidates, 7449 evaluation points) 132 s; face areas [12.     12.     15.     15.     20.     20.      2.0184]
+[300 Hz] mumps: solved in 357 s, residual 1.7e-13, |p_refl| rms at mics 5.439e-02 -> fem_shape_rb3.3-2.5-1.4_0.8x0.6x0.5r0.1z20_f300_h0.0625.npz
+[500 Hz] mumps: solved in 368 s, residual 9.5e-14, |p_refl| rms at mics 5.151e-02 -> fem_shape_rb3.3-2.5-1.4_0.8x0.6x0.5r0.1z20_f500_h0.0625.npz

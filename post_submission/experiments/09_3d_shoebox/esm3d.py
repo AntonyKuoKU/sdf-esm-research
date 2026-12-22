@@ -8,7 +8,7 @@
 import math
 import torch
 RD, CD = torch.float64, torch.complex128; C0 = 343.0
-NOMINAL = torch.tensor([0.0, 0.0, 0.0, 5.0, 4.0, 3.0], dtype=RD)       # fixes the NUMBER of sample points per face
+NOMINAL_F = [0.0, 0.0, 0.0, 5.0, 4.0, 3.0]; NOMINAL = torch.tensor(NOMINAL_F, dtype=RD)       # fixes the NUMBER of sample points per face
 BETA_SET = [0.01 + 0.0j, 0.03 + 0.03j, 0.10 + 0.05j, 0.02 + 0.01j, 0.05 + 0.0j, 0.015 + 0.02j]   # = lib/rooms_real.BETA_SET (2-D uses the first four)
 SRC = (1.1, 1.4, 1.2)
 
@@ -17,10 +17,10 @@ def wavenumber(f): return 2*math.pi*f/C0*(1 + 0.01j)                    # same 1
 def face_points(theta, spacing, offset=0.0, stagger=0.0):
     """cell-centre points on the six faces of the box pushed outward by `offset`.  The counts come from the NOMINAL size and `spacing`,
     the positions follow theta (differentiable).  -> points (N,3), outward normals (N,3), face index (N,)"""
-    dev = theta.device; lo, hi = theta[:3] - offset, theta[3:] + offset; nom = (NOMINAL[3:] - NOMINAL[:3]) + 2*offset; P, Nn, F = [], [], []
+    dev = theta.device; lo, hi = theta[:3] - offset, theta[3:] + offset; nom = [NOMINAL_F[3 + i] - NOMINAL_F[i] + 2*offset for i in range(3)]; P, Nn, F = [], [], []
     for ax in range(3):
         a, b = [i for i in range(3) if i != ax]
-        na, nb = max(2, math.ceil(float(nom[a])/spacing)), max(2, math.ceil(float(nom[b])/spacing))
+        na, nb = max(2, math.ceil(nom[a]/spacing)), max(2, math.ceil(nom[b]/spacing))
         ua = (torch.arange(na, dtype=RD, device=dev) + 0.5 + stagger)/na; ub = (torch.arange(nb, dtype=RD, device=dev) + 0.5 + stagger)/nb
         if stagger: ua, ub = ua[:-1], ub[:-1]
         A, B = torch.meshgrid(lo[a] + (hi[a] - lo[a])*ua, lo[b] + (hi[b] - lo[b])*ub, indexing="ij"); m = A.numel()
@@ -43,7 +43,7 @@ def blocks(theta, betas, k, mics, src, sp_s, sp_c, delta, stagger=0.0):
     Z, _, _ = face_points(theta, sp_s, offset=delta); col, n, fid = face_points(theta, sp_c, stagger=stagger); bt = torch.complex(betas[fid, 0], betas[fid, 1])
     return torch.cat([G(mics, Z, k), G(mics, src, k)], 1), torch.cat([bc_rows(col, n, Z, k, bt), bc_rows(col, n, src, k, bt)], 1), Z
 
-def _chol(H): return torch.linalg.cholesky(0.5*(H + H.mH))
+def _chol(H): return torch.linalg.cholesky_ex(0.5*(H + H.mH)).L       # _ex: no host check of the error code (cholesky() synchronises on CUDA); a failure shows as non-finite values
 
 def nll_low_parts(A_obs, A_bc, y, k0, w_bc=1.0, lam_reg=1e-8):
     """marginal complex-Gaussian likelihood of the observations with the ESM coefficients integrated out (= lib/likelihood_torch.

@@ -1,0 +1,46 @@
+[     1s] device cuda, object rb3.3-2.5-1.4_0.8x0.6x0.5r0.1z20, model nn (10177 residual parameters), data fem, boundary weight 10, M 10, seed 0, stages [[100.0, 200.0]] (residual from stage 0), object sampling 0.035:0.025:0.15 (1501 sources, 4072 points), FEM ['0.1', '0.1'], start wall errors [mm] [90. 73. 87. 79. 73. 64.], object centre [ -83. -125. -132.] mm, start radius 0.35 m
+USDT:2026-12-22 13:19:46 3704729:3704729 SyncActivityProfilerHandler.cpp:39] profiler_start
+~/miniforge3/envs/esm3d/lib/python3.12/site-packages/torch/cuda/__init__.py:1513: UserWarning: Synchronization debug mode is a prototype feature and does not yet detect all synchronizing operations (Triggered internally at /__w/pytorch/pytorch/torch/csrc/cuda/Module.cpp:1103.)
+  torch._C._cuda_set_sync_debug_mode(debug_mode)
+USDT:2026-12-22 13:20:18 3704729:3704729 SyncActivityProfilerHandler.cpp:48] profiler_stop
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg     Self CUDA   Self CUDA %    CUDA total  CUDA time avg    # of Calls  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                    Command Buffer Full        47.47%       24.637s        47.47%       24.637s       8.827ms       0.000us         0.00%       0.000us       0.000us          2791  
+                                       cudaLaunchKernel        40.98%       21.267s        48.40%       25.117s       2.016ms       0.000us         0.00%       0.000us       0.000us         12456  
+cudaOccupancyMaxActiveBlocksPerMultiprocessorWithFla...         3.40%        1.766s         3.42%        1.773s      44.320ms       0.000us         0.00%       0.000us       0.000us            40  
+                                        cudaMemcpyAsync         3.33%        1.728s         3.50%        1.818s       1.436ms       0.000us         0.00%       0.000us       0.000us          1266  
+                                  cudaDeviceSynchronize         1.34%     696.623ms         1.34%     696.623ms     348.311ms       0.000us         0.00%       0.000us       0.000us             2  
+                                         cuLaunchKernel         1.20%     625.238ms         1.23%     640.814ms     325.617us       0.000us         0.00%       0.000us       0.000us          1968  
+                                        cudaMemsetAsync         0.69%     358.374ms         0.71%     366.696ms     250.647us       0.000us         0.00%       0.000us       0.000us          1463  
+                                               aten::mm         0.17%      86.488ms         2.38%        1.233s       1.957ms       25.312s        82.25%       25.324s      40.197ms           630  
+                                     aten::_fused_adam_         0.10%      53.251ms         0.10%      54.092ms       2.254ms       1.288ms         0.00%       1.288ms      53.646us            24  
+                                             cudaMalloc         0.09%      47.800ms         0.09%      47.800ms     975.517us       0.000us         0.00%       0.000us       0.000us            49  
+                                     aten::masked_fill_         0.08%      39.741ms         0.31%     159.585ms       3.800ms       4.382ms         0.01%       4.382ms     104.344us            42  
+                                              aten::mul         0.06%      31.079ms        15.44%        8.015s       3.752ms     201.703ms         0.66%     250.918ms     117.471us          2136  
+                               aten::linalg_vector_norm         0.06%      28.624ms         0.11%      54.786ms       9.131ms      28.830us         0.00%      28.830us       4.805us             6  
+                          aten::linalg_solve_triangular         0.05%      28.506ms         2.53%        1.314s      13.690ms        4.160s        13.52%        4.172s      43.462ms            96  
+                                            aten::copy_         0.05%      27.451ms        13.36%        6.934s       3.175ms     103.953ms         0.34%     103.953ms      47.598us          2184  
+                       Runtime Triggered Module Loading         0.04%      22.239ms         0.04%      22.239ms       2.471ms       0.000us         0.00%       0.000us       0.000us             9  
+                               Optimizer.step#Adam.step         0.04%      19.411ms         0.17%      87.754ms      14.626ms       0.000us         0.00%       1.357ms     226.233us             6  
+                                        aten::remainder         0.04%      19.366ms         0.09%      47.511ms       1.320ms      79.231us         0.00%      79.231us       2.201us            36  
+                                               aten::eq         0.04%      18.846ms         3.84%        1.990s      15.796ms       2.504ms         0.01%       2.504ms      19.875us           126  
+                                              aten::neg         0.03%      17.703ms         9.02%        4.681s      11.308ms      43.612ms         0.14%      43.643ms     105.418us           414  
+                                              aten::add         0.03%      17.691ms        14.25%        7.394s       6.419ms      36.427ms         0.12%      48.564ms      42.156us          1152  
+                                              aten::sum         0.03%      15.160ms         0.41%     210.994ms     213.125us      18.654ms         0.06%      18.654ms      18.843us           990  
+                                            aten::index         0.03%      13.748ms         0.03%      16.465ms     457.370us     130.973us         0.00%     130.973us       3.638us            36  
+                                              aten::all         0.02%      11.886ms         1.78%     925.548ms      12.855ms     155.743us         0.00%     162.751us       2.260us            72  
+                                            aten::empty         0.02%      11.179ms         0.02%      11.179ms       4.597us       0.000us         0.00%       0.000us       0.000us          2432  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 51.896s
+Self CUDA time total: 30.775s
+
+--- host<->device transfers, synchronisations and host-side copies (count per 6 iterations) ---
+  aten::copy_                                             count   2184  self CPU    27.45 ms  device   103.95 ms
+  cudaMemcpyAsync                                         count   1266  self CPU  1727.76 ms  device     0.00 ms
+  Memcpy DtoD (Device -> Device)                          count   1266  self CPU     0.00 ms  device     5.47 ms
+  aten::to                                                count    210  self CPU     0.21 ms  device     0.05 ms
+  aten::numpy_T                                           count    168  self CPU     0.23 ms  device     0.00 ms
+  aten::_to_copy                                          count     24  self CPU     0.24 ms  device     0.05 ms
+  cudaDeviceSynchronize                                   count      2  self CPU   696.62 ms  device     0.00 ms
+--- synchronising CUDA calls in 6 iterations (where they come from) ---

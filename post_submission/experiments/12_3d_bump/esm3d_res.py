@@ -90,7 +90,7 @@ class ResidualMLP3:
             W = torch.randn(dims[i + 1], dims[i], generator=g, dtype=RD)/math.sqrt(dims[i]); b = torch.zeros(dims[i + 1], dtype=RD)
             if i == len(dims) - 2: W.zero_()
             self.params += [W.to(device).requires_grad_(True), b.to(device).requires_grad_(True)]
-        self.freqs = ((2.0**torch.arange(pe, dtype=RD))*math.pi).to(device)
+        self.freqs = (2.0**torch.arange(pe, dtype=RD, device=device))*math.pi
     def n_params(self): return sum(p.numel() for p in self.params)
     def __call__(self, u):
         h = u if self.pe == 0 else torch.cat([u, torch.sin(u[..., None]*self.freqs).flatten(-2), torch.cos(u[..., None]*self.freqs).flatten(-2)], -1); L = len(self.params)//2

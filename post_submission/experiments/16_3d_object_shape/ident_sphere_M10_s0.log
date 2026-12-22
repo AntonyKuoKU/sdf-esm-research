@@ -1,0 +1,28 @@
+[     0s] device cuda, object rb3.3-2.5-1.4_0.8x0.6x0.5r0.1z20, model sphere, boundary weight 10, M 10, seed 0, stages [[100.0, 200.0], [100.0, 200.0], [300.0], [500.0]] (residual from stage 1), object sampling 0.035:0.025:0.15 (1501 sources, 4072 points), FEM ['0.1', '0.1', '0.0625', '0.0625'], start wall errors [mm] [ 71.  90. -77.  51.  51.  70.], object centre [ 37. 167. 103.] mm, start radius 0.35 m
+[     7s] stage 0 [100.0, 200.0] it   0 obj     7.724 | walls err mm [ 72.4  90.5 -75.6  49.7  50.   68.5] | beta 0.086 | object surface 112.8 mm (max 231), volume -19.5 %, centroid 201 mm
+[   109s] stage 0 [100.0, 200.0] it  20 obj   -64.164 | walls err mm [  4.8  51.  -17.5  28.6   7.8  17.4] | beta 0.111 | object surface 164.0 mm (max 304), volume +25.2 %, centroid 297 mm
+[   212s] stage 0 [100.0, 200.0] it  40 obj  -102.149 | walls err mm [-5.7 19.1 -5.9 19.9  1.1 24.7] | beta 0.072 | object surface 127.7 mm (max 237), volume +31.4 %, centroid 239 mm
+[   314s] stage 0 [100.0, 200.0] it  60 obj  -110.172 | walls err mm [-7.5  7.6 -8.5 14.9  4.9 18.3] | beta 0.053 | object surface 106.8 mm (max 206), volume +27.1 %, centroid 195 mm
+[   416s] stage 0 [100.0, 200.0] it  80 obj  -112.167 | walls err mm [-8.5  1.6 -9.  11.8  4.3 16.2] | beta 0.049 | object surface 102.1 mm (max 198), volume +26.7 %, centroid 184 mm
+[   514s] stage 0 [100.0, 200.0] it  99 obj  -112.676 | walls err mm [-7.9 -0.6 -9.  10.2  3.1 15.2] | beta 0.047 | object surface 101.1 mm (max 194), volume +27.7 %, centroid 180 mm
+[   519s] stage 1 [100.0, 200.0] it   0 obj  -112.683 | walls err mm [-6.9 -1.6 -8.   9.2  2.1 14.2] | beta 0.046 | object surface 101.2 mm (max 192), volume +28.6 %, centroid 178 mm
+[   621s] stage 1 [100.0, 200.0] it  20 obj  -110.966 | walls err mm [-6.8 -5.2 -9.1  7.9  1.3 13.1] | beta 0.044 | object surface 98.0 mm (max 185), volume +28.6 %, centroid 169 mm
+[   723s] stage 1 [100.0, 200.0] it  40 obj  -113.438 | walls err mm [-6.4 -8.5 -9.7  6.1  0.2 11.7] | beta 0.043 | object surface 95.0 mm (max 179), volume +30.0 %, centroid 157 mm
+[   825s] stage 1 [100.0, 200.0] it  60 obj  -113.576 | walls err mm [-6.2 -9.6 -9.9  5.5 -0.2 11.1] | beta 0.042 | object surface 93.9 mm (max 176), volume +30.2 %, centroid 153 mm
+[   928s] stage 1 [100.0, 200.0] it  80 obj  -113.634 | walls err mm [ -6.1 -10.   -9.9   5.2  -0.5  10.8] | beta 0.042 | object surface 93.5 mm (max 173), volume +30.4 %, centroid 151 mm
+[  1025s] stage 1 [100.0, 200.0] it  99 obj  -113.645 | walls err mm [ -6.1 -10.2 -10.    5.1  -0.6  10.7] | beta 0.042 | object surface 93.3 mm (max 172), volume +30.5 %, centroid 149 mm
+[  1044s] stage 2 [100.0, 200.0, 300.0] it   0 obj  -111.066 | walls err mm [-5.1 -9.2 -9.   4.1 -1.6  9.7] | beta 0.041 | object surface 92.2 mm (max 172), volume +29.5 %, centroid 148 mm
+[  1415s] stage 2 [100.0, 200.0, 300.0] it  20 obj  -147.369 | walls err mm [  9.8 -12.3  -9.5   6.3 -17.2   1.4] | beta 0.027 | object surface 91.3 mm (max 221), volume +44.1 %, centroid 80 mm
+[  1787s] stage 2 [100.0, 200.0, 300.0] it  40 obj  -155.721 | walls err mm [  7.7  -6.2   0.5   8.6 -10.6   7. ] | beta 0.028 | object surface 101.4 mm (max 253), volume +46.0 %, centroid 108 mm
+[  2158s] stage 2 [100.0, 200.0, 300.0] it  60 obj  -156.681 | walls err mm [  6.2  -5.8  -1.5   8.3 -10.9   5.9] | beta 0.023 | object surface 94.3 mm (max 235), volume +41.3 %, centroid 100 mm
+[  2528s] stage 2 [100.0, 200.0, 300.0] it  80 obj  -156.761 | walls err mm [  6.4  -5.2  -1.5   8.3 -11.2   5.4] | beta 0.023 | object surface 93.7 mm (max 233), volume +41.4 %, centroid 97 mm
+[  2879s] stage 2 [100.0, 200.0, 300.0] it  99 obj  -156.779 | walls err mm [  6.5  -5.2  -1.4   8.3 -11.2   5.5] | beta 0.023 | object surface 94.3 mm (max 235), volume +42.0 %, centroid 98 mm
+[  3005s] stage 3 [100.0, 200.0, 300.0, 500.0] it   0 obj  -150.313 | walls err mm [  5.5  -4.2  -2.4   7.3 -10.2   6.5] | beta 0.022 | object surface 93.9 mm (max 235), volume +41.0 %, centroid 97 mm
+[  5529s] stage 3 [100.0, 200.0, 300.0, 500.0] it  20 obj  -171.552 | walls err mm [ 8.6 -2.7 -3.  -6.  -0.4  7.2] | beta 0.045 | object surface 74.8 mm (max 190), volume +26.8 %, centroid 51 mm
+[  8055s] stage 3 [100.0, 200.0, 300.0, 500.0] it  40 obj  -173.355 | walls err mm [ 7.9 -3.9 -3.7 -3.3  1.3  8. ] | beta 0.038 | object surface 77.0 mm (max 201), volume +22.6 %, centroid 71 mm
+[ 10582s] stage 3 [100.0, 200.0, 300.0, 500.0] it  60 obj  -173.599 | walls err mm [ 7.9 -3.3 -3.6 -3.8  1.1  7.6] | beta 0.039 | object surface 77.9 mm (max 202), volume +26.0 %, centroid 67 mm
+[ 13106s] stage 3 [100.0, 200.0, 300.0, 500.0] it  80 obj  -173.640 | walls err mm [ 8.  -3.3 -3.7 -3.7  1.2  7.6] | beta 0.038 | object surface 78.3 mm (max 203), volume +26.1 %, centroid 68 mm
+[ 15506s] stage 3 [100.0, 200.0, 300.0, 500.0] it  99 obj  -173.643 | walls err mm [ 8.  -3.3 -3.7 -3.7  1.1  7.7] | beta 0.038 | object surface 78.2 mm (max 203), volume +26.1 %, centroid 68 mm
+[ 15750s] objective at the estimate -173.643, at the truth -145.162, at the true box without the object -92.595
+[ 15750s] FINAL walls rms 5.2 mm (start 69), max |beta err| 0.038 | object surface 78.2 mm (max 203), volume +26.1 %, centroid 68 mm | recon NMSE dB at [100.0, 200.0, 300.0, 500.0]: est [-30.4 -25.4 -19.8 -16.4] start [-10.6  -5.3  -3.2  -1.6] true [-34.1 -37.8 -31.5 -32.6] true box without object [-30.9 -15.1 -17.4 -13.6] | near the object: est [-25.9 -20.4 -15.5 -10.1] true [-34.  -35.6 -31.2 -31.8] without object [-21.4  -9.1 -12.2  -7.3]
+[ 15750s] IDENT SHAPE3D DONE -> ident_shape3d_rb3.3-2.5-1.4_0.8x0.6x0.5r0.1z20_sphere_M10_s0.json

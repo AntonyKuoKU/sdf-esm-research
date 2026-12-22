@@ -1,0 +1,10 @@
+[     1s] device cuda, object rb3.3-2.5-1.4_0.8x0.6x0.5r0.1z20, model nn (10177 residual parameters), data fem, boundary weight 10, M 40, seed 1, stages [[100.0, 200.0], [100.0, 200.0]] (residual from stage 1), object sampling 0.035:0.025:0.15 (1501 sources, 4072 points), FEM ['0.1', '0.1'], start wall errors [mm] [ 79.  76.  62.  62.  69. -52.], object centre [ 78. 162. -87.] mm, start radius 0.35 m
+[     8s] stage 0 [100.0, 200.0] it   0 obj   -96.628 | walls err mm [ 77.6  75.1  61.3  61.   68.5 -50.7] | beta 0.086 | object surface 101.9 mm (max 241), volume -19.5 %, centroid 198 mm
+[   112s] stage 0 [100.0, 200.0] it  20 obj  -321.349 | walls err mm [27.6 43.5 16.7  5.1  0.2 -6.4] | beta 0.059 | object surface 98.7 mm (max 223), volume +49.6 %, centroid 85 mm
+[   159s] stage 0 [100.0, 200.0] it  29 obj  -339.035 | walls err mm [30.  39.7 14.7  7.6 -3.5 -2.5] | beta 0.051 | object surface 98.6 mm (max 231), volume +49.7 %, centroid 82 mm
+[   164s] stage 1 [100.0, 200.0] it   0 obj  -340.761 | walls err mm [29.  38.7 13.7  8.6 -2.5 -1.5] | beta 0.050 | object surface 97.6 mm (max 229), volume +48.4 %, centroid 82 mm, psi in [-3, 2] mm, capped 0/1
+[   268s] stage 1 [100.0, 200.0] it  20 obj  -413.742 | walls err mm [ 0.2 -5.2 -0.5  1.  -8.3 -2.6] | beta 0.013 | object surface 84.6 mm (max 213), volume +40.0 %, centroid 68 mm, psi in [-33, 29] mm, capped 11/21
+[   315s] stage 1 [100.0, 200.0] it  29 obj  -419.818 | walls err mm [ 0.9 -4.2 -0.9  0.8 -6.6 -3.2] | beta 0.012 | object surface 79.5 mm (max 197), volume +35.6 %, centroid 63 mm, psi in [-40, 35] mm, capped 11/30
+[   324s] objective at the estimate -423.101, at the truth -385.256, at the true box without the object -232.564
+[   324s] FINAL walls rms 3.5 mm (start 67), max |beta err| 0.012 | object surface 79.5 mm (max 197), volume +35.6 %, centroid 63 mm | recon NMSE dB at [100.0, 200.0]: est [-35.7 -30.2] start [-15.9  -9.9] true [-39.1 -41.2] true box without object [-31.9 -17.1] | near the object: est [-29.2 -25.1] true [-39.4 -39.7] without object [-24.2 -12.3]
+[   325s] IDENT SHAPE3D DONE -> ident_shape3d_rb3.3-2.5-1.4_0.8x0.6x0.5r0.1z20_nn_M40_s1_cmpB.json
