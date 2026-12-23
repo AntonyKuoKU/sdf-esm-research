@@ -2,7 +2,7 @@
 # C1 queue: closed loop on the realistic rectangle, skeleton + neural residuals, M = 5 / 10 / 20 / 40 (3 parallel).
 # Run: nohup ./queue.sh > queue.log 2>&1 &
 cd "$(dirname "$0")"
-PY=/Users/antonykuo/Desktop/sdf-esm-research/.venv/bin/python
+PY=${PY:-../../../../.venv/bin/python}
 JOBS=(
   "--M 10 --tag _M10"
   "--M 40 --tag _M40"

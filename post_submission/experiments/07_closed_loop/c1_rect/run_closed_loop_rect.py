@@ -43,6 +43,8 @@ ap.add_argument("--psi_cap", type=float, default=0.005); ap.add_argument("--warm
 ap.add_argument("--model", default="nn", choices=["nn", "skel"], help="nn: skeleton + neural residuals; skel: skeleton only (rect + 2 discs, residuals off) as a reference")
 ap.add_argument("--start_err", type=float, default=0.10); ap.add_argument("--obj_err", type=float, default=0.20); ap.add_argument("--r_start", type=float, default=0.30)
 ap.add_argument("--gradcheck", type=int, default=0); ap.add_argument("--gc_h", type=float, default=1e-4); ap.add_argument("--gc_pert", type=float, default=0.02)
+ap.add_argument("--out_w", default="linear", choices=["linear", "dsig"], help="output map of the WALL residual: linear = unbounded (with the corner gate, the original runs), dsig = bump channel minus dent channel, -a_min < psi < a_max (06_identification 5-4 (h); use with --r_in 0 --r0 0.02 = no corner gate)"); ap.add_argument("--a_max", type=float, default=0.40); ap.add_argument("--a_min", type=float, default=0.20)
+ap.add_argument("--gc_pert_w", type=float, default=0.0, help="gradcheck perturbation of the wall net (0 = --gc_pert)")
 ap.add_argument("--tag", default="")
 ap.add_argument("--breakdown", default="", help="C4: path of a finished closed_loop_rect*.json; load its parameters, swap walls / beta / objects with the truth one at a time, reconstruct, write breakdown_rect{tag}.json and exit")
 args = ap.parse_args(); t00 = time.time(); log = lambda s: print(f"[{time.time()-t00:6.0f}s] {s}", flush=True)
@@ -75,7 +77,7 @@ o0 = [np.r_[c, args.r_start] for c in c0]
 # ---------------------------------------------------------------- model
 NN = args.model == "nn"
 theta = torch.tensor(th0); betas = torch.tensor(b0); objs = [torch.tensor(o) for o in o0]
-net_w = ResidualMLP(pe=args.pe_w, width=args.width, depth=args.depth, s_out=args.s_out, seed=args.seed) if NN else None
+net_w = ResidualMLP(pe=args.pe_w, width=args.width, depth=args.depth, s_out=args.s_out, seed=args.seed, out=args.out_w, a_max=args.a_max, a_min=args.a_min) if NN else None
 nets_o = [ResidualMLP(pe=args.pe_o, width=args.width, depth=args.depth, s_out=args.s_out, seed=args.seed + 10 + k) for k in range(2)] if NN else []
 nets = ([net_w] if NN else []) + nets_o; K = sum(n.n_params() for n in nets)
 nb = int(round((5.0 - 2*args.r0)/0.15)) + 1; nr = int(round((4.0 - 2*args.r0)/0.15)) + 1
@@ -199,7 +201,7 @@ if args.breakdown:
 # ---------------------------------------------------------------- optional FD gradient check at 200 Hz
 if args.gradcheck:
     for n in nets:
-        with torch.no_grad(): n.params[-2].normal_(0, args.gc_pert, generator=torch.Generator().manual_seed(7))
+        with torch.no_grad(): n.params[-2].normal_(0, args.gc_pert_w if (n is net_w and args.gc_pert_w > 0) else args.gc_pert, generator=torch.Generator().manual_seed(7))
     log(f"gradcheck: max|psi| walls / obj1 / obj2 {np.round(psi_absmax_cm(), 2)} cm")
     c_s = [cfgs[fidx[200.0]]]; p_s = [p_obs[fidx[200.0]]]; phi.frozen = {}
     J0, grads = lt.value_and_grad(phi, c_s, mics, p_s, beta_fn, obj="low", sampling="torch"); h = args.gc_h

@@ -43,7 +43,9 @@ ap.add_argument("--prior_w", type=float, default=0.10); ap.add_argument("--n_pri
 ap.add_argument("--psi_cap", type=float, default=0.005); ap.add_argument("--warmup", type=int, default=10); ap.add_argument("--w_from_stage", type=int, default=1)
 ap.add_argument("--model", default="nn", choices=["nn", "skel"]); ap.add_argument("--wedges", type=int, default=1); ap.add_argument("--fd_h", type=float, default=1e-5)
 ap.add_argument("--start_err", type=float, default=0.10); ap.add_argument("--obj_err", type=float, default=0.20); ap.add_argument("--r_start", type=float, default=0.30)
-ap.add_argument("--gradcheck", type=int, default=0); ap.add_argument("--gc_h", type=float, default=1e-4); ap.add_argument("--gc_pert", type=float, default=0.005)
+ap.add_argument("--gradcheck", type=int, default=0); ap.add_argument("--gc_h", type=float, default=1e-4); ap.add_argument("--gc_pert", type=float, default=0.005); ap.add_argument("--gc_pert_w", type=float, default=0.0, help="gradcheck perturbation of the wall net (0 = --gc_pert); dsig starts saturated and needs ~0.1 for a residual of some mm")
+ap.add_argument("--out_w", default="linear", choices=["linear", "dsig"], help="output map of the WALL residual (lib/nnres.ResidualMLP): linear = unbounded (with the corner gate, the original runs), dsig = bump channel minus dent channel, -a_min < psi < a_max (06_identification 5-4 (h); use with --r_in 0 --r0 0.02 = no corner gate)"); ap.add_argument("--a_max", type=float, default=0.40); ap.add_argument("--a_min", type=float, default=0.20)
+ap.add_argument("--r0_c", type=float, default=-1.0, help="gate radius at the RE-ENTRANT corner (-1 = --r0); with --r_in_c: keep the dead zone only where the wedge basis needs an exact wedge"); ap.add_argument("--r_in_c", type=float, default=-1.0)
 ap.add_argument("--tag", default="")
 args = ap.parse_args(); t00 = time.time(); log = lambda s: print(f"[{time.time()-t00:6.0f}s] {s}", flush=True)
 HERE = Path(__file__).resolve().parent; JF = HERE/f"closed_loop_lroom{args.tag}.json"
@@ -74,7 +76,7 @@ o0 = [np.r_[c, args.r_start] for c in c0]
 # ---------------------------------------------------------------- model
 NN = args.model == "nn"
 theta = torch.tensor(th0); betas = torch.tensor(b0); objs = [torch.tensor(o) for o in o0]
-net_w = ResidualMLP(pe=args.pe_w, width=args.width, depth=args.depth, s_out=args.s_out, seed=args.seed) if NN else None
+net_w = ResidualMLP(pe=args.pe_w, width=args.width, depth=args.depth, s_out=args.s_out, seed=args.seed, out=args.out_w, a_max=args.a_max, a_min=args.a_min) if NN else None
 nets_o = [ResidualMLP(pe=args.pe_o, width=args.width, depth=args.depth, s_out=args.s_out, seed=args.seed + 10 + k) for k in range(2)] if NN else []
 nets = ([net_w] if NN else []) + nets_o; K = sum(n.n_params() for n in nets)
 def room_sdf_t(p, th): return torch.minimum(box_sdf_t(p, th[0], th[1], th[2], th[5]), box_sdf_t(p, th[0], th[1], th[4], th[3]))
@@ -92,7 +94,11 @@ def wall_cap_pts():   # dense points along the 6 skeleton walls (outside the gat
     return torch.cat(out, 0)
 _ad = torch.linspace(0, 2*np.pi, 4*args.n_prior_o + 1)[:-1]
 U_CAP = torch.cat([rr*torch.stack([torch.cos(_ad), torch.sin(_ad)], 1) for rr in (0.8, 1.0, 1.2)], 0)
-def psi_w(p): return corner_gate(p, corners_t(), args.r0, args.r_in)*net_w(frame(p))
+R0C, RINC = (args.r0 if args.r0_c < 0 else args.r0_c), (args.r_in if args.r_in_c < 0 else args.r_in_c)
+def psi_w(p):
+    V = corners_t(); g = corner_gate(p, V, args.r0, args.r_in)
+    if (R0C, RINC) != (args.r0, args.r_in): g = corner_gate(p, V[[0, 1, 2, 4, 5]], args.r0, args.r_in)*corner_gate(p, V[3:4], R0C, RINC)
+    return g*net_w(frame(p))
 def psi_o(k, p):
     o = objs[k]; d = p - o[:2]; r = torch.sqrt((d**2).sum(-1) + 1e-14)
     return smootherstep((r/o[2] - args.g_in)/(args.g_out - args.g_in))*nets_o[k](d/o[2])
@@ -190,7 +196,7 @@ def recon_nmse(R):
 # ---------------------------------------------------------------- optional gradient check at 200 Hz: mixed gradient vs FD of the full (wedge) objective
 if args.gradcheck:
     for n in nets:
-        with torch.no_grad(): n.params[-2].normal_(0, args.gc_pert, generator=torch.Generator().manual_seed(7))
+        with torch.no_grad(): n.params[-2].normal_(0, args.gc_pert_w if (n is net_w and args.gc_pert_w > 0) else args.gc_pert, generator=torch.Generator().manual_seed(7))
     log(f"gradcheck: max|psi| walls / obj1 / obj2 {np.round(psi_absmax_cm(), 2)} cm")
     c_s = [cfgs[fidx[200.0]]]; p_s = [p_obs[fidx[200.0]]]
     J0, grads = value_and_grad(c_s, p_s, True); h = args.gc_h

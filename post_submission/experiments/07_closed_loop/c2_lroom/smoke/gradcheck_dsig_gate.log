@@ -1,0 +1,24 @@
+[    15s] truth real_lroom objs [['disc', [1.0, 4.6, 0.3]], ['rbox', [2.9, 1.1, 0.35, 0.25]]], model nn, wedges 1, stages [[100.0, 200.0], [100.0, 200.0], [300.0], [500.0], [700.0, 1000.0]], eval [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0, 1250.0, 1500.0], M 10, FEM ready
+[    15s] model nn: skeleton 24 params + residuals 29380 weights (walls pe 6 on the bounding-box frame, objects pe 4, 64 x 3); start walls [-66.  76. -59. -95.  58. -91.] mm, centres [182, 181] mm off, r0 0.3
+[    15s] gradcheck: max|psi| walls / obj1 / obj2 [1.48 0.36 0.49] cm
+[    69s] gradcheck x0             mixed -5.743651e+01 FD -5.743247e+01 ratio 1.0001
+[    76s] gradcheck y0             mixed +4.951519e+01 FD +4.949822e+01 ratio 1.0003
+[    82s] gradcheck x1             mixed -1.090446e+01 FD -1.090437e+01 ratio 1.0000
+[    89s] gradcheck y1             mixed -6.989056e+00 FD -6.979714e+00 ratio 1.0013
+[    96s] gradcheck cx             mixed -6.194975e-01 FD -6.124888e-01 ratio 1.0114
+[   103s] gradcheck cy             mixed -2.307917e+01 FD -2.266485e+01 ratio 1.0183
+[   110s] gradcheck beta0 re       mixed -9.071711e+00 FD -9.071710e+00 ratio 1.0000
+[   116s] gradcheck beta3 im       mixed -8.907871e-01 FD -8.907872e-01 ratio 1.0000
+[   123s] gradcheck obj1 cx        mixed +3.824610e+00 FD +3.835324e+00 ratio 0.9972
+[   131s] gradcheck obj1 r0        mixed -7.952568e+00 FD -7.941126e+00 ratio 1.0014
+[   138s] gradcheck obj2 cy        mixed -1.768706e-01 FD -1.703398e-01 ratio 1.0383
+[   145s] gradcheck net0 W0[0,0]   mixed +1.772524e-03 FD +1.771318e-03 ratio 1.0007
+[   152s] gradcheck net0 Wlast[3]  mixed -1.095944e-01 FD -1.101075e-01 ratio 0.9953
+[   159s] gradcheck net0 blast     mixed -5.865842e-01 FD -5.860484e-01 ratio 1.0009
+[   166s] gradcheck net1 W0[0,0]   mixed +6.524964e-03 FD +6.523454e-03 ratio 1.0002
+[   174s] gradcheck net1 Wlast[3]  mixed -1.663934e+00 FD -1.663752e+00 ratio 1.0001
+[   181s] gradcheck net1 blast     mixed +5.510768e-01 FD +5.533009e-01 ratio 0.9960
+[   188s] gradcheck net2 W0[0,0]   mixed -1.266160e-03 FD -1.266148e-03 ratio 1.0000
+[   196s] gradcheck net2 Wlast[3]  mixed +9.889665e-01 FD +9.889512e-01 ratio 1.0000
+[   204s] gradcheck net2 blast     mixed +7.754728e-01 FD +7.755444e-01 ratio 0.9999
+[   204s] GRADCHECK DONE
