@@ -8,11 +8,12 @@ from corner_basis import solve_esm_aug, corner_bases_from_sdf
 
 class Context:
     """Everything evaluate() needs for one room: true SDF/geometry, cfg, FEM fields on the grid."""
-    def __init__(self, sdf_true, geo_true, cfg, fem, true_corners=(), zones=None):
+    def __init__(self, sdf_true, geo_true, cfg, fem, true_corners=(), zones=None, eval_margin=0.0):
         self.sdf_true, self.geo_true, self.cfg, self.fem = sdf_true, geo_true, cfg, fem
         self.true_corners = list(true_corners); self.zones = zones or {}
         self.src = np.array([cfg.src])
         pts, _, inside = geo_true.eval_grid(0.04); self.pin = pts[inside]
+        if eval_margin > 0: self.pin = self.pin[sdf_true(self.pin) < -eval_margin]   # drop grid points on the wall itself (they can fall outside the FEM mesh)
         self.p_refl_gt = fem.reflected(self.pin)
         self.p_gt = cfg.beta_true*b.G(self.pin, self.src, cfg.k)[:, 0] + self.p_refl_gt
         self.mask = np.linalg.norm(self.pin - self.src[0], axis=1) > cfg.mask_radius
