@@ -1,0 +1,53 @@
+15:28 start M10 s0 _wob10s1 on GPU 6
+--- moved to another server 15:53
+15:54 start M10 s0 _wob10s1 on GPU 0
+15:54 start M40 s0 _wob10s1 on GPU 1
+15:54 start M10 s2 _wob10s1 on GPU 2
+--- restarted with four lanes 15:58
+15:59 start M10_s0_f500_w10_wob10s1 on GPU 0
+15:59 start M10_s2_f500_w10_wob10s1 on GPU 1
+15:59 start M20_s0_f500_w10_wob10s1 on GPU 2
+15:59 start M40_s0_f500_w10_wob10s1 on GPU 3
+17:58 done M10_s2_f500_w10_wob10s1
+17:59 done M20_s0_f500_w10_wob10s1
+17:59 done M40_s0_f500_w10_wob10s1
+17:59 start M5_s0_f500_w10_wob10s1 on GPU 1
+17:59 done M10_s0_f500_w10_wob10s1
+18:00 start M10_s0_f500_w10_wob10s2 on GPU 2
+18:00 start M10_s1_f500_w10_wob10s2 on GPU 3
+18:00 start M10_s2_f500_w10_wob10s2 on GPU 0
+19:59 done M5_s0_f500_w10_wob10s1
+20:00 done M10_s0_f500_w10_wob10s2
+20:00 start M20_s0_f500_w10_wob10s2 on GPU 1
+20:00 done M10_s1_f500_w10_wob10s2
+20:01 start M40_s0_f500_w10_wob10s2 on GPU 2
+20:01 start M5_s0_f500_w10_wob10s2 on GPU 3
+20:01 done M10_s2_f500_w10_wob10s2
+20:02 start M10_s0_f500_w10_wob5s0 on GPU 0
+21:59 done M20_s0_f500_w10_wob10s2
+22:00 start M10_s1_f500_w10_wob5s0 on GPU 1
+22:01 done M40_s0_f500_w10_wob10s2
+22:01 done M5_s0_f500_w10_wob10s2
+22:02 start M10_s2_f500_w10_wob5s0 on GPU 2
+22:02 start M20_s0_f500_w10_wob5s0 on GPU 3
+22:03 done M10_s0_f500_w10_wob5s0
+22:04 start M40_s0_f500_w10_wob5s0 on GPU 0
+00:00 done M10_s1_f500_w10_wob5s0
+00:01 done M10_s2_f500_w10_wob5s0
+00:01 start M5_s0_f500_w10_wob5s0 on GPU 1
+00:02 start M10_s0_f500_w10_wob20s0 on GPU 2
+00:02 done M20_s0_f500_w10_wob5s0
+00:03 start M10_s1_f500_w10_wob20s0 on GPU 3
+00:04 done M40_s0_f500_w10_wob5s0
+00:05 start M10_s2_f500_w10_wob20s0 on GPU 0
+02:01 done M10_s0_f500_w10_wob20s0
+02:01 done M5_s0_f500_w10_wob5s0
+02:02 start M20_s0_f500_w10_wob20s0 on GPU 2
+02:02 start M40_s0_f500_w10_wob20s0 on GPU 1
+02:04 done M10_s1_f500_w10_wob20s0
+02:05 done M10_s2_f500_w10_wob20s0
+02:05 start M5_s0_f500_w10_wob20s0 on GPU 3
+04:01 done M20_s0_f500_w10_wob20s0
+04:02 done M40_s0_f500_w10_wob20s0
+04:05 done M5_s0_f500_w10_wob20s0
+04:05 lanes on GPUs 0 1 2 3 finished: 24 of 24 results

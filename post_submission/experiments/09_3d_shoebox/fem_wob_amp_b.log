@@ -1,0 +1,16 @@
+wall wobble +-10 mm (seed 2): mean inward displacement per face [mm] [ 0.13 -0.53  0.49  0.1   0.21 -0.72], rms [2.79 2.33 2.56 2.82 2.91 2.67]; tet volume ratio 0.993..1.008
+mesh h 0.1: 360000 tets, 499041 dofs; assembly 10 s, probes (200 mic candidates, 7493 evaluation points) 2 s
+[100 Hz] mumps: solved in 58 s, residual 2.0e-13, |p_refl| rms at mics 5.064e-02 -> fem_box_f100_h0.1_wob10s2.npz
+[200 Hz] mumps: solved in 57 s, residual 1.2e-13, |p_refl| rms at mics 5.221e-02 -> fem_box_f200_h0.1_wob10s2.npz
+wall wobble +-10 mm (seed 2): mean inward displacement per face [mm] [ 0.13 -0.53  0.49  0.1   0.21 -0.72], rms [2.79 2.33 2.56 2.82 2.91 2.67]; tet volume ratio 0.993..1.008
+mesh h 0.0625: 1474560 tets, 2014593 dofs; assembly 42 s, probes (200 mic candidates, 7493 evaluation points) 121 s
+[300 Hz] mumps: solved in 736 s, residual 1.6e-13, |p_refl| rms at mics 5.374e-02 -> fem_box_f300_h0.0625_wob10s2.npz
+[500 Hz] mumps: solved in 751 s, residual 9.0e-14, |p_refl| rms at mics 5.076e-02 -> fem_box_f500_h0.0625_wob10s2.npz
+wall wobble +-20 mm (seed 0): mean inward displacement per face [mm] [ 0.17  0.18  1.39 -0.84  1.76  1.42], rms [6.1  5.13 5.02 5.06 5.79 5.44]; tet volume ratio 0.980..1.020
+mesh h 0.1: 360000 tets, 499041 dofs; assembly 10 s, probes (200 mic candidates, 7493 evaluation points) 2 s
+[100 Hz] mumps: solved in 57 s, residual 2.0e-13, |p_refl| rms at mics 5.055e-02 -> fem_box_f100_h0.1_wob20s0.npz
+[200 Hz] mumps: solved in 61 s, residual 1.2e-13, |p_refl| rms at mics 5.239e-02 -> fem_box_f200_h0.1_wob20s0.npz
+wall wobble +-20 mm (seed 0): mean inward displacement per face [mm] [ 0.17  0.18  1.39 -0.84  1.76  1.42], rms [6.1  5.13 5.02 5.06 5.79 5.44]; tet volume ratio 0.978..1.022
+mesh h 0.0625: 1474560 tets, 2014593 dofs; assembly 45 s, probes (200 mic candidates, 7493 evaluation points) 170 s
+[300 Hz] mumps: solved in 748 s, residual 1.6e-13, |p_refl| rms at mics 5.404e-02 -> fem_box_f300_h0.0625_wob20s0.npz
+[500 Hz] mumps: solved in 757 s, residual 9.0e-14, |p_refl| rms at mics 5.103e-02 -> fem_box_f500_h0.0625_wob20s0.npz
