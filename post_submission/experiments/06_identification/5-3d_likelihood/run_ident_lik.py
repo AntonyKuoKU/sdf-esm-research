@@ -31,6 +31,8 @@ ap.add_argument("--seeds", type=int, default=3); ap.add_argument("--first_seed",
 ap.add_argument("--stages", default="100,200;300,500;700,1000"); ap.add_argument("--cumulative", type=int, default=1)
 ap.add_argument("--iters_per", type=int, default=100); ap.add_argument("--lr_th", type=float, default=0.01); ap.add_argument("--lr_b", type=float, default=0.01)
 ap.add_argument("--start_err", type=float, default=0.10); ap.add_argument("--tag", default="")
+ap.add_argument("--start_keep", type=float, default=0.0, help="> 0: clip the start walls so that every microphone and the source lie inside the start room by this margin [m] (their positions are known; needed for start errors above the microphone margin of 0.4 m)")
+ap.add_argument("--lr_th0", type=float, default=0.0, help="> 0: wall step size of the FIRST stage only (a rough start needs larger steps at the lowest frequency); the later stages keep --lr_th")
 ap.add_argument("--obj", default="low", choices=["low", "lowk", "mix", "ls", "high"]); ap.add_argument("--split", type=float, default=600.0)
 ap.add_argument("--objs", default="", help="';'-separated objective per stage (overrides --obj), e.g. 'high;low' = dephased band energy first, then coherent")
 ap.add_argument("--fd_h", type=float, default=1e-5); ap.add_argument("--grad", default="torch", choices=["torch", "fd"], help="torch: autograd (likelihood_torch.value_and_grad, samples by FD); fd: forward differences of the objective in every parameter"); ap.add_argument("--guard", type=int, default=0, help="1: reject steps that raise the objective and halve the lr")
@@ -97,6 +99,8 @@ for seed in range(args.first_seed, args.seeds):
         p_mic = cfg.beta_true*b.G(mics, src, cfg.k)[:, 0] + fem.reflected(mics); ns = np.sqrt(np.mean(np.abs(p_mic)**2))*10**(-args.snr/20)
         p_obs[i] = p_mic + ns/np.sqrt(2)*(rng.standard_normal(args.M) + 1j*rng.standard_normal(args.M))
     th0 = TH_TRUE + args.start_err*rng.choice([-1, 1], 4)*rng.uniform(0.5, 1.0, 4); b0 = np.tile([0.03, 0.0], (4, 1))
+    if args.start_keep > 0:
+        P = np.vstack([mics, src]); th0[:2] = np.minimum(th0[:2], P.min(0) - args.start_keep); th0[2:] = np.maximum(th0[2:], P.max(0) + args.start_keep)
     theta = torch.tensor(th0, requires_grad=False); betas = torch.tensor(b0, requires_grad=False)
     phi_fn, beta_fn, params = rect_robin_model(theta, betas); phi = TorchPhi(phi_fn, params, T["bbox"]); phi.z_split = False; phi.corner_min_turn = 45.0; phi.geom_params = [0]
     hist = []; stage_out = []; t0 = time.time(); used = []
@@ -104,7 +108,7 @@ for seed in range(args.first_seed, args.seeds):
         used = sorted(set(used) | set(band)) if args.cumulative else list(band)
         sel = [fidx[f] for f in used]; c_s = [cfgs_id[i] for i in sel]; p_s = [p_obs[i] for i in sel]
         phi.frozen = {}
-        opt = torch.optim.Adam([dict(params=[theta], lr=args.lr_th), dict(params=[betas], lr=args.lr_b)])
+        opt = torch.optim.Adam([dict(params=[theta], lr=args.lr_th0 if (s == 0 and args.lr_th0 > 0) else args.lr_th), dict(params=[betas], lr=args.lr_b)])
         sched = torch.optim.lr_scheduler.StepLR(opt, step_size=max(1, args.iters_per//3), gamma=0.3); n_rej = 0
         for it in range(args.iters_per):
             try:
@@ -131,10 +135,13 @@ for seed in range(args.first_seed, args.seeds):
         stage_out.append(dict(stage=s, freqs=used, objective=OBJS[s], obj=hist[-1]["J"], n_rejected=n_rej, **summ(th, be)))
         log(f"seed {seed} stage {s} END: wall rms {stage_out[-1]['wall_rms_mm']:.1f} mm, |beta err| {np.round(stage_out[-1]['beta_err'], 3)}")
     th = theta.detach().numpy(); be = betas.detach().numpy()
-    R_est = est_room(th, be); R_tape = make_rect(amp=0.0, objs=False, betas=False); R_start = est_room(th0, b0)
-    rec = {name: [recon_nmse(R, ctx, mics, p_obs[i]) for ctx, i in zip(ctxs, ev)] for name, R in (("est", R_est), ("start", R_start), ("tape", R_tape), ("true", T))}
+    def room_or_none(th_, b_, what):   # a failed identification can put a wall next to the source: no reconstruction then (recorded as null)
+        try: return est_room(th_, b_)
+        except AssertionError as e: log(f"seed {seed}: no reconstruction for the {what} room ({e})"); return None
+    R_est = room_or_none(th, be, "estimated"); R_tape = make_rect(amp=0.0, objs=False, betas=False); R_start = room_or_none(th0, b0, "start")
+    rec = {name: ([recon_nmse(R, ctx, mics, p_obs[i]) for ctx, i in zip(ctxs, ev)] if R is not None else [None]*len(ev)) for name, R in (("est", R_est), ("start", R_start), ("tape", R_tape), ("true", T))}
     run = dict(seed=seed, theta0=th0.tolist(), theta=th.tolist(), beta_true=B_TRUE.tolist(), **summ(th, be), stages=stage_out, hist=hist, recon_dB=rec, eval_freqs=EVAL, t_s=time.time() - t0)
     res["runs"].append(run); JF.write_text(json.dumps(res, indent=1) + "\n")
     log(f"seed {seed} DONE: wall err mm {np.round(run['wall_err_mm'], 1)} (start {np.round(1e3*(th0 - TH_TRUE), 0)}), |beta err| {np.round(run['beta_err'], 3)}; "
-        f"recon dB per f: est {np.round(rec['est'], 1)} start {np.round(rec['start'], 1)} tape {np.round(rec['tape'], 1)} true {np.round(rec['true'], 1)}")
+        f"recon dB per f: est {rec['est'] if R_est is None else np.round(rec['est'], 1)} start {rec['start'] if R_start is None else np.round(rec['start'], 1)} tape {np.round(rec['tape'], 1)} true {np.round(rec['true'], 1)}")
 log("IDENT LIK DONE")

@@ -1,0 +1,173 @@
+[     5s] truth real_rect, wall wobble +-10 mm (shape 0), w_bc 1, M 10, obj low / , stages [[100.0], [100.0, 200.0], [300.0, 500.0], [700.0, 1000.0]], freqs [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0], FEM ready
+~/Desktop/sdf-esm-research/post_submission/lib/geometry_sdf_proj.py:165: RuntimeWarning: invalid value encountered in divide
+  ti /= np.linalg.norm(ti, axis=1, keepdims=True); to /= np.linalg.norm(to, axis=1, keepdims=True)
+~/Desktop/sdf-esm-research/post_submission/lib/geometry_sdf.py:151: RuntimeWarning: invalid value encountered in divide
+  ti /= np.linalg.norm(ti); to /= np.linalg.norm(to)
+[     7s] seed 0 stage 0 [100.0] it   0 obj      27.91 rej   0 | walls err mm [-557.6 -686.1 -558.7  841. ] | beta 0.030+0.000j 0.040+0.010j 0.030+0.000j 0.020-0.010j (2s)
+[    18s] seed 0 stage 0 [100.0] it  20 obj      27.66 rej   0 | walls err mm [-185.8 -686.1 -337.1  841. ] | beta 0.030+0.000j 0.238+0.187j 0.030+0.000j 0.103-0.037j (12s)
+[    29s] seed 0 stage 0 [100.0] it  40 obj      33.15 rej   0 | walls err mm [-537.4 -686.1 -501.1  841. ] | beta 0.030+0.000j 0.332+0.239j 0.030+0.000j 0.158+0.036j (24s)
+[    35s] seed 0 stage 0 [100.0] it  60 obj      23.15 rej   0 | walls err mm [-589.7 -686.1 -469.2  841. ] | beta 0.030+0.000j 0.357+0.256j 0.030+0.000j 0.169+0.037j (30s)
+[    40s] seed 0 stage 0 [100.0] it  80 obj      23.11 rej   0 | walls err mm [-594.4 -686.1 -466.4  841. ] | beta 0.030+0.000j 0.366+0.265j 0.030+0.000j 0.170+0.037j (35s)
+[    45s] seed 0 stage 0 [100.0] it  99 obj      23.10 rej   0 | walls err mm [-594.7 -686.1 -466.2  841. ] | beta 0.030+0.000j 0.371+0.270j 0.030+0.000j 0.170+0.037j (40s)
+[    45s] seed 0 stage 0 END: wall rms 661.3 mm, |beta err| [0.02  0.417 0.086 0.152]
+[    46s] seed 0 stage 1 [100.0, 200.0] it   0 obj      45.73 rej   0 | walls err mm [-594.7 -686.1 -466.2  841. ] | beta 0.030+0.000j 0.381+0.280j 0.030+0.000j 0.170+0.037j (41s)
+[    56s] seed 0 stage 1 [100.0, 200.0] it  20 obj      52.96 rej   0 | walls err mm [-594.7 -686.1 -633.7  841. ] | beta 0.030+0.000j 0.571+0.478j 0.030+0.000j 0.170+0.037j (51s)
+[    66s] seed 0 stage 1 [100.0, 200.0] it  40 obj      52.22 rej   0 | walls err mm [-594.7 -686.1 -665.6  841. ] | beta 0.030+0.000j 0.680+0.609j 0.030+0.000j 0.170+0.037j (61s)
+[    76s] seed 0 stage 1 [100.0, 200.0] it  60 obj      51.99 rej   0 | walls err mm [-594.7 -686.1 -664.2  841. ] | beta 0.030+0.000j 0.717+0.657j 0.030+0.000j 0.170+0.037j (71s)
+[    87s] seed 0 stage 1 [100.0, 200.0] it  80 obj      51.84 rej   0 | walls err mm [-594.7 -686.1 -656.4  841. ] | beta 0.030+0.000j 0.735+0.680j 0.030+0.000j 0.170+0.037j (81s)
+[    96s] seed 0 stage 1 [100.0, 200.0] it  99 obj      51.75 rej   0 | walls err mm [-594.7 -686.1 -652.   841. ] | beta 0.030+0.000j 0.745+0.693j 0.030+0.000j 0.170+0.037j (91s)
+[    96s] seed 0 stage 1 END: wall rms 699.4 mm, |beta err| [0.02  0.976 0.086 0.152]
+[    97s] seed 0 stage 2 [100.0, 200.0, 300.0, 500.0] it   0 obj      78.12 rej   0 | walls err mm [-594.7 -686.1 -642.   841. ] | beta 0.030+0.000j 0.755+0.703j 0.030+0.000j 0.170+0.037j (92s)
+[   118s] seed 0 stage 2 [100.0, 200.0, 300.0, 500.0] it  20 obj      89.54 rej   0 | walls err mm [-594.7 -686.1 -601.8  841. ] | beta 0.030+0.000j 0.946+0.902j 0.030+0.000j 0.170+0.037j (113s)
+[   139s] seed 0 stage 2 [100.0, 200.0, 300.0, 500.0] it  40 obj      88.63 rej   0 | walls err mm [-594.7 -686.1 -593.7  841. ] | beta 0.030+0.000j 1.087+1.041j 0.030+0.000j 0.170+0.037j (133s)
+[   159s] seed 0 stage 2 [100.0, 200.0, 300.0, 500.0] it  60 obj      88.31 rej   0 | walls err mm [-594.7 -686.1 -588.9  841. ] | beta 0.030+0.000j 1.145+1.096j 0.030+0.000j 0.170+0.037j (154s)
+[   180s] seed 0 stage 2 [100.0, 200.0, 300.0, 500.0] it  80 obj      88.15 rej   0 | walls err mm [-594.7 -686.1 -587.2  841. ] | beta 0.030+0.000j 1.172+1.121j 0.030+0.000j 0.170+0.037j (175s)
+[   200s] seed 0 stage 2 [100.0, 200.0, 300.0, 500.0] it  99 obj      88.07 rej   0 | walls err mm [-594.7 -686.1 -586.3  841. ] | beta 0.030+0.000j 1.188+1.136j 0.030+0.000j 0.170+0.037j (195s)
+[   200s] seed 0 stage 2 END: wall rms 684.7 mm, |beta err| [0.02  1.602 0.086 0.152]
+[   202s] seed 0 stage 3 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it   0 obj     107.65 rej   0 | walls err mm [-594.7 -686.1 -576.3  841. ] | beta 0.030+0.000j 1.198+1.146j 0.030+0.000j 0.170+0.037j (197s)
+[   240s] seed 0 stage 3 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  20 obj     119.49 rej   0 | walls err mm [-594.7 -686.1 -624.   841. ] | beta 0.030+0.000j 1.368+1.333j 0.030+0.000j 0.170+0.037j (234s)
+[   278s] seed 0 stage 3 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  40 obj     119.74 rej   0 | walls err mm [-594.7 -686.1 -628.8  841. ] | beta 0.030+0.000j 1.450+1.438j 0.030+0.000j 0.170+0.037j (272s)
+[   317s] seed 0 stage 3 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  60 obj     119.65 rej   0 | walls err mm [-594.7 -686.1 -628.4  841. ] | beta 0.030+0.000j 1.478+1.474j 0.030+0.000j 0.170+0.037j (311s)
+[   357s] seed 0 stage 3 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  80 obj     119.59 rej   0 | walls err mm [-594.7 -686.1 -628.1  841. ] | beta 0.030+0.000j 1.492+1.492j 0.030+0.000j 0.170+0.037j (352s)
+[   397s] seed 0 stage 3 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  99 obj     119.55 rej   0 | walls err mm [-594.7 -686.1 -627.8  841. ] | beta 0.030+0.000j 1.500+1.503j 0.030+0.000j 0.170+0.037j (392s)
+[   397s] seed 0 stage 3 END: wall rms 693.9 mm, |beta err| [0.02  2.081 0.086 0.152]
+[   560s] seed 0 DONE: wall err mm [-594.7 -686.1 -627.8  841. ] (start [-558. -686. -559.  841.]), |beta err| [0.02  2.081 0.086 0.152]; recon dB per f: est [-1.7 -2.3  0.  -0.7 -1.6 -3.6] start [-0.7 -0.8 -1.  -0.4 -0.8 -3.5] tape [-24.7 -19.7 -13.5 -16.3 -15.  -16.1] true [-33.4 -39.  -31.4 -38.6 -38.1 -41. ]
+[   561s] seed 1 stage 0 [100.0] it   0 obj      44.80 rej   0 | walls err mm [ 225.7 -615.2  707.   951.4] | beta 0.020-0.010j 0.030+0.000j 0.030+0.000j 0.040-0.010j (1s)
+[   568s] seed 1 stage 0 [100.0] it  20 obj      28.12 rej   0 | walls err mm [    4.2 -1260.5   707.    951.4] | beta 0.000-0.054j 0.030+0.000j 0.030+0.000j 0.000-0.170j (8s)
+[   575s] seed 1 stage 0 [100.0] it  40 obj      25.95 rej   0 | walls err mm [  133.7 -1329.3   707.    951.4] | beta 0.000-0.058j 0.030+0.000j 0.030+0.000j 0.000-0.301j (15s)
+[   582s] seed 1 stage 0 [100.0] it  60 obj      31.55 rej   0 | walls err mm [  -85.2 -1333.    707.    951.4] | beta 0.000-0.059j 0.030+0.000j 0.030+0.000j 0.000-0.334j (22s)
+[   590s] seed 1 stage 0 [100.0] it  80 obj      32.57 rej   0 | walls err mm [ -115.6 -1333.3   707.    951.4] | beta 0.000-0.059j 0.030+0.000j 0.030+0.000j 0.000-0.312j (30s)
+[   596s] seed 1 stage 0 [100.0] it  99 obj      32.04 rej   0 | walls err mm [ -108.2 -1333.4   707.    951.4] | beta 0.000-0.059j 0.030+0.000j 0.030+0.000j 0.000-0.295j (36s)
+[   596s] seed 1 stage 0 END: wall rms 893.7 mm, |beta err| [0.059 0.03  0.086 0.305]
+[   597s] seed 1 stage 1 [100.0, 200.0] it   0 obj      40.83 rej   0 | walls err mm [ -108.2 -1333.4   707.    951.4] | beta 0.000-0.059j 0.030+0.000j 0.030+0.000j 0.000-0.285j (37s)
+[   609s] seed 1 stage 1 [100.0, 200.0] it  20 obj      47.52 rej   0 | walls err mm [  -71.9 -1333.4   707.    951.4] | beta 0.000-0.059j 0.030+0.000j 0.030+0.000j 0.000-0.123j (49s)
+[   620s] seed 1 stage 1 [100.0, 200.0] it  40 obj      47.52 rej   0 | walls err mm [  -99.7 -1333.4   707.    951.4] | beta 0.000-0.059j 0.030+0.000j 0.030+0.000j 0.000-0.021j (60s)
+[   632s] seed 1 stage 1 [100.0, 200.0] it  60 obj      48.45 rej   0 | walls err mm [ -100.4 -1333.4   707.    951.4] | beta 0.000-0.059j 0.030+0.000j 0.030+0.000j 0.000+0.014j (72s)
+[   643s] seed 1 stage 1 [100.0, 200.0] it  80 obj      47.43 rej   0 | walls err mm [  -93.1 -1333.4   707.    951.4] | beta 0.000-0.059j 0.030+0.000j 0.030+0.000j 0.000+0.025j (83s)
+[   654s] seed 1 stage 1 [100.0, 200.0] it  99 obj      47.42 rej   0 | walls err mm [  -92.6 -1333.4   707.    951.4] | beta 0.000-0.059j 0.030+0.000j 0.030+0.000j 0.000+0.028j (94s)
+[   654s] seed 1 stage 1 END: wall rms 893.2 mm, |beta err| [0.059 0.03  0.086 0.027]
+[   655s] seed 1 stage 2 [100.0, 200.0, 300.0, 500.0] it   0 obj      76.38 rej   0 | walls err mm [  -82.6 -1333.4   707.    951.4] | beta 0.000-0.059j 0.030+0.000j 0.030+0.000j 0.000+0.038j (95s)
+[   678s] seed 1 stage 2 [100.0, 200.0, 300.0, 500.0] it  20 obj      87.23 rej   0 | walls err mm [  -59.7 -1333.4   707.    951.4] | beta 0.000-0.059j 0.030+0.000j 0.030+0.000j 0.000+0.128j (118s)
+[   701s] seed 1 stage 2 [100.0, 200.0, 300.0, 500.0] it  40 obj      87.27 rej   0 | walls err mm [  -44.9 -1333.4   707.    951.4] | beta 0.000-0.059j 0.030+0.000j 0.030+0.000j 0.000+0.202j (141s)
+[   723s] seed 1 stage 2 [100.0, 200.0, 300.0, 500.0] it  60 obj      87.28 rej   0 | walls err mm [  -44.2 -1333.4   707.    951.4] | beta 0.000-0.059j 0.030+0.000j 0.030+0.000j 0.000+0.201j (163s)
+[   746s] seed 1 stage 2 [100.0, 200.0, 300.0, 500.0] it  80 obj      87.31 rej   0 | walls err mm [  -43.2 -1333.4   707.    951.4] | beta 0.000-0.059j 0.030+0.000j 0.030+0.000j 0.000+0.195j (186s)
+[   767s] seed 1 stage 2 [100.0, 200.0, 300.0, 500.0] it  99 obj      87.30 rej   0 | walls err mm [  -43.5 -1333.4   707.    951.4] | beta 0.000-0.059j 0.030+0.000j 0.030+0.000j 0.000+0.191j (207s)
+[   767s] seed 1 stage 2 END: wall rms 892.3 mm, |beta err| [0.059 0.03  0.086 0.182]
+[   770s] seed 1 stage 3 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it   0 obj     113.38 rej   0 | walls err mm [  -33.5 -1333.4   707.    951.4] | beta 0.000-0.059j 0.030+0.000j 0.030+0.000j 0.010+0.201j (210s)
+[   811s] seed 1 stage 3 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  20 obj     124.57 rej   0 | walls err mm [   27.6 -1333.4   707.    951.4] | beta 0.000-0.059j 0.030+0.000j 0.030+0.000j 0.156+0.207j (251s)
+[   854s] seed 1 stage 3 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  40 obj     125.12 rej   0 | walls err mm [   41.9 -1333.4   707.    951.4] | beta 0.000-0.059j 0.030+0.000j 0.030+0.000j 0.204+0.060j (294s)
+[   896s] seed 1 stage 3 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  60 obj     124.23 rej   0 | walls err mm [   42.4 -1333.4   707.    951.4] | beta 0.000-0.059j 0.030+0.000j 0.030+0.000j 0.198-0.007j (336s)
+[   939s] seed 1 stage 3 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  80 obj     123.74 rej   0 | walls err mm [   42.4 -1333.4   707.    951.4] | beta 0.000-0.059j 0.030+0.000j 0.030+0.000j 0.189-0.039j (379s)
+[   979s] seed 1 stage 3 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  99 obj     123.46 rej   0 | walls err mm [   42.3 -1333.4   707.    951.4] | beta 0.000-0.059j 0.030+0.000j 0.030+0.000j 0.183-0.056j (419s)
+[   979s] seed 1 stage 3 END: wall rms 892.3 mm, |beta err| [0.059 0.03  0.086 0.176]
+[  1158s] seed 1 DONE: wall err mm [   42.3 -1333.4   707.    951.4] (start [ 326. -515.  707.  951.]), |beta err| [0.059 0.03  0.086 0.176]; recon dB per f: est [-7.  -2.1 -2.8 -3.  -3.  -3.1] start [-8.1 -2.1 -0.1 -1.7 -1.9 -2.1] tape [-22.9 -21.8 -13.5 -16.3 -15.3 -16.3] true [-39.3 -41.1 -42.2 -52.5 -33.7 -37.4]
+[  1159s] seed 2 stage 0 [100.0] it   0 obj      25.86 rej   0 | walls err mm [-933.5  634.6  907.8 -386.3] | beta 0.020-0.010j 0.030+0.000j 0.040-0.010j 0.030+0.000j (1s)
+[  1176s] seed 2 stage 0 [100.0] it  20 obj      12.35 rej   0 | walls err mm [-933.5 1138.6  907.8  -40.5] | beta 0.018-0.089j 0.030+0.000j 0.000-0.043j 0.030+0.000j (18s)
+[  1193s] seed 2 stage 0 [100.0] it  40 obj       6.48 rej   0 | walls err mm [-933.5 1308.1  907.8 -201.2] | beta 0.022+0.039j 0.030+0.000j 0.009-0.002j 0.030+0.000j (35s)
+[  1211s] seed 2 stage 0 [100.0] it  60 obj       4.64 rej   0 | walls err mm [-933.5 1323.4  907.8  -48.3] | beta 0.000+0.061j 0.030+0.000j 0.058-0.034j 0.030+0.000j (53s)
+[  1227s] seed 2 stage 0 [100.0] it  80 obj      11.45 rej   0 | walls err mm [-933.5 1365.1  907.8   40. ] | beta 0.000+0.074j 0.030+0.000j 0.073-0.026j 0.030+0.000j (70s)
+[  1244s] seed 2 stage 0 [100.0] it  99 obj       5.39 rej   0 | walls err mm [-933.5 1330.6  907.8   45.8] | beta 0.001+0.057j 0.030+0.000j 0.084-0.017j 0.030+0.000j (86s)
+[  1244s] seed 2 stage 0 END: wall rms 931.1 mm, |beta err| [0.057 0.03  0.069 0.014]
+[  1245s] seed 2 stage 1 [100.0, 200.0] it   0 obj      42.51 rej   0 | walls err mm [-933.5 1330.6  907.8   45.8] | beta 0.011+0.047j 0.030+0.000j 0.094-0.007j 0.030+0.000j (88s)
+[  1278s] seed 2 stage 1 [100.0, 200.0] it  20 obj      28.62 rej   0 | walls err mm [-933.5 1380.6  907.8  231.7] | beta 0.187-0.163j 0.030+0.000j 0.266+0.169j 0.030+0.000j (120s)
+[  1311s] seed 2 stage 1 [100.0, 200.0] it  40 obj      27.01 rej   0 | walls err mm [-933.5 1389.8  907.8  330.4] | beta 0.276-0.322j 0.030+0.000j 0.340+0.283j 0.030+0.000j (153s)
+[  1343s] seed 2 stage 1 [100.0, 200.0] it  60 obj      20.88 rej   0 | walls err mm [-933.5 1400.8  907.8  349.7] | beta 0.302-0.360j 0.030+0.000j 0.353+0.340j 0.030+0.000j (185s)
+[  1375s] seed 2 stage 1 [100.0, 200.0] it  80 obj      29.99 rej   0 | walls err mm [-933.5 1408.5  907.8  351.5] | beta 0.314-0.366j 0.030+0.000j 0.358+0.366j 0.030+0.000j (217s)
+[  1405s] seed 2 stage 1 [100.0, 200.0] it  99 obj      30.26 rej   0 | walls err mm [-933.5 1414.5  907.8  351.9] | beta 0.320-0.384j 0.030+0.000j 0.365+0.378j 0.030+0.000j (247s)
+[  1405s] seed 2 stage 1 END: wall rms 977.2 mm, |beta err| [0.493 0.03  0.422 0.014]
+[  1408s] seed 2 stage 2 [100.0, 200.0, 300.0, 500.0] it   0 obj      94.04 rej   0 | walls err mm [-933.5 1424.5  907.8  361.9] | beta 0.330-0.394j 0.030+0.000j 0.375+0.388j 0.030+0.000j (250s)
+[  1475s] seed 2 stage 2 [100.0, 200.0, 300.0, 500.0] it  20 obj      65.65 rej   0 | walls err mm [-933.5 1444.9  907.8  344.1] | beta 0.531-0.599j 0.030+0.000j 0.564+0.583j 0.030+0.000j (317s)
+[  1541s] seed 2 stage 2 [100.0, 200.0, 300.0, 500.0] it  40 obj      57.22 rej   0 | walls err mm [-933.5 1398.   907.8  354.8] | beta 0.664-0.725j 0.030+0.000j 0.694+0.707j 0.030+0.000j (383s)
+[  1605s] seed 2 stage 2 [100.0, 200.0, 300.0, 500.0] it  60 obj      57.94 rej   0 | walls err mm [-933.5 1395.8  907.8  355.4] | beta 0.710-0.690j 0.030+0.000j 0.736+0.744j 0.030+0.000j (447s)
+[  1667s] seed 2 stage 2 [100.0, 200.0, 300.0, 500.0] it  80 obj      57.69 rej   0 | walls err mm [-933.5 1395.9  907.8  355.4] | beta 0.726-0.677j 0.030+0.000j 0.757+0.760j 0.030+0.000j (510s)
+[  1721s] seed 2 stage 2 [100.0, 200.0, 300.0, 500.0] it  99 obj      57.48 rej   0 | walls err mm [-933.5 1396.2  907.8  355.4] | beta 0.735-0.669j 0.030+0.000j 0.770+0.771j 0.030+0.000j (563s)
+[  1721s] seed 2 stage 2 END: wall rms 971.0 mm, |beta err| [0.987 0.03  0.984 0.014]
+[  1727s] seed 2 stage 3 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it   0 obj     105.86 rej   0 | walls err mm [-933.5 1406.2  907.8  345.4] | beta 0.745-0.659j 0.030+0.000j 0.780+0.781j 0.030+0.000j (569s)
+[  1844s] seed 2 stage 3 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  20 obj      73.10 rej   0 | walls err mm [-933.5 1365.2  907.8  381.4] | beta 0.828-0.492j 0.030+0.000j 0.931+0.965j 0.030+0.000j (686s)
+[  1964s] seed 2 stage 3 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  40 obj      70.18 rej   0 | walls err mm [-933.5 1370.   907.8  433.8] | beta 0.826-0.367j 0.030+0.000j 1.046+1.109j 0.030+0.000j (806s)
+[  2092s] seed 2 stage 3 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  60 obj      69.52 rej   0 | walls err mm [-933.5 1371.8  907.8  425.8] | beta 0.817-0.328j 0.030+0.000j 1.099+1.171j 0.030+0.000j (935s)
+[  2225s] seed 2 stage 3 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  80 obj      76.33 rej   0 | walls err mm [-933.5 1386.7  907.8  419.3] | beta 0.805-0.315j 0.030+0.000j 1.126+1.198j 0.030+0.000j (1067s)
+[  2353s] seed 2 stage 3 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  99 obj      76.54 rej   0 | walls err mm [-933.5 1387.1  907.8  416.3] | beta 0.795-0.317j 0.030+0.000j 1.144+1.213j 0.030+0.000j (1195s)
+[  2353s] seed 2 stage 3 END: wall rms 973.7 mm, |beta err| [0.847 0.03  1.563 0.014]
+Traceback (most recent call last):
+  File "~/Desktop/sdf-esm-research/post_submission/experiments/06_identification/5-3d_likelihood/run_ident_lik.py", line 138, in <module>
+    R_est = est_room(th, be); R_tape = make_rect(amp=0.0, objs=False, betas=False); R_start = est_room(th0, b0)
+            ^^^^^^^^^^^^^^^^
+  File "~/Desktop/sdf-esm-research/post_submission/experiments/06_identification/5-3d_likelihood/run_ident_lik.py", line 58, in est_room
+    return _make("est_rect", "推定", out, wid, [complex(*bb) for bb in betas], [], tuple(src[0]), "", "")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Desktop/sdf-esm-research/post_submission/lib/rooms_real.py", line 81, in _make
+    assert sdf(np.array([src]))[0] < -0.45, f"{name}: source too close to a wall/object ({sdf(np.array([src]))[0]:.2f} m)"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: est_rect: source too close to a wall/object (-0.01 m)
+[     4s] truth real_rect, wall wobble +-10 mm (shape 0), w_bc 1, M 10, obj low / , stages [[100.0], [100.0, 200.0], [300.0, 500.0], [700.0, 1000.0]], freqs [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0], FEM ready
+[     6s] seed 2 stage 0 [100.0] it   0 obj      25.86 rej   0 | walls err mm [-933.5  634.6  907.8 -386.3] | beta 0.020-0.010j 0.030+0.000j 0.040-0.010j 0.030+0.000j (2s)
+[    18s] seed 2 stage 0 [100.0] it  20 obj      12.35 rej   0 | walls err mm [-933.5 1138.6  907.8  -40.5] | beta 0.018-0.089j 0.030+0.000j 0.000-0.043j 0.030+0.000j (13s)
+[    29s] seed 2 stage 0 [100.0] it  40 obj       6.48 rej   0 | walls err mm [-933.5 1308.1  907.8 -201.2] | beta 0.022+0.039j 0.030+0.000j 0.009-0.002j 0.030+0.000j (25s)
+[    41s] seed 2 stage 0 [100.0] it  60 obj       4.64 rej   0 | walls err mm [-933.5 1323.4  907.8  -48.3] | beta 0.000+0.061j 0.030+0.000j 0.058-0.034j 0.030+0.000j (37s)
+[    53s] seed 2 stage 0 [100.0] it  80 obj      11.45 rej   0 | walls err mm [-933.5 1365.1  907.8   40. ] | beta 0.000+0.074j 0.030+0.000j 0.073-0.026j 0.030+0.000j (49s)
+[    65s] seed 2 stage 0 [100.0] it  99 obj       5.39 rej   0 | walls err mm [-933.5 1330.6  907.8   45.8] | beta 0.001+0.057j 0.030+0.000j 0.084-0.017j 0.030+0.000j (61s)
+[    65s] seed 2 stage 0 END: wall rms 931.1 mm, |beta err| [0.057 0.03  0.069 0.014]
+[    66s] seed 2 stage 1 [100.0, 200.0] it   0 obj      42.51 rej   0 | walls err mm [-933.5 1330.6  907.8   45.8] | beta 0.011+0.047j 0.030+0.000j 0.094-0.007j 0.030+0.000j (62s)
+[    90s] seed 2 stage 1 [100.0, 200.0] it  20 obj      28.62 rej   0 | walls err mm [-933.5 1380.6  907.8  231.7] | beta 0.187-0.163j 0.030+0.000j 0.266+0.169j 0.030+0.000j (86s)
+[   115s] seed 2 stage 1 [100.0, 200.0] it  40 obj      27.01 rej   0 | walls err mm [-933.5 1389.8  907.8  330.4] | beta 0.276-0.322j 0.030+0.000j 0.340+0.283j 0.030+0.000j (111s)
+[   140s] seed 2 stage 1 [100.0, 200.0] it  60 obj      20.88 rej   0 | walls err mm [-933.5 1400.8  907.8  349.7] | beta 0.302-0.360j 0.030+0.000j 0.353+0.340j 0.030+0.000j (135s)
+[   165s] seed 2 stage 1 [100.0, 200.0] it  80 obj      29.99 rej   0 | walls err mm [-933.5 1408.5  907.8  351.5] | beta 0.314-0.366j 0.030+0.000j 0.358+0.366j 0.030+0.000j (161s)
+[   189s] seed 2 stage 1 [100.0, 200.0] it  99 obj      30.26 rej   0 | walls err mm [-933.5 1414.5  907.8  351.9] | beta 0.320-0.384j 0.030+0.000j 0.365+0.378j 0.030+0.000j (185s)
+[   189s] seed 2 stage 1 END: wall rms 977.2 mm, |beta err| [0.493 0.03  0.422 0.014]
+[   192s] seed 2 stage 2 [100.0, 200.0, 300.0, 500.0] it   0 obj      94.04 rej   0 | walls err mm [-933.5 1424.5  907.8  361.9] | beta 0.330-0.394j 0.030+0.000j 0.375+0.388j 0.030+0.000j (187s)
+[   244s] seed 2 stage 2 [100.0, 200.0, 300.0, 500.0] it  20 obj      65.65 rej   0 | walls err mm [-933.5 1444.9  907.8  344.1] | beta 0.531-0.599j 0.030+0.000j 0.564+0.583j 0.030+0.000j (240s)
+[   300s] seed 2 stage 2 [100.0, 200.0, 300.0, 500.0] it  40 obj      57.22 rej   0 | walls err mm [-933.5 1398.   907.8  354.8] | beta 0.664-0.725j 0.030+0.000j 0.694+0.707j 0.030+0.000j (295s)
+[   356s] seed 2 stage 2 [100.0, 200.0, 300.0, 500.0] it  60 obj      57.94 rej   0 | walls err mm [-933.5 1395.8  907.8  355.4] | beta 0.710-0.690j 0.030+0.000j 0.736+0.744j 0.030+0.000j (351s)
+[   414s] seed 2 stage 2 [100.0, 200.0, 300.0, 500.0] it  80 obj      57.69 rej   0 | walls err mm [-933.5 1395.9  907.8  355.4] | beta 0.726-0.677j 0.030+0.000j 0.757+0.760j 0.030+0.000j (410s)
+[   474s] seed 2 stage 2 [100.0, 200.0, 300.0, 500.0] it  99 obj      57.48 rej   0 | walls err mm [-933.5 1396.2  907.8  355.4] | beta 0.735-0.669j 0.030+0.000j 0.770+0.771j 0.030+0.000j (470s)
+[   474s] seed 2 stage 2 END: wall rms 971.0 mm, |beta err| [0.987 0.03  0.984 0.014]
+[   481s] seed 2 stage 3 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it   0 obj     105.86 rej   0 | walls err mm [-933.5 1406.2  907.8  345.4] | beta 0.745-0.659j 0.030+0.000j 0.780+0.781j 0.030+0.000j (477s)
+[   609s] seed 2 stage 3 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  20 obj      73.10 rej   0 | walls err mm [-933.5 1365.2  907.8  381.4] | beta 0.828-0.492j 0.030+0.000j 0.931+0.965j 0.030+0.000j (605s)
+[   728s] seed 2 stage 3 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  40 obj      70.18 rej   0 | walls err mm [-933.5 1370.   907.8  433.8] | beta 0.826-0.367j 0.030+0.000j 1.046+1.109j 0.030+0.000j (724s)
+[   833s] seed 2 stage 3 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  60 obj      69.52 rej   0 | walls err mm [-933.5 1371.8  907.8  425.8] | beta 0.817-0.328j 0.030+0.000j 1.099+1.171j 0.030+0.000j (828s)
+[   941s] seed 2 stage 3 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  80 obj      76.33 rej   0 | walls err mm [-933.5 1386.7  907.8  419.3] | beta 0.805-0.315j 0.030+0.000j 1.126+1.198j 0.030+0.000j (936s)
+[  1044s] seed 2 stage 3 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it  99 obj      76.54 rej   0 | walls err mm [-933.5 1387.1  907.8  416.3] | beta 0.795-0.317j 0.030+0.000j 1.144+1.213j 0.030+0.000j (1040s)
+[  1044s] seed 2 stage 3 END: wall rms 973.7 mm, |beta err| [0.847 0.03  1.563 0.014]
+[  1044s] seed 2: no reconstruction for the estimated room (est_rect: source too close to a wall/object (-0.01 m))
+[  1140s] seed 2 DONE: wall err mm [-933.5 1387.1  907.8  416.3] (start [-933.  635.  908. -386.]), |beta err| [0.847 0.03  1.563 0.014]; recon dB per f: est [None, None, None, None, None, None] start [-2.2 -2.4 -0.1  1.1  0.  -0.6] tape [-20.6 -21.9 -17.7 -16.5 -14.7 -16.2] true [-47.  -30.3 -46.4 -38.3 -32.8 -37.7]
+[  1141s] seed 3 stage 0 [100.0] it   0 obj      59.86 rej   0 | walls err mm [-1072.3  -793.7  -620.6  -309.7] | beta 0.030+0.000j 0.040-0.010j 0.040-0.010j 0.030+0.000j (1s)
+[  1148s] seed 3 stage 0 it 13 FAILED (RuntimeError('The size of tensor a (4) must match the size of tensor b (2) at non-singleton dimension 1'))
+[  1148s] seed 3 stage 0 END: wall rms 1004.5 mm, |beta err| [0.02  0.135 0.179 0.014]
+[  1149s] seed 3 stage 1 it 0 FAILED (RuntimeError('The size of tensor a (4) must match the size of tensor b (2) at non-singleton dimension 1'))
+[  1149s] seed 3 stage 1 END: wall rms 1004.5 mm, |beta err| [0.02  0.135 0.179 0.014]
+[  1151s] seed 3 stage 2 it 0 FAILED (RuntimeError('The size of tensor a (4) must match the size of tensor b (2) at non-singleton dimension 1'))
+[  1151s] seed 3 stage 2 END: wall rms 1004.5 mm, |beta err| [0.02  0.135 0.179 0.014]
+[  1155s] seed 3 stage 3 it 0 FAILED (RuntimeError('The size of tensor a (4) must match the size of tensor b (2) at non-singleton dimension 1'))
+[  1155s] seed 3 stage 3 END: wall rms 1004.5 mm, |beta err| [0.02  0.135 0.179 0.014]
+[  1290s] seed 3 DONE: wall err mm [-1334.1 -1174.9   -72.8  -933.2] (start [-972. -794. -521. -410.]), |beta err| [0.02  0.135 0.179 0.014]; recon dB per f: est [-1.  -2.4 -2.3 -1.5 -0.6 -1.6] start [-0.1 -0.5  0.7 -0.9 -1.5 -0.7] tape [-21.5 -14.1 -17.6 -15.4 -14.7 -16.3] true [-39.8 -51.3 -36.9 -32.5 -39.1 -39.1]
+[  1291s] seed 4 stage 0 [100.0] it   0 obj      52.86 rej   0 | walls err mm [273.8 465.3 693.  784.4] | beta 0.040-0.010j 0.030+0.000j 0.030+0.000j 0.040-0.010j (1s)
+[  1303s] seed 4 stage 0 [100.0] it  20 obj      36.02 rej   0 | walls err mm [-361.3   11.8 1129.6  784.4] | beta 0.237-0.061j 0.030+0.000j 0.030+0.000j 0.211-0.090j (12s)
+~/Desktop/sdf-esm-research/post_submission/lib/geometry_sdf_proj.py:165: RuntimeWarning: invalid value encountered in divide
+  ti /= np.linalg.norm(ti, axis=1, keepdims=True); to /= np.linalg.norm(to, axis=1, keepdims=True)
+~/Desktop/sdf-esm-research/post_submission/lib/geometry_sdf.py:151: RuntimeWarning: invalid value encountered in divide
+  ti /= np.linalg.norm(ti); to /= np.linalg.norm(to)
+[  1315s] seed 4 stage 0 [100.0] it  40 obj      37.85 rej   0 | walls err mm [-418.9 -487.  1176.2  784.4] | beta 0.362+0.005j 0.030+0.000j 0.030+0.000j 0.334-0.027j (24s)
+[  1327s] seed 4 stage 0 [100.0] it  60 obj      35.27 rej   0 | walls err mm [-414.4 -394.7 1178.7  784.4] | beta 0.405+0.057j 0.030+0.000j 0.030+0.000j 0.345+0.027j (37s)
+[  1339s] seed 4 stage 0 [100.0] it  80 obj      34.91 rej   0 | walls err mm [-413.9 -387.5 1178.9  784.4] | beta 0.425+0.086j 0.030+0.000j 0.030+0.000j 0.339+0.052j (49s)
+[  1352s] seed 4 stage 0 [100.0] it  99 obj      34.70 rej   0 | walls err mm [-413.8 -387.  1178.9  784.4] | beta 0.436+0.103j 0.030+0.000j 0.030+0.000j 0.332+0.066j (62s)
+[  1352s] seed 4 stage 0 END: wall rms 762.6 mm, |beta err| [0.438 0.03  0.086 0.317]
+[  1353s] seed 4 stage 1 [100.0, 200.0] it   0 obj      76.15 rej   0 | walls err mm [-423.8 -397.  1178.9  784.4] | beta 0.446+0.113j 0.030+0.000j 0.030+0.000j 0.342+0.076j (63s)
+[  1380s] seed 4 stage 1 [100.0, 200.0] it  20 obj      69.09 rej   0 | walls err mm [-441.1 -441.9 1178.9  784.4] | beta 0.638+0.306j 0.030+0.000j 0.030+0.000j 0.512+0.272j (90s)
+[  1408s] seed 4 stage 1 [100.0, 200.0] it  40 obj      67.52 rej   0 | walls err mm [-432.7 -431.6 1178.9  784.4] | beta 0.763+0.435j 0.030+0.000j 0.030+0.000j 0.518+0.393j (117s)
+[  1435s] seed 4 stage 1 [100.0, 200.0] it  60 obj      66.64 rej   0 | walls err mm [-432.2 -433.3 1178.9  784.4] | beta 0.813+0.488j 0.030+0.000j 0.030+0.000j 0.475+0.434j (145s)
+[  1463s] seed 4 stage 1 [100.0, 200.0] it  80 obj      66.24 rej   0 | walls err mm [-432.2 -433.4 1178.9  784.4] | beta 0.837+0.514j 0.030+0.000j 0.030+0.000j 0.453+0.453j (173s)
+[  1490s] seed 4 stage 1 [100.0, 200.0] it  99 obj      66.03 rej   0 | walls err mm [-432.2 -433.5 1178.9  784.4] | beta 0.851+0.528j 0.030+0.000j 0.030+0.000j 0.440+0.464j (199s)
+[  1490s] seed 4 stage 1 END: wall rms 771.3 mm, |beta err| [0.993 0.03  0.086 0.618]
+[  1493s] seed 4 stage 2 [100.0, 200.0, 300.0, 500.0] it   0 obj     151.92 rej   0 | walls err mm [-442.2 -423.5 1178.9  784.4] | beta 0.861+0.538j 0.030+0.000j 0.030+0.000j 0.450+0.474j (202s)
+[  1551s] seed 4 stage 2 [100.0, 200.0, 300.0, 500.0] it  20 obj     148.83 rej   0 | walls err mm [-407.5 -414.4 1178.9  784.4] | beta 1.055+0.735j 0.030+0.000j 0.030+0.000j 0.620+0.661j (260s)
+[  1609s] seed 4 stage 2 [100.0, 200.0, 300.0, 500.0] it  40 obj     145.59 rej   0 | walls err mm [-491.1 -458.7 1178.9  784.4] | beta 1.198+0.875j 0.030+0.000j 0.030+0.000j 0.693+0.743j (319s)
+[  1667s] seed 4 stage 2 [100.0, 200.0, 300.0, 500.0] it  60 obj     145.13 rej   0 | walls err mm [-498.3 -486.3 1178.9  784.4] | beta 1.248+0.920j 0.030+0.000j 0.030+0.000j 0.699+0.798j (377s)
+[  1726s] seed 4 stage 2 [100.0, 200.0, 300.0, 500.0] it  80 obj     144.55 rej   0 | walls err mm [-515.2 -492.  1178.9  784.4] | beta 1.271+0.939j 0.030+0.000j 0.030+0.000j 0.704+0.826j (435s)
+[  1782s] seed 4 stage 2 [100.0, 200.0, 300.0, 500.0] it  99 obj     144.41 rej   0 | walls err mm [-515.9 -492.4 1178.9  784.4] | beta 1.284+0.948j 0.030+0.000j 0.030+0.000j 0.713+0.843j (491s)
+[  1782s] seed 4 stage 2 END: wall rms 792.7 mm, |beta err| [1.588 0.03  0.086 1.083]
+[  1788s] seed 4 stage 3 [100.0, 200.0, 300.0, 500.0, 700.0, 1000.0] it   0 obj     220.62 rej   0 | walls err mm [-505.9 -502.4 1178.9  784.4] | beta 1.294+0.958j 0.030+0.000j 0.030+0.000j 0.703+0.853j (497s)
+[  1882s] seed 4 stage 3 it 17 FAILED (AttributeError("'NoneType' object has no attribute 'field'"))
+[  1882s] seed 4 stage 3 END: wall rms 794.4 mm, |beta err| [1.823 0.03  0.086 1.147]
+[  2027s] seed 4 DONE: wall err mm [-562.2 -450.4 1178.9  784.4] (start [374. 565. 593. 784.]), |beta err| [1.823 0.03  0.086 1.147]; recon dB per f: est [-0.4 -3.1 -0.8 -1.7 -2.  -2.2] start [ 0.1 -0.3 -0.4 -1.1 -0.7 -1.6] tape [-19.3 -20.4 -15.6 -15.4 -14.5 -16.3] true [-36.9 -36.5 -48.1 -28.9 -41.6 -39.2]
+[  2027s] IDENT LIK DONE
