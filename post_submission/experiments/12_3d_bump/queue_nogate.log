@@ -1,0 +1,12 @@
+04:07 start M40 s1 on GPU 1
+04:07 start M40 s2 on GPU 2
+04:07 start M40 s0 on GPU 0
+04:10 start M10 s0 on GPU 3
+08:32 done M40 s2
+08:33 done M40 s0
+08:33 start M10 s1 on GPU 0
+08:34 done M40 s1
+08:34 start M10 s2 on GPU 1
+08:37 done M10 s0
+12:58 done M10 s1
+12:59 done M10 s2

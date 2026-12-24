@@ -1,0 +1,6 @@
+[     0s] device cuda, features f0c2.2-1.4W0.7a+30, model res (pe 4, 64 x 3, 10242 weights, out dsig, gate (0.0, 0.02), prior std 0.1 m / L1 scale 0.02 m / slope std 0.0, step cap 5 mm), M 10, seed 0, stages [[100.0, 200.0], [100.0, 200.0], [300.0], [500.0]], sampling 6:8:0.2 capped at 0.16:0.12:0.2 m, FEM ['0.1', '0.1', '0.0625', '0.0625'], start wall errors [mm] [ 71.  90. -77.  51.  51.  70.]
+[    30s] gradcheck theta[1]: autograd +1.628284e+01, FD +1.628286e+01, ratio 1.00000
+[    39s] gradcheck theta[3]: autograd +2.631689e+01, FD +2.631689e+01, ratio 1.00000
+[    49s] gradcheck Re beta[2]: autograd -2.377576e+01, FD -2.377576e+01, ratio 1.00000
+[    59s] gradcheck W_last[0, 5]: autograd +9.800098e-01, FD +9.799946e-01, ratio 1.00002
+[    68s] gradcheck W_first[3, 1]: autograd +2.035002e-01, FD +2.034987e-01, ratio 1.00001
