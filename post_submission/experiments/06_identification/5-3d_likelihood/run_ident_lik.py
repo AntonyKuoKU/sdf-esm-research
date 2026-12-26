@@ -33,6 +33,8 @@ ap.add_argument("--iters_per", type=int, default=100); ap.add_argument("--lr_th"
 ap.add_argument("--start_err", type=float, default=0.10); ap.add_argument("--tag", default="")
 ap.add_argument("--start_keep", type=float, default=0.0, help="> 0: clip the start walls so that every microphone and the source lie inside the start room by this margin [m] (their positions are known; needed for start errors above the microphone margin of 0.4 m)")
 ap.add_argument("--lr_th0", type=float, default=0.0, help="> 0: wall step size of the FIRST stage only (a rough start needs larger steps at the lowest frequency); the later stages keep --lr_th")
+ap.add_argument("--dom", type=float, default=0.0, help="> 0: the grid on which the boundary is extracted covers the START room plus this many metres on every side (no knowledge of the truth; the box handed to the geometry is 0.5 m smaller because the geometry adds a margin of 0.5 m itself); 0: the bounding box of the TRUE room plus 0.5 m (a start room with a corner outside that grid is sampled wrongly)")
+ap.add_argument("--start_k", type=int, default=0, help="> 0: further start of a multi-start: the given rough shape (start 0, after clipping) with every wall shifted by start_err x U(-1, 1), clipped again; uses no knowledge of the truth (needs --start_keep)")
 ap.add_argument("--fix_walls", type=int, default=0, help="1: keep the walls at the start value and identify the admittance only (an externally measured shape used as is; no geometry gradient)")
 ap.add_argument("--obj", default="low", choices=["low", "lowk", "mix", "ls", "high"]); ap.add_argument("--split", type=float, default=600.0)
 ap.add_argument("--objs", default="", help="';'-separated objective per stage (overrides --obj), e.g. 'high;low' = dephased band energy first, then coherent")
@@ -102,8 +104,10 @@ for seed in range(args.first_seed, args.seeds):
     th0 = TH_TRUE + args.start_err*rng.choice([-1, 1], 4)*rng.uniform(0.5, 1.0, 4); b0 = np.tile([0.03, 0.0], (4, 1))
     if args.start_keep > 0:
         P = np.vstack([mics, src]); th0[:2] = np.minimum(th0[:2], P.min(0) - args.start_keep); th0[2:] = np.maximum(th0[2:], P.max(0) + args.start_keep)
+        if args.start_k > 0:
+            th0 = th0 + args.start_err*np.random.default_rng(7919*args.start_k + 1000*seed + args.M).uniform(-1, 1, 4); th0[:2] = np.minimum(th0[:2], P.min(0) - args.start_keep); th0[2:] = np.maximum(th0[2:], P.max(0) + args.start_keep)
     theta = torch.tensor(th0, requires_grad=False); betas = torch.tensor(b0, requires_grad=False)
-    phi_fn, beta_fn, params = rect_robin_model(theta, betas); phi = TorchPhi(phi_fn, params, T["bbox"]); phi.z_split = False; phi.corner_min_turn = 45.0; phi.geom_params = [] if args.fix_walls else [0]
+    phi_fn, beta_fn, params = rect_robin_model(theta, betas); phi = TorchPhi(phi_fn, params, T["bbox"] if args.dom <= 0 else (th0[0] - args.dom + 0.5, th0[1] - args.dom + 0.5, th0[2] + args.dom - 0.5, th0[3] + args.dom - 0.5)); phi.z_split = False; phi.corner_min_turn = 45.0; phi.geom_params = [] if args.fix_walls else [0]
     hist = []; stage_out = []; t0 = time.time(); used = []
     for s, band in enumerate(STAGES):
         used = sorted(set(used) | set(band)) if args.cumulative else list(band)
