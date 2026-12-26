@@ -1,0 +1,8 @@
+Transforming over 1000 vertices to C_CONTIGUOUS.
+mesh h 0.1, features f0c0.7-1.4W0.7a+30: 360000 tets, 499041 dofs; assembly 24 s, probes (200 mic candidates, 7475 evaluation points) 0 s; volume 59.81356 (box 60), face areas [12.2487 12.     15.     15.     20.     20.    ]; probe check 2.0e-03
+[100 Hz] mumps: solved in 58 s, residual 2.0e-13, |p_refl| rms at mics 5.048e-02 -> fem_bump_f0c0.7-1.4W0.7a+30_f100_h0.1.npz
+[200 Hz] mumps: solved in 57 s, residual 1.2e-13, |p_refl| rms at mics 5.222e-02 -> fem_bump_f0c0.7-1.4W0.7a+30_f200_h0.1.npz
+Transforming over 1000 vertices to C_CONTIGUOUS.
+mesh h 0.0625, features f0c0.7-1.4W0.7a+30: 1474560 tets, 2014593 dofs; assembly 108 s, probes (200 mic candidates, 7475 evaluation points) 0 s; volume 59.81359 (box 60), face areas [12.2492 12.     15.     15.     20.     20.    ]; probe check 5.1e-04
+[300 Hz] mumps: solved in 767 s, residual 1.5e-13, |p_refl| rms at mics 5.568e-02 -> fem_bump_f0c0.7-1.4W0.7a+30_f300_h0.0625.npz
+[500 Hz] mumps: solved in 787 s, residual 9.0e-14, |p_refl| rms at mics 4.976e-02 -> fem_bump_f0c0.7-1.4W0.7a+30_f500_h0.0625.npz

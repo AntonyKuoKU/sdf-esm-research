@@ -1,0 +1,32 @@
+[     1s] device cuda, features f0c0.7-1.4W0.7a+30, model res (pe 4, 64 x 3, 10242 weights, out dsig, gate (0.1, 0.3), prior std 0.1 m / L1 scale 0.02 m / slope std 0.0, step cap 5 mm), M 40, seed 1, stages [[100.0, 200.0], [100.0, 200.0], [300.0], [500.0]], sampling 6:8:0.2 capped at 0.16:0.12:0.2 m, FEM ['0.1', '0.1', '0.0625', '0.0625'], start wall errors [mm] [ 65. -63. -90.  81.  97. -51.]
+[     8s] stage 0 [100.0, 200.0] it   0 obj   -57.692 | walls err mm [ 66.2 -61.8 -88.5  79.9  95.7 -52.1] | beta 0.085 | surface rms 76.4 mm, feature rms 120.7, peak face 0 +66 / +300 mm (rms 120.7), psi in [0, 0] mm
+[    23s] stage 0 [100.0, 200.0] it  20 obj  -298.657 | walls err mm [ 12.6   4.2 -11.9  10.3  13.   -8.3] | beta 0.038 | surface rms 21.6 mm, feature rms 158.5, peak face 0 +13 / +300 mm (rms 158.5), psi in [0, 0] mm
+[    39s] stage 0 [100.0, 200.0] it  40 obj  -356.660 | walls err mm [ 16.4 -15.1   2.5 -10.5  -3.5  -0.2] | beta 0.026 | surface rms 20.8 mm, feature rms 155.6, peak face 0 +16 / +300 mm (rms 155.6), psi in [0, 0] mm
+[    56s] stage 0 [100.0, 200.0] it  60 obj  -360.466 | walls err mm [ 19.3  -6.    0.2 -11.1 -10.5  -5.5] | beta 0.028 | surface rms 20.6 mm, feature rms 153.3, peak face 0 +19 / +300 mm (rms 153.3), psi in [0, 0] mm
+[    72s] stage 0 [100.0, 200.0] it  80 obj  -361.076 | walls err mm [ 20.7  -5.3   1.1 -10.8 -10.8  -5.1] | beta 0.029 | surface rms 20.6 mm, feature rms 152.2, peak face 0 +21 / +300 mm (rms 152.2), psi in [0, 0] mm
+[   103s] stage 0 [100.0, 200.0] it  99 obj  -361.181 | walls err mm [ 20.9  -5.9   1.7 -10.6 -11.6  -4.4] | beta 0.029 | surface rms 20.7 mm, feature rms 152.1, peak face 0 +21 / +300 mm (rms 152.1), psi in [0, 0] mm
+[   104s] stage 1 [100.0, 200.0] it   0 obj  -360.642 | walls err mm [ 21.9  -4.9   2.7 -11.6 -12.6  -5.4] | beta 0.028 | surface rms 20.9 mm, feature rms 151.4, peak face 0 +22 / +300 mm (rms 151.4), psi in [-1, 0] mm, capped 0/1
+[   122s] stage 1 [100.0, 200.0] it  20 obj  -393.686 | walls err mm [ 18.7  -7.8  -0.5  -7.7 -13.2  -2.4] | beta 0.034 | surface rms 20.5 mm, feature rms 153.2, peak face 0 +26 / +300 mm (rms 153.2), psi in [-8, 8] mm, capped 0/21
+[   148s] stage 1 [100.0, 200.0] it  40 obj  -441.532 | walls err mm [ 20.2  -6.4  -1.3  -5.4 -10.6  -2.5] | beta 0.035 | surface rms 20.2 mm, feature rms 148.9, peak face 0 +33 / +300 mm (rms 148.9), psi in [-41, 13] mm, capped 5/41
+[   184s] stage 1 [100.0, 200.0] it  60 obj  -468.765 | walls err mm [19.8 -5.4 -1.2 -4.  -9.4 -1.8] | beta 0.036 | surface rms 19.4 mm, feature rms 143.4, peak face 0 +49 / +300 mm (rms 143.4), psi in [-45, 29] mm, capped 6/61
+[   210s] stage 1 [100.0, 200.0] it  80 obj  -479.830 | walls err mm [19.1 -5.5 -0.8 -3.3 -9.1 -1.7] | beta 0.036 | surface rms 19.2 mm, feature rms 141.0, peak face 0 +56 / +300 mm (rms 141.0), psi in [-43, 37] mm, capped 7/81
+[   245s] stage 1 [100.0, 200.0] it  99 obj  -484.290 | walls err mm [18.6 -5.8 -0.6 -2.8 -8.9 -1.8] | beta 0.036 | surface rms 19.1 mm, feature rms 140.2, peak face 0 +60 / +300 mm (rms 140.2), psi in [-39, 42] mm, capped 7/100
+[   248s] stage 2 [100.0, 200.0, 300.0] it   0 obj  -296.765 | walls err mm [19.6 -4.8 -1.6 -3.8 -7.9 -0.8] | beta 0.037 | surface rms 18.9 mm, feature rms 138.6, peak face 0 +63 / +300 mm (rms 138.6), psi in [-37, 43] mm, capped 1/1
+[   296s] stage 2 [100.0, 200.0, 300.0] it  20 obj  -414.016 | walls err mm [15.8  5.8 -3.9 -4.1 24.5 -4.2] | beta 0.040 | surface rms 18.6 mm, feature rms 109.4, peak face 0 +119 / +300 mm (rms 109.4), psi in [-28, 103] mm, capped 21/21
+[   344s] stage 2 [100.0, 200.0, 300.0] it  40 obj  -582.786 | walls err mm [ 7.1 -2.2 -6.5 -2.7  6.4 -8.6] | beta 0.015 | surface rms 12.5 mm, feature rms 82.0, peak face 0 +195 / +300 mm (rms 82.0), psi in [-42, 188] mm, capped 41/41
+[   392s] stage 2 [100.0, 200.0, 300.0] it  60 obj  -646.223 | walls err mm [ 5.4 -0.9 -1.4 -1.2 -0.1 -4.1] | beta 0.009 | surface rms 9.2 mm, feature rms 67.7, peak face 0 +226 / +300 mm (rms 67.7), psi in [-31, 221] mm, capped 61/61
+[   440s] stage 2 [100.0, 200.0, 300.0] it  80 obj  -669.620 | walls err mm [ 5.6 -1.  -0.6 -0.7 -0.6 -3.2] | beta 0.010 | surface rms 8.9 mm, feature rms 65.6, peak face 0 +229 / +300 mm (rms 65.6), psi in [-29, 224] mm, capped 74/81
+[   482s] stage 2 [100.0, 200.0, 300.0] it  99 obj  -686.079 | walls err mm [ 5.7 -0.9 -0.2 -0.1 -0.8 -2.6] | beta 0.010 | surface rms 8.9 mm, feature rms 64.2, peak face 0 +231 / +300 mm (rms 64.2), psi in [-29, 226] mm, capped 74/100
+[   488s] stage 3 [100.0, 200.0, 300.0, 500.0] it   0 obj  -636.919 | walls err mm [ 6.7  0.1  0.8  0.9 -1.8 -3.6] | beta 0.010 | surface rms 8.9 mm, feature rms 61.9, peak face 0 +236 / +300 mm (rms 61.9), psi in [-28, 229] mm, capped 1/1
+Traceback (most recent call last):
+  File "~/sdf-esm-3d-bump/run_ident_bump3d.py", line 121, in <module>
+    J.backward(); allp = [theta, betas] + (net.params if opt_w else [])
+    ^^^^^^^^^^^^
+  File "~/miniforge3/envs/esm3d/lib/python3.12/site-packages/torch/_tensor.py", line 647, in backward
+    torch.autograd.backward(
+  File "~/miniforge3/envs/esm3d/lib/python3.12/site-packages/torch/autograd/__init__.py", line 406, in backward
+    _engine_run_backward(
+  File "~/miniforge3/envs/esm3d/lib/python3.12/site-packages/torch/autograd/graph.py", line 1113, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.08 GiB. GPU 0 has a total capacity of 79.25 GiB of which 117.31 MiB is free. Process 1310140 has 44.98 GiB memory in use. Including non-PyTorch memory, this process has 34.14 GiB memory in use. Of the allocated memory 29.24 GiB is allocated by PyTorch, and 4.39 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

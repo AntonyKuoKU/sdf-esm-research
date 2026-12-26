@@ -1,0 +1,31 @@
+26-18:32 start E g s1
+26-18:32 start E n s1
+26-18:41 FAILED E g s1
+26-18:43 done E n s1
+26-18:45 start C n s2
+26-18:49 start E n s0
+26-18:55 done C n s2
+26-19:00 start C n s0
+26-19:11 done C n s0
+26-19:13 start C g s2
+26-19:23 done C g s2
+26-19:48 start E g s0
+26-19:58 start E g s2
+26-20:23 stopped the runs on the slower GPUs (about 25 times slower); the remaining runs go to the faster GPUs
+26-20:25 start E n s0
+26-20:25 start E g s1
+26-20:35 done E n s0
+26-20:36 done E g s1
+26-20:37 start E g s2
+26-20:38 start E g s0
+26-20:48 done E g s2
+26-20:49 done E g s0
+26-20:50 start E n s2
+26-20:51 start C g s0
+26-21:00 done E n s2
+26-21:02 done C g s0
+26-21:02 start C g s1
+26-21:04 start C n s1
+26-21:12 done C g s1
+26-21:15 done C n s1
+26-21:15 lanes finished
