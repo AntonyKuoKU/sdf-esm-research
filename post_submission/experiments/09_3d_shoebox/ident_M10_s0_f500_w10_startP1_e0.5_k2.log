@@ -1,0 +1,29 @@
+[     1s] device cuda, data fem, sound-speed error of the model +0 %, boundary weight 10, M 10, seed 0, stages [[100.0], [100.0, 200.0], [300.0], [500.0]], sampling 6:8:0.2, FEM ['0.1', '0.1', '0.0625', '0.0625'], start wall errors [mm] [ 342.  668. -168. -189.  457.  407.]
+  if it % 20 == 0 or it == args.iters_per - 1: log(f"stage {si} {used} it {it:3d} obj {float(J):9.3f} | walls err mm {np.round(s['wall_err_mm'], 1)} | max |beta err| {s['beta_err']:.3f}")
+[     3s] stage 0 [100.0] it   0 obj    10.484 | walls err mm [ 291.8  717.8 -117.5 -139.3  406.8  357.2] | max |beta err| 0.072
+[     3s] stage 0 [100.0] it  20 obj    -8.627 | walls err mm [-25.5 849.2 167.6 188.5 113.9 -25.7] | max |beta err| 0.209
+[     4s] stage 0 [100.0] it  40 obj   -28.896 | walls err mm [   3.4  583.  -104.3   19.2  -44.6 -113.1] | max |beta err| 0.243
+[     4s] stage 0 [100.0] it  60 obj   -32.308 | walls err mm [ -16.8  565.4 -133.7  -18.5  -60.  -110. ] | max |beta err| 0.256
+[     4s] stage 0 [100.0] it  80 obj   -33.560 | walls err mm [ -32.1  567.9 -138.2  -34.7  -48.3  -91. ] | max |beta err| 0.266
+[     5s] stage 0 [100.0] it  99 obj   -34.253 | walls err mm [ -40.   559.2 -143.   -47.9  -42.   -81.8] | max |beta err| 0.273
+[     5s] stage 1 [100.0, 200.0] it   0 obj    16.515 | walls err mm [ -50.   569.2 -133.   -37.9  -52.   -71.8] | max |beta err| 0.272
+[     5s] stage 1 [100.0, 200.0] it  20 obj   -11.354 | walls err mm [-61.7 754.7 -68.9  80.6 -92.3  -4.7] | max |beta err| 0.444
+[     6s] stage 1 [100.0, 200.0] it  40 obj   -21.833 | walls err mm [ 27.  847.8  66.4  54.7 -18.6  45.6] | max |beta err| 0.490
+[     7s] stage 1 [100.0, 200.0] it  60 obj   -23.729 | walls err mm [ 30.1 839.6  87.8  40.8   3.6  49.8] | max |beta err| 0.480
+[     8s] stage 1 [100.0, 200.0] it  80 obj   -24.825 | walls err mm [ 30.8 828.3 101.4  47.9  20.2  52.5] | max |beta err| 0.474
+[     8s] stage 1 [100.0, 200.0] it  99 obj   -25.493 | walls err mm [ 30.2 821.  108.6  52.3  30.5  52.9] | max |beta err| 0.471
+[     9s] stage 2 [100.0, 200.0, 300.0] it   0 obj    -5.331 | walls err mm [ 40.2 831.   98.6  42.3  20.5  62.9] | max |beta err| 0.461
+[    13s] stage 2 [100.0, 200.0, 300.0] it  20 obj   -16.937 | walls err mm [ 74.8 822.2 134.3  14.6 -15.2  37.2] | max |beta err| 0.439
+[    16s] stage 2 [100.0, 200.0, 300.0] it  40 obj   -21.814 | walls err mm [ 58.8 762.  131.   42.4  14.1  78.2] | max |beta err| 0.549
+[    20s] stage 2 [100.0, 200.0, 300.0] it  60 obj   -22.213 | walls err mm [ 52.9 746.2 118.5  56.1  14.9  81.5] | max |beta err| 0.567
+[    24s] stage 2 [100.0, 200.0, 300.0] it  80 obj   -22.282 | walls err mm [ 53.2 744.8 120.8  60.8  13.5  81.7] | max |beta err| 0.571
+[    28s] stage 2 [100.0, 200.0, 300.0] it  99 obj   -22.307 | walls err mm [ 54.3 744.9 122.   63.5  11.8  81.2] | max |beta err| 0.572
+[    30s] stage 3 [100.0, 200.0, 300.0, 500.0] it   0 obj    -4.729 | walls err mm [ 44.3 754.9 112.   53.5   1.8  71.2] | max |beta err| 0.570
+[    78s] stage 3 [100.0, 200.0, 300.0, 500.0] it  20 obj   -20.028 | walls err mm [ 38.7 731.5  47.8 -10.8 -34.6  10. ] | max |beta err| 0.531
+[   126s] stage 3 [100.0, 200.0, 300.0, 500.0] it  40 obj   -20.931 | walls err mm [ 3.730e+01  7.522e+02  2.120e+01 -1.570e+01 -1.410e+01 -7.000e-01] | max |beta err| 0.467
+[   175s] stage 3 [100.0, 200.0, 300.0, 500.0] it  60 obj   -21.022 | walls err mm [ 35.4 756.2  25.  -19.7 -16.7   3. ] | max |beta err| 0.456
+[   223s] stage 3 [100.0, 200.0, 300.0, 500.0] it  80 obj   -21.036 | walls err mm [ 35.  755.6  25.6 -19.8 -17.2   4.2] | max |beta err| 0.454
+[   269s] stage 3 [100.0, 200.0, 300.0, 500.0] it  99 obj   -21.039 | walls err mm [ 35.2 755.6  25.7 -19.7 -17.    4.7] | max |beta err| 0.455
+[   277s] objective at the estimate -21.039, at the true parameters -193.899
+[   277s] FINAL walls rms 309.2 mm (start 408), max |beta err| 0.455 | recon NMSE dB at [100.0, 200.0, 300.0, 500.0]: est [ 0.  -5.1 -3.5 -6.4] start [3.  3.8 3.2 1.9] true [-24.5 -32.4 -35.1 -37.8]
+[   277s] IDENT BOX3D DONE -> ident_box3d_M10_s0_f500_w10_startP1_e0.5_k2.json

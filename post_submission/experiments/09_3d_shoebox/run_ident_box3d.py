@@ -18,6 +18,7 @@ ap.add_argument("--c_bias", type=float, default=0.0, help="relative error of the
 ap.add_argument("--fem_tag", default="", help="suffix of the FEM truth files, e.g. _wob10s0 (walls with a +-1 cm wobble, fem3d.py --wobble)")
 ap.add_argument("--w_bc", type=float, default=1.0, help="weight of the boundary-condition rows in the marginal likelihood (prior of the equivalent-source coefficients); larger = the boundary condition is enforced more strictly")
 ap.add_argument("--start_keep", type=float, default=0.0, help="> 0: clip the start walls so that every microphone and the source lie inside the start box by this margin [m] (their positions are known; needed for start errors above the microphone margin of 0.4 m)")
+ap.add_argument("--start_k", type=int, default=0, help="> 0: further start of a multi-start: the given rough shape (start 0, after clipping) with every wall shifted by start_err x U(-1, 1), clipped again; uses no knowledge of the truth (needs --start_keep)")
 ap.add_argument("--lr_th0", type=float, default=0.0, help="> 0: wall step size of the FIRST stage only (a rough start needs larger steps at the lowest frequency); the later stages keep --lr_th")
 ap.add_argument("--gradcheck", type=int, default=0, help="1: finite-difference check (h = 1e-4) of the objective gradient at the start point on the first stage, then exit")
 args = ap.parse_args(); dev = torch.device(args.device); HERE = Path(__file__).resolve().parent; t0 = time.time()
@@ -42,6 +43,8 @@ for f in FREQS:
 th0 = TH_TRUE + args.start_err*rng.choice([-1, 1], 6)*rng.uniform(0.5, 1.0, 6); b0 = np.tile([0.03, 0.0], (6, 1))
 if args.start_keep > 0:
     P = np.vstack([d0["mics"][idx], d0["src"][None]]); th0[:3] = np.minimum(th0[:3], P.min(0) - args.start_keep); th0[3:] = np.maximum(th0[3:], P.max(0) + args.start_keep)
+    if args.start_k > 0:
+        th0 = th0 + args.start_err*np.random.default_rng(7919*args.start_k + 1000*args.seed + args.M).uniform(-1, 1, 6); th0[:3] = np.minimum(th0[:3], P.min(0) - args.start_keep); th0[3:] = np.maximum(th0[3:], P.max(0) + args.start_keep)
 theta = torch.tensor(th0, dtype=E.RD, device=dev, requires_grad=True); betas = torch.tensor(b0, dtype=E.RD, device=dev, requires_grad=True)
 log(f"device {args.device}, data {args.data}, sound-speed error of the model {100*args.c_bias:+g} %, boundary weight {args.w_bc:g}, M {args.M}, seed {args.seed}, stages {STAGES}, sampling {args.dens}, FEM {[q.stem.split('_h')[1] for q in FF.values()]}, start wall errors [mm] {np.round(1e3*(th0 - TH_TRUE), 0)}")
 
