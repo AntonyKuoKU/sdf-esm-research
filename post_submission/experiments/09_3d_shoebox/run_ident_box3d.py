@@ -17,6 +17,8 @@ ap.add_argument("--data", default="fem", choices=["fem", "esm"], help="esm: obse
 ap.add_argument("--c_bias", type=float, default=0.0, help="relative error of the sound speed assumed by the model: c_model = c0 (1 + c_bias); the data stay at c0 (FEM)")
 ap.add_argument("--fem_tag", default="", help="suffix of the FEM truth files, e.g. _wob10s0 (walls with a +-1 cm wobble, fem3d.py --wobble)")
 ap.add_argument("--w_bc", type=float, default=1.0, help="weight of the boundary-condition rows in the marginal likelihood (prior of the equivalent-source coefficients); larger = the boundary condition is enforced more strictly")
+ap.add_argument("--start_keep", type=float, default=0.0, help="> 0: clip the start walls so that every microphone and the source lie inside the start box by this margin [m] (their positions are known; needed for start errors above the microphone margin of 0.4 m)")
+ap.add_argument("--lr_th0", type=float, default=0.0, help="> 0: wall step size of the FIRST stage only (a rough start needs larger steps at the lowest frequency); the later stages keep --lr_th")
 ap.add_argument("--gradcheck", type=int, default=0, help="1: finite-difference check (h = 1e-4) of the objective gradient at the start point on the first stage, then exit")
 args = ap.parse_args(); dev = torch.device(args.device); HERE = Path(__file__).resolve().parent; t0 = time.time()
 STAGES = [[float(x) for x in s.split(",")] for s in args.stages.split(";")]; FREQS = sorted({f for s in STAGES for f in s}); ns, nc, fd = [float(x) for x in args.dens.split(":")]
@@ -38,6 +40,8 @@ for f in FREQS:
     s = np.sqrt(np.mean(np.abs(p)**2))*10**(-args.snr/20)
     Y[f] = torch.tensor(p + s/np.sqrt(2)*(rng.standard_normal(args.M) + 1j*rng.standard_normal(args.M)), dtype=E.CD, device=dev)
 th0 = TH_TRUE + args.start_err*rng.choice([-1, 1], 6)*rng.uniform(0.5, 1.0, 6); b0 = np.tile([0.03, 0.0], (6, 1))
+if args.start_keep > 0:
+    P = np.vstack([d0["mics"][idx], d0["src"][None]]); th0[:3] = np.minimum(th0[:3], P.min(0) - args.start_keep); th0[3:] = np.maximum(th0[3:], P.max(0) + args.start_keep)
 theta = torch.tensor(th0, dtype=E.RD, device=dev, requires_grad=True); betas = torch.tensor(b0, dtype=E.RD, device=dev, requires_grad=True)
 log(f"device {args.device}, data {args.data}, sound-speed error of the model {100*args.c_bias:+g} %, boundary weight {args.w_bc:g}, M {args.M}, seed {args.seed}, stages {STAGES}, sampling {args.dens}, FEM {[q.stem.split('_h')[1] for q in FF.values()]}, start wall errors [mm] {np.round(1e3*(th0 - TH_TRUE), 0)}")
 
@@ -63,7 +67,7 @@ if args.gradcheck:
 used, hist, stage_out = [], [], []
 for si, band in enumerate(STAGES):
     used = sorted(set(used) | set(band)) if args.cumulative else list(band)
-    opt = torch.optim.Adam([dict(params=[theta], lr=args.lr_th), dict(params=[betas], lr=args.lr_b)]); sched = torch.optim.lr_scheduler.StepLR(opt, step_size=max(1, args.iters_per//3), gamma=0.3)
+    opt = torch.optim.Adam([dict(params=[theta], lr=args.lr_th0 if (si == 0 and args.lr_th0 > 0) else args.lr_th), dict(params=[betas], lr=args.lr_b)]); sched = torch.optim.lr_scheduler.StepLR(opt, step_size=max(1, args.iters_per//3), gamma=0.3)
     for it in range(args.iters_per):
         opt.zero_grad(); J = objective(used); J.backward()
         if not (torch.isfinite(J) and torch.isfinite(theta.grad).all() and torch.isfinite(betas.grad).all()): log(f"stage {si} it {it}: non-finite objective / gradient, step skipped"); continue
