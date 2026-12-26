@@ -1,0 +1,34 @@
+[     4s] truth real_rect, M 10, eps [0.0, 0.001, 0.003, 0.01, 0.03, 0.1], FEM ready
+[   109s] seed 0 eps     0 mm (rms   0.0 mm): mean dB guess  -19.5 rigid  -17.6 true-beta  -27.1 | exact  -36.9 | 1 kHz guess  -18.5 exact  -41.0
+[   189s] seed 0 eps     1 mm (rms   0.7 mm): mean dB guess  -19.4 rigid  -17.5 true-beta  -27.5 | exact  -36.9 | 1 kHz guess  -18.4 exact  -41.0
+[   269s] seed 0 eps     3 mm (rms   2.0 mm): mean dB guess  -19.0 rigid  -17.2 true-beta  -26.9 | exact  -36.9 | 1 kHz guess  -17.8 exact  -41.0
+[   355s] seed 0 eps    10 mm (rms   6.7 mm): mean dB guess  -17.2 rigid  -15.9 true-beta  -23.9 | exact  -36.9 | 1 kHz guess  -14.2 exact  -41.0
+[   444s] seed 0 eps    30 mm (rms  20.1 mm): mean dB guess  -12.9 rigid  -12.3 true-beta  -16.5 | exact  -36.9 | 1 kHz guess   -6.9 exact  -41.0
+[   536s] seed 0 eps   100 mm (rms  67.1 mm): mean dB guess   -6.7 rigid   -6.4 true-beta   -7.6 | exact  -36.9 | 1 kHz guess   -0.7 exact  -41.0
+[   658s] seed 1 eps     0 mm (rms   0.0 mm): mean dB guess  -20.0 rigid  -17.7 true-beta  -26.9 | exact  -41.0 | 1 kHz guess  -18.1 exact  -37.4
+[   749s] seed 1 eps     1 mm (rms   0.7 mm): mean dB guess  -19.8 rigid  -17.5 true-beta  -26.9 | exact  -41.0 | 1 kHz guess  -17.7 exact  -37.4
+[   837s] seed 1 eps     3 mm (rms   2.2 mm): mean dB guess  -19.2 rigid  -17.3 true-beta  -26.2 | exact  -41.0 | 1 kHz guess  -16.6 exact  -37.4
+[   927s] seed 1 eps    10 mm (rms   7.3 mm): mean dB guess  -17.0 rigid  -15.4 true-beta  -22.4 | exact  -41.0 | 1 kHz guess  -12.5 exact  -37.4
+[  1022s] seed 1 eps    30 mm (rms  21.8 mm): mean dB guess  -12.4 rigid  -11.4 true-beta  -15.1 | exact  -41.0 | 1 kHz guess   -6.0 exact  -37.4
+[  1116s] seed 1 eps   100 mm (rms  72.6 mm): mean dB guess   -5.7 rigid   -5.4 true-beta   -6.7 | exact  -41.0 | 1 kHz guess   -0.7 exact  -37.4
+[  1238s] seed 2 eps     0 mm (rms   0.0 mm): mean dB guess  -20.6 rigid  -17.9 true-beta  -27.3 | exact  -38.8 | 1 kHz guess  -18.4 exact  -37.7
+[  1327s] seed 2 eps     1 mm (rms   0.9 mm): mean dB guess  -20.5 rigid  -17.9 true-beta  -26.8 | exact  -38.8 | 1 kHz guess  -18.3 exact  -37.7
+[  1417s] seed 2 eps     3 mm (rms   2.7 mm): mean dB guess  -20.0 rigid  -17.8 true-beta  -25.0 | exact  -38.8 | 1 kHz guess  -17.0 exact  -37.7
+[  1507s] seed 2 eps    10 mm (rms   8.9 mm): mean dB guess  -17.5 rigid  -15.9 true-beta  -20.2 | exact  -38.8 | 1 kHz guess  -10.6 exact  -37.7
+[  1599s] seed 2 eps    30 mm (rms  26.6 mm): mean dB guess  -11.9 rigid  -11.0 true-beta  -12.5 | exact  -38.8 | 1 kHz guess   -3.7 exact  -37.7
+[  1684s] seed 2 eps   100 mm (rms  88.6 mm): mean dB guess   -4.2 rigid   -3.8 true-beta   -4.4 | exact  -38.8 | 1 kHz guess    0.2 exact  -37.7
+[  1791s] seed 3 eps     0 mm (rms   0.0 mm): mean dB guess  -19.7 rigid  -16.6 true-beta  -26.9 | exact  -39.8 | 1 kHz guess  -18.8 exact  -39.1
+[  1873s] seed 3 eps     1 mm (rms   0.8 mm): mean dB guess  -19.7 rigid  -16.7 true-beta  -26.8 | exact  -39.8 | 1 kHz guess  -18.5 exact  -39.1
+[  1957s] seed 3 eps     3 mm (rms   2.3 mm): mean dB guess  -19.8 rigid  -16.6 true-beta  -26.8 | exact  -39.8 | 1 kHz guess  -17.7 exact  -39.1
+[  2042s] seed 3 eps    10 mm (rms   7.6 mm): mean dB guess  -18.3 rigid  -15.5 true-beta  -22.6 | exact  -39.8 | 1 kHz guess  -13.4 exact  -39.1
+[  2129s] seed 3 eps    30 mm (rms  22.9 mm): mean dB guess  -13.6 rigid  -11.6 true-beta  -14.7 | exact  -39.8 | 1 kHz guess   -5.4 exact  -39.1
+[  2219s] seed 3 eps   100 mm (rms  76.5 mm): mean dB guess   -6.2 rigid   -5.9 true-beta   -6.1 | exact  -39.8 | 1 kHz guess   -0.5 exact  -39.1
+[  2341s] seed 4 eps     0 mm (rms   0.0 mm): mean dB guess  -18.1 rigid  -16.9 true-beta  -27.6 | exact  -38.5 | 1 kHz guess  -18.6 exact  -39.2
+[  2432s] seed 4 eps     1 mm (rms   0.6 mm): mean dB guess  -17.9 rigid  -16.8 true-beta  -27.6 | exact  -38.5 | 1 kHz guess  -18.3 exact  -39.2
+[  2524s] seed 4 eps     3 mm (rms   1.9 mm): mean dB guess  -17.5 rigid  -16.5 true-beta  -26.5 | exact  -38.5 | 1 kHz guess  -17.4 exact  -39.2
+[  2617s] seed 4 eps    10 mm (rms   6.4 mm): mean dB guess  -15.7 rigid  -15.1 true-beta  -22.7 | exact  -38.5 | 1 kHz guess  -12.9 exact  -39.2
+[  2711s] seed 4 eps    30 mm (rms  19.2 mm): mean dB guess  -11.9 rigid  -11.2 true-beta  -15.1 | exact  -38.5 | 1 kHz guess   -5.0 exact  -39.2
+[  2809s] seed 4 eps   100 mm (rms  64.1 mm): mean dB guess   -5.4 rigid   -5.0 true-beta   -6.3 | exact  -38.5 | 1 kHz guess    0.5 exact  -39.2
+[  2809s] EXT GEOM DONE
+[     4s] truth real_rect, M 10, eps [0.0, 0.001, 0.003, 0.01, 0.03, 0.1], FEM ready
+[     4s] EXT GEOM DONE

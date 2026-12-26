@@ -33,6 +33,7 @@ ap.add_argument("--iters_per", type=int, default=100); ap.add_argument("--lr_th"
 ap.add_argument("--start_err", type=float, default=0.10); ap.add_argument("--tag", default="")
 ap.add_argument("--start_keep", type=float, default=0.0, help="> 0: clip the start walls so that every microphone and the source lie inside the start room by this margin [m] (their positions are known; needed for start errors above the microphone margin of 0.4 m)")
 ap.add_argument("--lr_th0", type=float, default=0.0, help="> 0: wall step size of the FIRST stage only (a rough start needs larger steps at the lowest frequency); the later stages keep --lr_th")
+ap.add_argument("--fix_walls", type=int, default=0, help="1: keep the walls at the start value and identify the admittance only (an externally measured shape used as is; no geometry gradient)")
 ap.add_argument("--obj", default="low", choices=["low", "lowk", "mix", "ls", "high"]); ap.add_argument("--split", type=float, default=600.0)
 ap.add_argument("--objs", default="", help="';'-separated objective per stage (overrides --obj), e.g. 'high;low' = dephased band energy first, then coherent")
 ap.add_argument("--fd_h", type=float, default=1e-5); ap.add_argument("--grad", default="torch", choices=["torch", "fd"], help="torch: autograd (likelihood_torch.value_and_grad, samples by FD); fd: forward differences of the objective in every parameter"); ap.add_argument("--guard", type=int, default=0, help="1: reject steps that raise the objective and halve the lr")
@@ -102,13 +103,13 @@ for seed in range(args.first_seed, args.seeds):
     if args.start_keep > 0:
         P = np.vstack([mics, src]); th0[:2] = np.minimum(th0[:2], P.min(0) - args.start_keep); th0[2:] = np.maximum(th0[2:], P.max(0) + args.start_keep)
     theta = torch.tensor(th0, requires_grad=False); betas = torch.tensor(b0, requires_grad=False)
-    phi_fn, beta_fn, params = rect_robin_model(theta, betas); phi = TorchPhi(phi_fn, params, T["bbox"]); phi.z_split = False; phi.corner_min_turn = 45.0; phi.geom_params = [0]
+    phi_fn, beta_fn, params = rect_robin_model(theta, betas); phi = TorchPhi(phi_fn, params, T["bbox"]); phi.z_split = False; phi.corner_min_turn = 45.0; phi.geom_params = [] if args.fix_walls else [0]
     hist = []; stage_out = []; t0 = time.time(); used = []
     for s, band in enumerate(STAGES):
         used = sorted(set(used) | set(band)) if args.cumulative else list(band)
         sel = [fidx[f] for f in used]; c_s = [cfgs_id[i] for i in sel]; p_s = [p_obs[i] for i in sel]
         phi.frozen = {}
-        opt = torch.optim.Adam([dict(params=[theta], lr=args.lr_th0 if (s == 0 and args.lr_th0 > 0) else args.lr_th), dict(params=[betas], lr=args.lr_b)])
+        opt = torch.optim.Adam([dict(params=[theta], lr=0.0 if args.fix_walls else args.lr_th0 if (s == 0 and args.lr_th0 > 0) else args.lr_th), dict(params=[betas], lr=args.lr_b)])
         sched = torch.optim.lr_scheduler.StepLR(opt, step_size=max(1, args.iters_per//3), gamma=0.3); n_rej = 0
         for it in range(args.iters_per):
             try:
