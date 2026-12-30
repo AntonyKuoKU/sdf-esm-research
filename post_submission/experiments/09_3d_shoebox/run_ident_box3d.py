@@ -2,6 +2,7 @@
 # with the staged low-frequency marginal likelihood (ESM coefficients and noise variance integrated / profiled out) and Adam.
 # Truth: FEM (fem3d.py), box 5 x 4 x 3 m, one admittance per face, point source, SNR 30 dB.  Told: the room is a box, the source position.
 # Not told: wall positions (start +-5..10 cm per wall), admittances (start 0.03 + 0j on every face), source strength.
+# --fix_walls 1: the walls stay at the start value (an externally measured shape) and only the admittances are identified (queue_ext_geom.sh).
 # Evaluation: wall errors, admittance errors, reconstruction NMSE on the FEM evaluation grid (never observed) with the identified / start /
 # true model in estimation mode (coefficients refitted from the same M observations).
 #   python run_ident_box3d.py --device cuda --M 10 --seed 0
@@ -20,6 +21,7 @@ ap.add_argument("--w_bc", type=float, default=1.0, help="weight of the boundary-
 ap.add_argument("--start_keep", type=float, default=0.0, help="> 0: clip the start walls so that every microphone and the source lie inside the start box by this margin [m] (their positions are known; needed for start errors above the microphone margin of 0.4 m)")
 ap.add_argument("--start_k", type=int, default=0, help="> 0: further start of a multi-start: the given rough shape (start 0, after clipping) with every wall shifted by start_err x U(-1, 1), clipped again; uses no knowledge of the truth (needs --start_keep)")
 ap.add_argument("--lr_th0", type=float, default=0.0, help="> 0: wall step size of the FIRST stage only (a rough start needs larger steps at the lowest frequency); the later stages keep --lr_th")
+ap.add_argument("--fix_walls", type=int, default=0, help="1: keep the walls at the start value and identify the admittances only (an externally measured shape used as is; no geometry gradient)")
 ap.add_argument("--gradcheck", type=int, default=0, help="1: finite-difference check (h = 1e-4) of the objective gradient at the start point on the first stage, then exit")
 args = ap.parse_args(); dev = torch.device(args.device); HERE = Path(__file__).resolve().parent; t0 = time.time()
 STAGES = [[float(x) for x in s.split(",")] for s in args.stages.split(";")]; FREQS = sorted({f for s in STAGES for f in s}); ns, nc, fd = [float(x) for x in args.dens.split(":")]
@@ -45,7 +47,7 @@ if args.start_keep > 0:
     P = np.vstack([d0["mics"][idx], d0["src"][None]]); th0[:3] = np.minimum(th0[:3], P.min(0) - args.start_keep); th0[3:] = np.maximum(th0[3:], P.max(0) + args.start_keep)
     if args.start_k > 0:
         th0 = th0 + args.start_err*np.random.default_rng(7919*args.start_k + 1000*args.seed + args.M).uniform(-1, 1, 6); th0[:3] = np.minimum(th0[:3], P.min(0) - args.start_keep); th0[3:] = np.maximum(th0[3:], P.max(0) + args.start_keep)
-theta = torch.tensor(th0, dtype=E.RD, device=dev, requires_grad=True); betas = torch.tensor(b0, dtype=E.RD, device=dev, requires_grad=True)
+theta = torch.tensor(th0, dtype=E.RD, device=dev, requires_grad=not args.fix_walls); betas = torch.tensor(b0, dtype=E.RD, device=dev, requires_grad=True)
 log(f"device {args.device}, data {args.data}, sound-speed error of the model {100*args.c_bias:+g} %, boundary weight {args.w_bc:g}, M {args.M}, seed {args.seed}, stages {STAGES}, sampling {args.dens}, FEM {[q.stem.split('_h')[1] for q in FF.values()]}, start wall errors [mm] {np.round(1e3*(th0 - TH_TRUE), 0)}")
 
 def objective(freqs):
@@ -70,10 +72,10 @@ if args.gradcheck:
 used, hist, stage_out = [], [], []
 for si, band in enumerate(STAGES):
     used = sorted(set(used) | set(band)) if args.cumulative else list(band)
-    opt = torch.optim.Adam([dict(params=[theta], lr=args.lr_th0 if (si == 0 and args.lr_th0 > 0) else args.lr_th), dict(params=[betas], lr=args.lr_b)]); sched = torch.optim.lr_scheduler.StepLR(opt, step_size=max(1, args.iters_per//3), gamma=0.3)
+    opt = torch.optim.Adam(([] if args.fix_walls else [dict(params=[theta], lr=args.lr_th0 if (si == 0 and args.lr_th0 > 0) else args.lr_th)]) + [dict(params=[betas], lr=args.lr_b)]); sched = torch.optim.lr_scheduler.StepLR(opt, step_size=max(1, args.iters_per//3), gamma=0.3)
     for it in range(args.iters_per):
         opt.zero_grad(); J = objective(used); J.backward()
-        if not (torch.isfinite(J) and torch.isfinite(theta.grad).all() and torch.isfinite(betas.grad).all()): log(f"stage {si} it {it}: non-finite objective / gradient, step skipped"); continue
+        if not (torch.isfinite(J) and (args.fix_walls or torch.isfinite(theta.grad).all()) and torch.isfinite(betas.grad).all()): log(f"stage {si} it {it}: non-finite objective / gradient, step skipped"); continue
         opt.step(); sched.step()
         with torch.no_grad(): betas[:, 0].clamp_(min=0.0)
         s = summ(); hist.append(dict(stage=si, it=it, J=float(J.detach()), wall_rms_mm=s["wall_rms_mm"], beta_err=s["beta_err"]))

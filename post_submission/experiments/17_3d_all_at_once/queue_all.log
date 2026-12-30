@@ -1,0 +1,43 @@
+30-03:34 start full_M40_s0
+30-03:35 start box_M40_s2
+30-03:35 start box_M40_s1
+30-04:14 done full_M40_s0
+30-04:15 start full_M40_s1
+30-04:55 done full_M40_s1
+30-04:56 start full_M40_s2
+30-05:38 done full_M40_s2
+30-05:39 start full_M10_s0
+30-06:17 done full_M10_s0
+30-06:18 start full_M10_s1
+30-06:59 done full_M10_s1
+30-07:00 start full_M10_s2
+30-07:20 FAILED full_M10_s2
+30-07:21 start noobj_M40_s0
+30-07:37 FAILED noobj_M40_s0
+30-07:38 start nores_M40_s0
+30-07:57 FAILED nores_M40_s0
+30-07:58 start noobj_M40_s1
+30-08:04 done box_M40_s2
+30-08:04 done box_M40_s1
+30-08:05 start box_M40_s0
+30-08:05 start nores_M40_s2
+30-08:32 done noobj_M40_s1
+30-08:33 start nores_M40_s1
+30-08:53 FAILED nores_M40_s1
+30-08:54 start noobj_M40_s2
+30-09:11 FAILED noobj_M40_s2
+30-09:12 start full_M10_s2
+30-09:49 done full_M10_s2
+30-09:50 start noobj_M40_s0
+30-09:52 start noobj_M40_s2
+30-10:05 done noobj_M40_s2
+30-10:06 start nores_M40_s1
+30-10:18 done nores_M40_s1
+30-10:19 start nores_M40_s0
+30-10:23 done noobj_M40_s0
+30-10:23 lanes finished (1): 12 of 15 results
+30-10:31 done nores_M40_s0
+30-10:31 lanes finished (1): 13 of 15 results
+30-12:33 done box_M40_s0
+30-13:16 done nores_M40_s2
+30-13:16 lanes finished (2): 15 of 15 results

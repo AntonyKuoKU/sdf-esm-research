@@ -1,0 +1,24 @@
+[100 Hz, truth           ] N 4809: NMSE -64.5 dB (grid), -63.8 dB (mic candidates) | BC residual 2.9e-03 | 9.4 s
+[100 Hz, feature ignored ] N 4809: NMSE -20.4 dB (grid), -19.9 dB (mic candidates) | BC residual 4.5e-04 | 8.4 s
+[100 Hz, object ignored  ] N 4632: NMSE -28.9 dB (grid), -28.6 dB (mic candidates) | BC residual 2.9e-03 | 7.3 s
+[100 Hz, both ignored    ] N 4632: NMSE -19.4 dB (grid), -19.0 dB (mic candidates) | BC residual 5.8e-05 | 7.4 s
+[200 Hz, truth           ] N 4809: NMSE -54.7 dB (grid), -54.4 dB (mic candidates) | BC residual 5.1e-03 | 8.5 s
+[200 Hz, feature ignored ] N 4809: NMSE -16.3 dB (grid), -15.6 dB (mic candidates) | BC residual 1.1e-03 | 8.5 s
+[200 Hz, object ignored  ] N 4632: NMSE -15.8 dB (grid), -15.3 dB (mic candidates) | BC residual 5.0e-03 | 7.4 s
+[200 Hz, both ignored    ] N 4632: NMSE -13.2 dB (grid), -12.8 dB (mic candidates) | BC residual 1.8e-04 | 7.4 s
+[300 Hz, truth           ] N 4809: NMSE -39.9 dB (grid), -39.4 dB (mic candidates) | BC residual 1.3e-02 | 8.8 s
+[300 Hz, feature ignored ] N 4809: NMSE -8.1 dB (grid), -7.1 dB (mic candidates) | BC residual 1.5e-03 | 8.5 s
+[300 Hz, object ignored  ] N 4632: NMSE -21.0 dB (grid), -20.9 dB (mic candidates) | BC residual 1.3e-02 | 7.4 s
+[300 Hz, both ignored    ] N 4632: NMSE -8.2 dB (grid), -7.5 dB (mic candidates) | BC residual 3.2e-04 | 7.3 s
+[500 Hz, truth           ] N 8679: NMSE -42.9 dB (grid), -43.7 dB (mic candidates) | BC residual 1.1e-02 | 46.7 s
+[500 Hz, feature ignored ] N 8679: NMSE -11.7 dB (grid), -11.4 dB (mic candidates) | BC residual 2.4e-03 | 46.7 s
+[500 Hz, object ignored  ] N 8502: NMSE -16.9 dB (grid), -17.3 dB (mic candidates) | BC residual 1.1e-02 | 43.4 s
+[500 Hz, both ignored    ] N 8502: NMSE -10.4 dB (grid), -10.4 dB (mic candidates) | BC residual 4.6e-04 | 43.3 s
+[     0s] device cuda, room f0c2.2-1.4W0.7a+30_c3.3-2.5-1.4R0.4, model full (residual pe 4, 64 x 3, 10242 weights, out dsig -0.2..+0.4 m, gate (0.1, 0.3), prior std 0.1 m / L1 scale 0.02 m, step cap 5 mm), boundary weight 10, M 40, seed 0, stages [[100.0, 200.0], [100.0, 200.0], [300.0], [500.0]], walls 6:8:0.2 capped at 0.16:0.12:0.2 m, object 0.08:0.06:0.25 (224 sources, 707 points), FEM ['0.1', '0.1', '0.0625', '0.0625'], start wall errors [mm] [-71. -74.  61. -92.  52.  69.], object centre [-35. 109. 164.], radius +50
+[    36s] gradcheck theta[0]: autograd -3.970377e+02, FD -3.970376e+02, ratio 1.00000
+[    48s] gradcheck theta[4]: autograd +2.607398e+02, FD +2.607396e+02, ratio 1.00000
+[    59s] gradcheck Re beta[2]: autograd -1.598532e+02, FD -1.598532e+02, ratio 1.00000
+[    71s] gradcheck obj cx: autograd +1.597295e+00, FD +1.597366e+00, ratio 0.99996
+[    82s] gradcheck obj radius: autograd +1.050657e+01, FD +1.050656e+01, ratio 1.00000
+[    94s] gradcheck W_last[0, 5]: autograd +2.558979e+00, FD +2.559100e+00, ratio 0.99995
+[   106s] gradcheck W_first[3, 1]: autograd -4.054503e-01, FD -4.053638e-01, ratio 1.00021
